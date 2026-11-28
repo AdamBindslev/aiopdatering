@@ -1,8 +1,8 @@
 {
-  "headline": "OpenAI's Legal Battle with Apple Signals AI Industry Tensions",
-  "summary": "OpenAI's countersuit against Apple over alleged trade secret theft and supplier coercion highlights ongoing tensions in the AI industry, with major tech companies engaging in legal disputes over intellectual property and vendor relationships.",
-  "whyItMatters": "This legal battle underscores the competitive landscape and potential regulatory challenges in the AI sector, affecting how companies collaborate and innovate.",
-  "synthesizedAt": "2026-11-28T17:55:25.267Z",
+  "headline": "OpenAI's Legal Battles and AI Safety Tests Drive Industry Momentum",
+  "summary": "OpenAI is facing multiple legal challenges and conducting rigorous safety tests, which are reshaping the AI landscape. These developments are driving significant industry debate and are crucial for setting new standards in AI ethics and security.",
+  "whyItMatters": "These events highlight the increasing regulatory scrutiny and ethical considerations in AI development, influencing future AI deployment and governance.",
+  "synthesizedAt": "2026-11-28T21:01:46.940Z",
   "modelUsed": "qwen2.5:7b",
   "primaryArticle": {
     "id": "techcrunch-ai-https://techcrunch.com/?p=3192854",
@@ -12,18 +12,27 @@
     "sourceId": "techcrunch-ai",
     "pubDate": "2026-11-28T17:46:47.000Z",
     "badgeColor": "emerald",
-    "angle": "Official Release"
+    "angle": "Legal Counterattack"
   },
   "supportingStories": [
     {
-      "id": "the-decoder-https://the-decoder.com/?p=43380",
-      "title": "OpenAI Sues Apple Over Alleged Trade Secret Theft and Supplier Coercion",
-      "link": "https://the-decoder.com/openai-countersues-apple-over-trade-secret-theft-and-alleged-coercion-of-shared-suppliers/",
+      "id": "techcrunch-ai-https://techcrunch.com/?p=3192857",
+      "title": "Anthropic Denies Sabotage Accusations Against Claude Chatbot",
+      "link": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+      "sourceName": "TechCrunch – AI",
+      "sourceId": "techcrunch-ai",
+      "pubDate": "2026-11-28T20:45:00.000Z",
+      "badgeColor": "emerald"
+    },
+    {
+      "id": "the-decoder-https://the-decoder.com/?p=43384",
+      "title": "Google DeepMind's 'Humanity's First Exam' Reveals Persistent Failures in AI Consistency",
+      "link": "https://the-decoder.com/google-deepminds-humanitys-first-exam-shows-top-ai-models-still-fail-simple-everyday-tasks-under-repeated-runs/",
       "sourceName": "The Decoder",
       "sourceId": "the-decoder",
-      "pubDate": "2026-11-27T19:38:37.000Z",
+      "pubDate": "2026-11-28T11:12:30.000Z",
       "badgeColor": "slate",
-      "angle": "Legal Dispute"
+      "angle": "Safety Test Results"
     },
     {
       "id": "the-decoder-https://the-decoder.com/?p=43364",
@@ -33,7 +42,7 @@
       "sourceId": "the-decoder",
       "pubDate": "2026-11-27T16:05:23.000Z",
       "badgeColor": "slate",
-      "angle": "Industry Impact"
+      "angle": "Data Platform Development"
     }
   ]
 }
