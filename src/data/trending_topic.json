@@ -1,48 +1,39 @@
 {
-  "headline": "OpenAI's Legal Battles and AI Safety Tests Drive Industry Momentum",
-  "summary": "OpenAI is facing multiple legal challenges and conducting rigorous safety tests, which are reshaping the AI landscape. These developments are driving significant industry debate and are crucial for setting new standards in AI ethics and security.",
-  "whyItMatters": "These events highlight the increasing regulatory scrutiny and ethical considerations in AI development, influencing future AI deployment and governance.",
-  "synthesizedAt": "2026-11-28T21:01:46.940Z",
+  "headline": "Open-Weight Models Challenge Proprietary AI Ecosystems",
+  "summary": "A surge in open-weight AI models is demonstrating advanced capabilities, challenging the dominance of proprietary systems and driving a shift towards more accessible and competitive AI technologies.",
+  "whyItMatters": "This trend is democratizing access to advanced AI capabilities, reducing barriers for developers and potentially reshaping the AI industry landscape.",
+  "synthesizedAt": "2026-11-29T00:08:17.613Z",
   "modelUsed": "qwen2.5:7b",
   "primaryArticle": {
-    "id": "techcrunch-ai-https://techcrunch.com/?p=3192854",
-    "title": "OpenAI Files Countersuit Against Apple, Accusing Vendor Pressure",
-    "link": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
-    "sourceName": "TechCrunch – AI",
-    "sourceId": "techcrunch-ai",
-    "pubDate": "2026-11-28T17:46:47.000Z",
-    "badgeColor": "emerald",
-    "angle": "Legal Counterattack"
+    "id": "simon-willison-https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+    "title": "Text-Output Models Outperform Image-Specific Models in Visual Reasoning and Creative Design",
+    "link": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+    "sourceName": "Simon Willison",
+    "sourceId": "simon-willison",
+    "pubDate": "2026-11-28T17:45:40.000Z",
+    "badgeColor": "green",
+    "angle": "Technical Deep Dive"
   },
   "supportingStories": [
     {
-      "id": "techcrunch-ai-https://techcrunch.com/?p=3192857",
-      "title": "Anthropic Denies Sabotage Accusations Against Claude Chatbot",
-      "link": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
-      "sourceName": "TechCrunch – AI",
-      "sourceId": "techcrunch-ai",
-      "pubDate": "2026-11-28T20:45:00.000Z",
-      "badgeColor": "emerald"
+      "id": "dwarkesh-podcast-yt:video:gN_3rAJqd2E",
+      "title": "AI Exceeds Median Economist Skills, According to Dwarkesh Podcast",
+      "link": "https://www.youtube.com/shorts/gN_3rAJqd2E",
+      "sourceName": "Dwarkesh Podcast",
+      "sourceId": "dwarkesh-podcast",
+      "pubDate": "2026-11-28T20:59:27.000Z",
+      "badgeColor": "indigo",
+      "angle": "Industry Analysis"
     },
     {
-      "id": "the-decoder-https://the-decoder.com/?p=43384",
-      "title": "Google DeepMind's 'Humanity's First Exam' Reveals Persistent Failures in AI Consistency",
-      "link": "https://the-decoder.com/google-deepminds-humanitys-first-exam-shows-top-ai-models-still-fail-simple-everyday-tasks-under-repeated-runs/",
+      "id": "the-decoder-https://the-decoder.com/?p=43380",
+      "title": "OpenAI Sues Apple Over Alleged Trade Secret Theft and Supplier Coercion",
+      "link": "https://the-decoder.com/openai-countersues-apple-over-trade-secret-theft-and-alleged-coercion-of-shared-suppliers/",
       "sourceName": "The Decoder",
       "sourceId": "the-decoder",
-      "pubDate": "2026-11-28T11:12:30.000Z",
+      "pubDate": "2026-11-27T19:38:37.000Z",
       "badgeColor": "slate",
-      "angle": "Safety Test Results"
-    },
-    {
-      "id": "the-decoder-https://the-decoder.com/?p=43364",
-      "title": "OpenAI Develops 'Athena' Data Platform to Enhance AI Agent Accuracy",
-      "link": "https://the-decoder.com/openai-is-building-athena-data-platform-to-cut-down-on-ai-agent-guesswork/",
-      "sourceName": "The Decoder",
-      "sourceId": "the-decoder",
-      "pubDate": "2026-11-27T16:05:23.000Z",
-      "badgeColor": "slate",
-      "angle": "Data Platform Development"
+      "angle": "Official Release"
     }
   ]
 }
