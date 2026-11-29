@@ -1,49 +1,39 @@
 {
-  "headline": "Open-Source AI Models Challenge Proprietary Systems, Sparking Industry Shift",
-  "summary": "A surge in open-source AI models is demonstrating advanced capabilities, challenging established proprietary systems and driving a broader access to advanced AI technologies. This shift is reshaping the industry, reducing costs, and fostering innovation.",
-  "whyItMatters": "It democratizes access to advanced AI technologies, potentially lowering barriers to entry for developers and startups, and challenging the dominance of proprietary AI platforms.",
-  "synthesizedAt": "2026-11-29T15:42:14.260Z",
+  "headline": "AI Shopping Agents Drive Record Spending on Black Friday",
+  "summary": "Stripe data shows a significant increase in AI shopping agent usage during Black Friday, with transaction volume up 36% and spending nearly doubling. This trend highlights the growing importance of AI in consumer behavior and retail strategies.",
+  "whyItMatters": "It underscores the increasing integration of AI in everyday consumer activities, potentially reshaping retail and financial services.",
+  "synthesizedAt": "2026-11-29T18:48:50.134Z",
   "modelUsed": "qwen2.5:7b",
   "primaryArticle": {
-    "id": "the-decoder-https://the-decoder.com/?p=43350",
-    "title": "GPT-6.2 Solves Historical Puzzle in 22 Minutes, Sparking AI's Potential in Academic Research",
-    "link": "https://the-decoder.com/ais-22-minute-archive-find-has-historians-wondering-whether-their-math-moment-has-arrived/",
+    "id": "the-decoder-https://the-decoder.com/?p=43422",
+    "title": "AI Shopping Agents Drive Record Spending on Black Friday, Stripe Data Reveals",
+    "link": "https://the-decoder.com/some-shoppers-let-ai-agents-spend-more-than-10000-on-black-friday-stripe-data-shows/",
     "sourceName": "The Decoder",
     "sourceId": "the-decoder",
-    "pubDate": "2026-11-29T10:14:12.000Z",
+    "pubDate": "2026-11-29T11:12:57.000Z",
     "badgeColor": "slate",
-    "angle": "Technical Breakthrough"
+    "angle": "Industry Data"
   },
   "supportingStories": [
     {
-      "id": "simon-willison-https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
-      "title": "Text-Output Models Outperform Image-Specific Models in Visual Reasoning and Creative Design",
-      "link": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
-      "sourceName": "Simon Willison",
-      "sourceId": "simon-willison",
-      "pubDate": "2026-11-28T17:45:40.000Z",
-      "badgeColor": "green",
-      "angle": "Industry Analysis"
-    },
-    {
-      "id": "the-zvi-https://thezvi.substack.com/p/openai-somewhat-embeds-good-evaluators",
-      "title": "OpenAI Committed to Embedding Independent Evaluators as Anthropic Does",
-      "link": "https://thezvi.substack.com/p/openai-somewhat-embeds-good-evaluators",
-      "sourceName": "Don't Worry About the Vase (Zvi)",
-      "sourceId": "the-zvi",
-      "pubDate": "2026-11-28T15:42:23.000Z",
-      "badgeColor": "emerald",
-      "angle": "Ethical Considerations"
-    },
-    {
-      "id": "the-decoder-https://the-decoder.com/?p=43384",
-      "title": "Google DeepMind's 'Humanity's First Exam' Reveals Persistent Failures in AI Consistency",
-      "link": "https://the-decoder.com/google-deepminds-humanitys-first-exam-shows-top-ai-models-still-fail-simple-everyday-tasks-under-repeated-runs/",
+      "id": "the-decoder-https://the-decoder.com/?p=43350",
+      "title": "GPT-6.2 Solves Historical Puzzle in 22 Minutes, Sparking AI's Potential in Academic Research",
+      "link": "https://the-decoder.com/ais-22-minute-archive-find-has-historians-wondering-whether-their-math-moment-has-arrived/",
       "sourceName": "The Decoder",
       "sourceId": "the-decoder",
-      "pubDate": "2026-11-28T11:12:30.000Z",
+      "pubDate": "2026-11-29T10:14:12.000Z",
       "badgeColor": "slate",
-      "angle": "Comprehensive Testing"
+      "angle": "Academic Research"
+    },
+    {
+      "id": "the-decoder-https://the-decoder.com/?p=43414",
+      "title": "Amateur Astronomers Utilize OpenAI Codex to Identify Potential New Exoplanets in NASA Data",
+      "link": "https://the-decoder.com/amateur-astronomers-use-openai-codex-to-spot-possible-new-exoplanets-in-old-nasa-data/",
+      "sourceName": "The Decoder",
+      "sourceId": "the-decoder",
+      "pubDate": "2026-11-29T09:35:23.000Z",
+      "badgeColor": "slate",
+      "angle": "Amateur Innovation"
     }
   ]
 }
