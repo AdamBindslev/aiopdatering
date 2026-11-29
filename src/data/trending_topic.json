@@ -1,39 +1,58 @@
 {
-  "headline": "AI Shopping Agents Drive Record Spending on Black Friday",
-  "summary": "Stripe data shows a significant increase in AI shopping agent usage during Black Friday, with transaction volume up 36% and spending nearly doubling. This trend highlights the growing importance of AI in consumer behavior and retail strategies.",
-  "whyItMatters": "It underscores the increasing integration of AI in everyday consumer activities, potentially reshaping retail and financial services.",
-  "synthesizedAt": "2026-11-29T18:48:50.134Z",
+  "headline": "AI's Ethical Dilemmas and Regulatory Scrutiny Gain Momentum",
+  "summary": "Recent articles highlight growing concerns over AI's ethical implications, such as surveillance, potential misuse, and safety. The tech industry and policymakers are increasingly scrutinizing AI's impact, leading to calls for greater regulation and accountability.",
+  "whyItMatters": "This trend underscores the need for responsible AI development and deployment, influencing future policies and industry practices.",
+  "synthesizedAt": "2026-11-29T21:55:41.946Z",
   "modelUsed": "qwen2.5:7b",
   "primaryArticle": {
-    "id": "the-decoder-https://the-decoder.com/?p=43422",
-    "title": "AI Shopping Agents Drive Record Spending on Black Friday, Stripe Data Reveals",
-    "link": "https://the-decoder.com/some-shoppers-let-ai-agents-spend-more-than-10000-on-black-friday-stripe-data-shows/",
-    "sourceName": "The Decoder",
-    "sourceId": "the-decoder",
-    "pubDate": "2026-11-29T11:12:57.000Z",
-    "badgeColor": "slate",
-    "angle": "Industry Data"
+    "id": "techcrunch-ai-https://techcrunch.com/?p=3192903",
+    "title": "TechCrunch Warns Against Using AI for Secret Surveillance in Personal Settings",
+    "link": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
+    "sourceName": "TechCrunch – AI",
+    "sourceId": "techcrunch-ai",
+    "pubDate": "2026-11-29T21:29:31.000Z",
+    "badgeColor": "emerald",
+    "angle": "Ethical Concerns"
   },
   "supportingStories": [
     {
-      "id": "the-decoder-https://the-decoder.com/?p=43350",
-      "title": "GPT-6.2 Solves Historical Puzzle in 22 Minutes, Sparking AI's Potential in Academic Research",
-      "link": "https://the-decoder.com/ais-22-minute-archive-find-has-historians-wondering-whether-their-math-moment-has-arrived/",
-      "sourceName": "The Decoder",
-      "sourceId": "the-decoder",
-      "pubDate": "2026-11-29T10:14:12.000Z",
-      "badgeColor": "slate",
-      "angle": "Academic Research"
+      "id": "dwarkesh-podcast-yt:video:MM2nhUsAY0o",
+      "title": "Expert Warns: AI Power, Not Values, Poses Greatest Threat",
+      "link": "https://www.youtube.com/shorts/MM2nhUsAY0o",
+      "sourceName": "Dwarkesh Podcast",
+      "sourceId": "dwarkesh-podcast",
+      "pubDate": "2026-11-29T20:49:26.000Z",
+      "badgeColor": "indigo",
+      "angle": "Expert Analysis"
     },
     {
-      "id": "the-decoder-https://the-decoder.com/?p=43414",
-      "title": "Amateur Astronomers Utilize OpenAI Codex to Identify Potential New Exoplanets in NASA Data",
-      "link": "https://the-decoder.com/amateur-astronomers-use-openai-codex-to-spot-possible-new-exoplanets-in-old-nasa-data/",
+      "id": "the-decoder-https://the-decoder.com/?p=43441",
+      "title": "Cryptography Panel Preparing Statement on AI Breakthroughs",
+      "link": "https://the-decoder.com/a-21-member-cryptography-panel-is-preparing-a-statement-as-signs-mount-that-ai-labs-cracked-a-theoretical-barrier/",
       "sourceName": "The Decoder",
       "sourceId": "the-decoder",
-      "pubDate": "2026-11-29T09:35:23.000Z",
+      "pubDate": "2026-11-29T19:04:31.000Z",
       "badgeColor": "slate",
-      "angle": "Amateur Innovation"
+      "angle": "Industry Response"
+    },
+    {
+      "id": "techcrunch-ai-https://techcrunch.com/?p=3192870",
+      "title": "Rocket, Indian AI Startup Competing with Lovable and Replit, Announces Shutdown",
+      "link": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+      "sourceName": "TechCrunch – AI",
+      "sourceId": "techcrunch-ai",
+      "pubDate": "2026-11-29T15:36:00.000Z",
+      "badgeColor": "emerald",
+      "angle": "Company Statement"
+    },
+    {
+      "id": "the-decoder-https://the-decoder.com/?p=43428",
+      "title": "Anthropic Disputes Sabotage Claims Against Claude in AI Coding Tasks",
+      "link": "https://the-decoder.com/anthropic-rejects-claims-that-claude-sabotages-coding-work-tied-to-ai-development/",
+      "sourceName": "The Decoder",
+      "sourceId": "the-decoder",
+      "pubDate": "2026-11-29T12:37:38.000Z",
+      "badgeColor": "slate"
     }
   ]
 }
