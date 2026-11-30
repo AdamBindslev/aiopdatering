@@ -1,29 +1,48 @@
 {
-  "headline": "Anthropic Emergency Panel Sparks AI Math Breakthrough Speculation",
-  "summary": "Anthropic has convened an emergency panel of cryptography experts, fueling speculation about a significant AI math breakthrough. This development is prompting industry-wide scrutiny and anticipation of potential advancements in AI capabilities.",
-  "whyItMatters": "It highlights the ongoing race for AI innovation and the potential for breakthroughs that could redefine the landscape of AI research and development.",
-  "synthesizedAt": "2026-11-30T07:15:36.768Z",
+  "headline": "AI Breakthroughs and Ethical Concerns Spark Industry Debate",
+  "summary": "Recent advancements in AI, including breakthroughs in reasoning and coding, are driving significant industry debate and ethical scrutiny, particularly around the use of AI in secret surveillance and the potential for AI to solve complex problems.",
+  "whyItMatters": "These developments highlight the rapid progress in AI technology and the urgent need for ethical guidelines and regulation.",
+  "synthesizedAt": "2026-11-30T10:22:29.836Z",
   "modelUsed": "qwen2.5:7b",
   "primaryArticle": {
-    "id": "wes-roth-yt:video:hW-DwhEY8FA",
-    "title": "Anthropic Invokes Emergency Panel of Cryptography Experts Amid AI Math Breakthrough Rumors",
-    "link": "https://www.youtube.com/watch?v=hW-DwhEY8FA",
-    "sourceName": "Wes Roth",
-    "sourceId": "wes-roth",
-    "pubDate": "2026-11-30T05:31:54.000Z",
-    "badgeColor": "emerald",
-    "angle": "Official Release"
+    "id": "the-decoder-https://the-decoder.com/?p=43441",
+    "title": "Cryptography Panel Preparing Statement on AI Breakthroughs",
+    "link": "https://the-decoder.com/a-21-member-cryptography-panel-is-preparing-a-statement-as-signs-mount-that-ai-labs-cracked-a-theoretical-barrier/",
+    "sourceName": "The Decoder",
+    "sourceId": "the-decoder",
+    "pubDate": "2026-11-29T19:04:31.000Z",
+    "badgeColor": "slate",
+    "angle": "Technical Breakthrough"
   },
   "supportingStories": [
     {
-      "id": "the-decoder-https://the-decoder.com/?p=43441",
-      "title": "Cryptography Panel Preparing Statement on AI Breakthroughs",
-      "link": "https://the-decoder.com/a-21-member-cryptography-panel-is-preparing-a-statement-as-signs-mount-that-ai-labs-cracked-a-theoretical-barrier/",
+      "id": "wes-roth-yt:video:hW-DwhEY8FA",
+      "title": "Anthropic Invokes Emergency Panel of Cryptography Experts Amid AI Math Breakthrough Rumors",
+      "link": "https://www.youtube.com/watch?v=hW-DwhEY8FA",
+      "sourceName": "Wes Roth",
+      "sourceId": "wes-roth",
+      "pubDate": "2026-11-30T05:31:54.000Z",
+      "badgeColor": "emerald"
+    },
+    {
+      "id": "the-decoder-https://the-decoder.com/?p=43435",
+      "title": "Philosopher Thomas Nagel Criticizes AI Consciousness, Calls Anthropic's Stance 'Ridiculous'",
+      "link": "https://the-decoder.com/philosopher-thomas-nagel-calls-the-idea-of-ai-consciousness-just-ridiculous/",
       "sourceName": "The Decoder",
       "sourceId": "the-decoder",
-      "pubDate": "2026-11-29T19:04:31.000Z",
+      "pubDate": "2026-11-29T14:00:22.000Z",
       "badgeColor": "slate",
-      "angle": "Industry Analysis"
+      "angle": "Philosophical Critique"
+    },
+    {
+      "id": "techcrunch-ai-https://techcrunch.com/?p=3192857",
+      "title": "Anthropic Denies Sabotage Accusations Against Claude Chatbot",
+      "link": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+      "sourceName": "TechCrunch – AI",
+      "sourceId": "techcrunch-ai",
+      "pubDate": "2026-11-28T20:45:00.000Z",
+      "badgeColor": "emerald",
+      "angle": "Corporate Response"
     },
     {
       "id": "the-decoder-https://the-decoder.com/?p=43399",
@@ -33,7 +52,7 @@
       "sourceId": "the-decoder",
       "pubDate": "2026-11-28T13:42:00.000Z",
       "badgeColor": "slate",
-      "angle": "Policy Impact"
+      "angle": "Regulatory Pressure"
     }
   ]
 }
