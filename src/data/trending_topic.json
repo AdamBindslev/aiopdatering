@@ -1,39 +1,29 @@
 {
-  "headline": "Open-Source AI Models Challenge Proprietary Systems, Driving Local Deployment and Access",
-  "summary": "A surge of open-source AI models is demonstrating competitive reasoning capabilities, prompting local deployment and reducing reliance on proprietary platforms. This shift is opening up advanced AI technologies to a broader audience and driving innovation.",
-  "whyItMatters": "It democratizes access to advanced AI technologies, fostering innovation and reducing barriers for developers and businesses.",
-  "synthesizedAt": "2026-11-30T13:29:26.373Z",
+  "headline": "Open-Source AI Models Emerge as a Competitive Force",
+  "summary": "Hugging Face's launch of OLMicro and Mistral AI's Clipstral highlight a growing trend of open-source AI models. These models are challenging proprietary systems by offering enhanced efficiency and accessibility, driving innovation and reducing barriers to entry.",
+  "whyItMatters": "This trend is reshaping the AI landscape by democratizing access to advanced AI technologies and potentially disrupting established players.",
+  "synthesizedAt": "2026-11-30T16:39:02.472Z",
   "modelUsed": "qwen2.5:7b",
   "primaryArticle": {
-    "id": "techcrunch-ai-https://techcrunch.com/?p=3192900",
-    "title": "Wearable Tech Advances: Smart Contact Lenses and Bandages Push Boundaries",
-    "link": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
-    "sourceName": "TechCrunch – AI",
-    "sourceId": "techcrunch-ai",
-    "pubDate": "2026-11-29T21:54:57.000Z",
-    "badgeColor": "emerald",
-    "angle": "Hands-on Benchmark"
+    "id": "huggingface-https://huggingface.co/blog/allenai/olmicro",
+    "title": "Hugging Face Unveils OLMicro: Open-Source Hybrid Models for Enhanced Efficiency",
+    "link": "https://huggingface.co/blog/allenai/olmicro",
+    "sourceName": "Hugging Face Blog",
+    "sourceId": "huggingface",
+    "pubDate": "2026-11-30T16:17:39.000Z",
+    "badgeColor": "yellow",
+    "angle": "Official Release"
   },
   "supportingStories": [
     {
-      "id": "mit-tech-review-https://www.technologyreview.com/?p=1148915",
-      "title": "Enact Intelligence Raises $30 Million for Physical AI, Focusing on Haptic Sensory Capabilities",
-      "link": "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/",
-      "sourceName": "MIT Technology Review",
-      "sourceId": "mit-tech-review",
-      "pubDate": "2026-11-30T13:00:00.000Z",
-      "badgeColor": "red",
-      "angle": "Official Release"
-    },
-    {
-      "id": "the-decoder-https://the-decoder.com/?p=43441",
-      "title": "Cryptography Panel Preparing Statement on AI Breakthroughs",
-      "link": "https://the-decoder.com/a-21-member-cryptography-panel-is-preparing-a-statement-as-signs-mount-that-ai-labs-cracked-a-theoretical-barrier/",
-      "sourceName": "The Decoder",
-      "sourceId": "the-decoder",
-      "pubDate": "2026-11-29T19:04:31.000Z",
-      "badgeColor": "slate",
-      "angle": "Critical Debate"
+      "id": "mistral-https://mistral.ai/news/mistral-multimodal-embed/",
+      "title": "Mistral AI Unveils Clipstral: A 1.2B Open-Weight Multimodal Embedding Model",
+      "link": "https://mistral.ai/news/mistral-multimodal-embed/",
+      "sourceName": "Mistral AI",
+      "sourceId": "mistral",
+      "pubDate": "2026-11-30T12:00:18.000Z",
+      "badgeColor": "orange",
+      "angle": "Technical Deep Dive"
     }
   ]
 }
