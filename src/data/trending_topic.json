@@ -1,8 +1,8 @@
 {
-  "headline": "Open-Source AI Models Challenge Proprietary Systems",
-  "summary": "A surge of open-source AI models, including OLMicro from Hugging Face and Nemotron 3.5 Super VL from NVIDIA, is demonstrating competitive capabilities with proprietary systems. This trend is driving local AI agent deployment and reducing reliance on closed platforms.",
-  "whyItMatters": "It broadens access to advanced AI technologies and could significantly reduce the costs associated with proprietary AI solutions.",
-  "synthesizedAt": "2026-11-30T19:45:53.276Z",
+  "headline": "Open-Source AI Models Gain Momentum, Challenge Proprietary Systems",
+  "summary": "A surge in open-source AI models, including Hugging Face's OLMicro and Google's breakthrough in chemistry, is reshaping the AI landscape, offering more accessible and efficient tools while putting pressure on proprietary platforms.",
+  "whyItMatters": "This trend democratizes access to advanced AI technologies, potentially reducing costs and fostering innovation across various industries.",
+  "synthesizedAt": "2026-11-30T22:51:19.165Z",
   "modelUsed": "qwen2.5:7b",
   "primaryArticle": {
     "id": "huggingface-https://huggingface.co/blog/allenai/olmicro",
@@ -16,33 +16,24 @@
   },
   "supportingStories": [
     {
-      "id": "the-decoder-https://the-decoder.com/?p=43463",
-      "title": "OpenAI Advocates for Safety Standards in Superintelligence Development",
-      "link": "https://the-decoder.com/openai-would-rather-have-no-superintelligence-than-one-that-takes-control-from-humanity/",
-      "sourceName": "The Decoder",
-      "sourceId": "the-decoder",
-      "pubDate": "2026-11-30T19:38:08.000Z",
-      "badgeColor": "slate"
-    },
-    {
-      "id": "nvidia-developer-yt:video:wYLNSJ9vt64",
-      "title": "NVIDIA Unveils Post-Training Tutorial for Nemotron 3.5 Super VL to Enhance Computer-Use Agent Capabilities",
-      "link": "https://www.youtube.com/watch?v=wYLNSJ9vt64",
-      "sourceName": "NVIDIA Developer",
-      "sourceId": "nvidia-developer",
-      "pubDate": "2026-11-30T17:00:42.000Z",
-      "badgeColor": "green",
-      "angle": "Technical Deep Dive"
-    },
-    {
-      "id": "nvidia-https://developer.nvidia.com/blog/?p=125781",
-      "title": "NVIDIA Launches Nemotron 3.5 Super VL for Specialized Computer-Use Agents",
-      "link": "https://developer.nvidia.com/blog/post-train-nvidia-nemotron-3-5-super-vl-for-specialized-computer-use-agents/",
-      "sourceName": "NVIDIA Technical Blog",
-      "sourceId": "nvidia",
-      "pubDate": "2026-11-30T17:00:00.000Z",
-      "badgeColor": "emerald",
+      "id": "ars-technica-https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/",
+      "title": "Valve Cancels Steam Next Fest Amid Overwhelming AI-Enhanced Game Submissions",
+      "link": "https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/",
+      "sourceName": "Ars Technica – AI",
+      "sourceId": "ars-technica",
+      "pubDate": "2026-11-30T22:19:21.000Z",
+      "badgeColor": "orange",
       "angle": "Industry Analysis"
+    },
+    {
+      "id": "techcrunch-ai-https://techcrunch.com/?p=3192448",
+      "title": "OpenAI's Advanced Model Solves Centuries-Old Mystery, Issuing a Cautionary Note",
+      "link": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
+      "sourceName": "TechCrunch – AI",
+      "sourceId": "techcrunch-ai",
+      "pubDate": "2026-11-30T20:09:28.000Z",
+      "badgeColor": "emerald",
+      "angle": "Technical Deep Dive"
     }
   ]
 }
