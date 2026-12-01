@@ -1,39 +1,39 @@
 {
-  "headline": "OpenAI's Advanced Model Solves Centuries-Old Mystery, Issuing a Cautionary Note",
-  "summary": "OpenAI's latest model has successfully identified the author of an 1808 sketchbook, showcasing the potential of advanced AI in historical research. However, the breakthrough also raises concerns about the reliability and ethical implications of AI in such applications.",
-  "whyItMatters": "This achievement highlights the growing capabilities of AI in complex tasks, but also prompts discussions on the reliability and ethical use of such technologies in historical and academic contexts.",
-  "synthesizedAt": "2026-12-01T08:09:49.575Z",
+  "headline": "OpenAI Warns of Potential AI-Driven Encryption Breakthrough by Anthropic",
+  "summary": "OpenAI has issued a warning that Anthropic's advanced AI models have identified a theoretical weakness in lattice cryptography, a key technique for securing data against quantum computing threats. This development is commanding industry attention as it could significantly impact data security measures and proprietary encryption platforms.",
+  "whyItMatters": "This breakthrough could lead to more robust and accessible encryption methods, reducing reliance on proprietary solutions and enhancing overall data security in the face of emerging quantum computing threats.",
+  "synthesizedAt": "2026-12-01T11:16:44.299Z",
   "modelUsed": "qwen2.5:7b",
   "primaryArticle": {
-    "id": "techcrunch-ai-https://techcrunch.com/?p=3192448",
-    "title": "OpenAI's Advanced Model Solves Centuries-Old Mystery, Issuing a Cautionary Note",
-    "link": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
-    "sourceName": "TechCrunch – AI",
-    "sourceId": "techcrunch-ai",
-    "pubDate": "2026-11-30T20:09:28.000Z",
-    "badgeColor": "emerald",
-    "angle": "Historical Breakthrough"
+    "id": "the-decoder-https://the-decoder.com/?p=43473",
+    "title": "OpenAI Warns of Potential AI-Driven Encryption Breakthrough by Anthropic",
+    "link": "https://the-decoder.com/openai-warns-an-ai-encryption-breakthrough-could-melt-the-internet-as-anthropics-models-find-a-theoretical-weakness/",
+    "sourceName": "The Decoder",
+    "sourceId": "the-decoder",
+    "pubDate": "2026-12-01T10:37:11.000Z",
+    "badgeColor": "slate",
+    "angle": "Official Warning"
   },
   "supportingStories": [
     {
-      "id": "techcrunch-ai-https://techcrunch.com/?p=3193488",
-      "title": "OpenAI Supports AI Pace Calls, Skipping Government Oversight",
-      "link": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
-      "sourceName": "TechCrunch – AI",
-      "sourceId": "techcrunch-ai",
-      "pubDate": "2026-11-30T21:17:40.000Z",
-      "badgeColor": "emerald",
-      "angle": "Regulatory Implications"
+      "id": "mit-tech-review-https://www.technologyreview.com/?p=1150237",
+      "title": "Anthropic Unveils Quantum-Resistant Cryptography Breakthrough",
+      "link": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
+      "sourceName": "MIT Technology Review",
+      "sourceId": "mit-tech-review",
+      "pubDate": "2026-12-01T10:25:16.000Z",
+      "badgeColor": "red",
+      "angle": "Technical Deep Dive"
     },
     {
-      "id": "ars-technica-https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/",
-      "title": "Amazon Launches AI Agents for Enhanced Productivity in Office Suites",
-      "link": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/",
-      "sourceName": "Ars Technica – AI",
-      "sourceId": "ars-technica",
-      "pubDate": "2026-11-30T20:13:36.000Z",
-      "badgeColor": "orange",
-      "angle": "Commercial AI Integration"
+      "id": "version2-https://ing.dk/artikel/tidligere-britisk-cyberchef-om-kryptopanik-hysteriet-i-weekenden-var-derfor-ubegrundet",
+      "title": "Ex-British Cyber Chief Debunks Crypto Panic: Weekend Hysteria Was Unfounded",
+      "link": "https://ing.dk/artikel/tidligere-britisk-cyberchef-om-kryptopanik-hysteriet-i-weekenden-var-derfor-ubegrundet",
+      "sourceName": "Version2 (Ingeniøren)",
+      "sourceId": "version2",
+      "pubDate": "2026-12-01T08:06:00.000Z",
+      "badgeColor": "red",
+      "angle": "Industry Analysis"
     }
   ]
 }
