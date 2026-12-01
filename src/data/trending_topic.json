@@ -1,49 +1,29 @@
 {
-  "headline": "Open-Source AI Models Challenge Proprietary Systems, Driving Innovation and Access",
-  "summary": "A surge in open-source AI models, exemplified by Hugging Face's DR Tulu 2, is pushing the boundaries of what is possible with AI. These models are democratizing access to advanced AI capabilities, challenging the dominance of proprietary systems and fostering innovation.",
-  "whyItMatters": "This trend is crucial as it broadens the scope of AI development and deployment, making cutting-edge technologies more accessible to a wider range of developers and organizations.",
-  "synthesizedAt": "2026-12-01T17:32:57.049Z",
+  "headline": "Amazon Launches Ergo Model, Competes with Chinese AI Giants While Restricting Resale",
+  "summary": "Amazon has unveiled its new open-weight AI model, Ergo, positioning it as a competitive alternative to China's leading open-source AI models. This move is part of Amazon's broader strategy to safeguard enterprise data and challenge Chinese tech giants in the AI market.",
+  "whyItMatters": "It broadens the landscape of open-source AI models, potentially reducing the dominance of Chinese tech companies and increasing competition in the global AI market.",
+  "synthesizedAt": "2026-12-01T20:39:52.187Z",
   "modelUsed": "qwen2.5:7b",
   "primaryArticle": {
-    "id": "huggingface-https://huggingface.co/blog/allenai/dr-tulu2",
-    "title": "Hugging Face Unveils DR Tulu 2: An Open-Source Deep Research Agent Trained in Diverse Simulated Environments",
-    "link": "https://huggingface.co/blog/allenai/dr-tulu2",
-    "sourceName": "Hugging Face Blog",
-    "sourceId": "huggingface",
-    "pubDate": "2026-12-01T15:56:55.000Z",
-    "badgeColor": "yellow",
-    "angle": "Technical Deep Dive"
+    "id": "the-decoder-https://the-decoder.com/?p=43510",
+    "title": "Amazon Launches Ergo Model, Competes with Chinese AI Giants While Restricting Resale",
+    "link": "https://the-decoder.com/amazon-pitches-open-weight-model-ergo-against-chinas-top-ai-but-restricts-resellers-above-20-million/",
+    "sourceName": "The Decoder",
+    "sourceId": "the-decoder",
+    "pubDate": "2026-12-01T20:34:41.000Z",
+    "badgeColor": "slate",
+    "angle": "Official Release"
   },
   "supportingStories": [
     {
-      "id": "techcrunch-ai-https://techcrunch.com/?p=3193920",
-      "title": "US Judge Admonishes Lawyer for Overreliance on Real-Time AI in Court",
-      "link": "https://techcrunch.com/2026/12/01/us-judge-admonishes-lawyer-who-almost-entirely-depended-on-real-time-ai-use-in-court/",
+      "id": "techcrunch-ai-https://techcrunch.com/?p=3193377",
+      "title": "Amazon Unveils Ergo, Its First Open-Weight AI Model, to Safeguard Enterprise Data",
+      "link": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
       "sourceName": "TechCrunch – AI",
       "sourceId": "techcrunch-ai",
-      "pubDate": "2026-12-01T17:15:52.000Z",
+      "pubDate": "2026-12-01T17:45:00.000Z",
       "badgeColor": "emerald",
-      "angle": "Industry Analysis"
-    },
-    {
-      "id": "stanford-cs25-yt:video:svGRZtwuUs4",
-      "title": "Stanford Lecture Explores Risks and Safeguards for AI Agents in Tool and Data Access",
-      "link": "https://www.youtube.com/watch?v=svGRZtwuUs4",
-      "sourceName": "Stanford CS25 — Transformers United",
-      "sourceId": "stanford-cs25",
-      "pubDate": "2026-12-01T16:00:33.000Z",
-      "badgeColor": "red",
-      "angle": "Official Release"
-    },
-    {
-      "id": "the-decoder-https://the-decoder.com/?p=43473",
-      "title": "OpenAI Warns of Potential AI-Driven Encryption Breakthrough by Anthropic",
-      "link": "https://the-decoder.com/openai-warns-an-ai-encryption-breakthrough-could-melt-the-internet-as-anthropics-models-find-a-theoretical-weakness/",
-      "sourceName": "The Decoder",
-      "sourceId": "the-decoder",
-      "pubDate": "2026-12-01T10:37:11.000Z",
-      "badgeColor": "slate",
-      "angle": "Critical Debate"
+      "angle": "Market Competition"
     }
   ]
 }
