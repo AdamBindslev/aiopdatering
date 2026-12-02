@@ -1,8 +1,8 @@
 {
-  "headline": "Amazon's Ergo 1.1T-A55B Leads Open-Source AI Benchmark, Outpacing Competitors",
-  "summary": "Amazon's new open-source AI model, Ergo 1.1T-A55B, has set a new benchmark in US Open weights, outperforming its competitors. This advancement is driving the open-source AI movement and putting pressure on proprietary models.",
-  "whyItMatters": "It highlights the growing importance of open-source AI models and could lead to broader adoption and innovation in the industry.",
-  "synthesizedAt": "2026-12-02T02:50:57.200Z",
+  "headline": "Open-Source AI Models Gain Momentum, Challenge Proprietary Systems",
+  "summary": "A surge in open-source AI models, such as Mistral's Clipstral and Amazon's Ergo, is challenging the dominance of proprietary systems like OpenAI's Codex. This trend is driving innovation and reducing costs for developers and enterprises.",
+  "whyItMatters": "It broadens access to advanced AI capabilities, fosters competition, and could lead to more transparent and collaborative AI development practices.",
+  "synthesizedAt": "2026-12-02T05:56:50.032Z",
   "modelUsed": "qwen2.5:7b",
   "primaryArticle": {
     "id": "latent-space-urn:latent-space:post:post_c1027357-56fc-4820-93a7-9446c52eafdc",
@@ -16,13 +16,13 @@
   },
   "supportingStories": [
     {
-      "id": "simon-willison-https://simonwillison.net/2026/Dec/1/ty/",
-      "title": "ty 1.0: Astral's Python Type Checker Hits Production Readiness at OpenAI",
-      "link": "https://simonwillison.net/2026/Dec/1/ty/",
-      "sourceName": "Simon Willison",
-      "sourceId": "simon-willison",
-      "pubDate": "2026-12-01T21:53:09.000Z",
-      "badgeColor": "green",
+      "id": "the-decoder-https://the-decoder.com/?p=43518",
+      "title": "Mistral Unveils Clipstral: An Open Multimodal Embedding Model Rivaling Larger Systems",
+      "link": "https://the-decoder.com/mistral-releases-its-first-open-multimodal-embedding-model-and-it-rivals-systems-six-times-its-size/",
+      "sourceName": "The Decoder",
+      "sourceId": "the-decoder",
+      "pubDate": "2026-12-01T21:12:55.000Z",
+      "badgeColor": "slate",
       "angle": "Industry Analysis"
     },
     {
@@ -33,16 +33,7 @@
       "sourceId": "the-decoder",
       "pubDate": "2026-12-01T20:34:41.000Z",
       "badgeColor": "slate",
-      "angle": "Competitive Landscape"
-    },
-    {
-      "id": "techcrunch-ai-https://techcrunch.com/?p=3194139",
-      "title": "SpaceX Aims to Power Starmind Data Center with Bloom Fuel Cells, Bypassing Air Pollution Regulations",
-      "link": "https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations/",
-      "sourceName": "TechCrunch – AI",
-      "sourceId": "techcrunch-ai",
-      "pubDate": "2026-12-01T20:16:23.000Z",
-      "badgeColor": "emerald"
+      "angle": "Official Release"
     }
   ]
 }
