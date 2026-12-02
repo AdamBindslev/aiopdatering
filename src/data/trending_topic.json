@@ -1,8 +1,8 @@
 {
-  "headline": "Open-Source AI Models Gain Momentum, Challenge Proprietary Systems",
-  "summary": "A surge in open-source AI models, such as Mistral's Clipstral and Amazon's Ergo, is challenging the dominance of proprietary systems like OpenAI's Codex. This trend is driving innovation and reducing costs for developers and enterprises.",
-  "whyItMatters": "It broadens access to advanced AI capabilities, fosters competition, and could lead to more transparent and collaborative AI development practices.",
-  "synthesizedAt": "2026-12-02T05:56:50.032Z",
+  "headline": "Open-Source AI Models Challenge Proprietary Systems, Driving Industry Shift",
+  "summary": "A surge in open-source AI models, exemplified by Amazon's Ergo and Mistral's Clipstral, is challenging proprietary systems like Thinky and Kimi. This shift is democratizing advanced AI capabilities and driving competition in the market.",
+  "whyItMatters": "It broadens access to cutting-edge AI technologies and fosters innovation by reducing barriers to entry for developers and researchers.",
+  "synthesizedAt": "2026-12-02T09:03:27.236Z",
   "modelUsed": "qwen2.5:7b",
   "primaryArticle": {
     "id": "latent-space-urn:latent-space:post:post_c1027357-56fc-4820-93a7-9446c52eafdc",
@@ -12,19 +12,9 @@
     "sourceId": "latent-space",
     "pubDate": "2026-12-02T00:02:51.000Z",
     "badgeColor": "pink",
-    "angle": "Technical Deep Dive"
+    "angle": "Technical Breakthrough"
   },
   "supportingStories": [
-    {
-      "id": "the-decoder-https://the-decoder.com/?p=43518",
-      "title": "Mistral Unveils Clipstral: An Open Multimodal Embedding Model Rivaling Larger Systems",
-      "link": "https://the-decoder.com/mistral-releases-its-first-open-multimodal-embedding-model-and-it-rivals-systems-six-times-its-size/",
-      "sourceName": "The Decoder",
-      "sourceId": "the-decoder",
-      "pubDate": "2026-12-01T21:12:55.000Z",
-      "badgeColor": "slate",
-      "angle": "Industry Analysis"
-    },
     {
       "id": "the-decoder-https://the-decoder.com/?p=43510",
       "title": "Amazon Launches Ergo Model, Competes with Chinese AI Giants While Restricting Resale",
@@ -33,7 +23,17 @@
       "sourceId": "the-decoder",
       "pubDate": "2026-12-01T20:34:41.000Z",
       "badgeColor": "slate",
-      "angle": "Official Release"
+      "angle": "Industry Competition"
+    },
+    {
+      "id": "the-decoder-https://the-decoder.com/?p=43518",
+      "title": "Mistral Unveils Clipstral: An Open Multimodal Embedding Model Rivaling Larger Systems",
+      "link": "https://the-decoder.com/mistral-releases-its-first-open-multimodal-embedding-model-and-it-rivals-systems-six-times-its-size/",
+      "sourceName": "The Decoder",
+      "sourceId": "the-decoder",
+      "pubDate": "2026-12-01T21:12:55.000Z",
+      "badgeColor": "slate",
+      "angle": "Open-Source Innovation"
     }
   ]
 }
