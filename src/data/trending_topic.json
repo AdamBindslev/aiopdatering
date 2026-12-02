@@ -1,39 +1,48 @@
 {
-  "headline": "Amazon's Ergo Model Emerges as New Open-Weights Benchmark, Outpacing Competitors",
-  "summary": "Amazon's Ergo 1.1T-A55B has set a new benchmark in open-weights AI models, surpassing its competitors in performance. This advancement is driving innovation and competition in the AI industry, particularly in the realm of open-source models.",
-  "whyItMatters": "It highlights the growing importance of open-source AI models and sets a new standard for performance, potentially influencing the direction of AI development and deployment.",
-  "synthesizedAt": "2026-12-02T12:10:39.303Z",
+  "headline": "OpenAI's Dots Expansion Challenges Industry Norms Globally",
+  "summary": "OpenAI has rolled out its Dots AI assistants in the European Economic Area, outpacing competitors and introducing a new always-on, proactive assistant model. This move is reshaping the AI landscape by offering real-time, integrated AI support, potentially disrupting traditional chatbot and assistant services.",
+  "whyItMatters": "This expansion underscores OpenAI's strategic push into the enterprise and consumer markets, setting a new standard for AI integration and potentially influencing the future of AI-powered assistance.",
+  "synthesizedAt": "2026-12-02T15:20:16.834Z",
   "modelUsed": "qwen2.5:7b",
   "primaryArticle": {
-    "id": "latent-space-urn:latent-space:post:post_c1027357-56fc-4820-93a7-9446c52eafdc",
-    "title": "Amazon's Ergo 1.1T-A55B Sets New US Open Weights Benchmark, Outpacing Competitors",
-    "link": "https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky/",
-    "sourceName": "Latent Space (Swyx & Alessio)",
-    "sourceId": "latent-space",
-    "pubDate": "2026-12-02T00:02:51.000Z",
-    "badgeColor": "pink",
-    "angle": "Hands-on Benchmark"
+    "id": "the-decoder-https://the-decoder.com/?p=43548",
+    "title": "OpenAI Pioneers European Deployment of Always-On AI Assistants Ahead of Competitors",
+    "link": "https://the-decoder.com/openai-gets-a-head-start-over-meta-and-anthropic-in-bringing-always-on-ai-assistants-to-european-consumers/",
+    "sourceName": "The Decoder",
+    "sourceId": "the-decoder",
+    "pubDate": "2026-12-02T14:43:22.000Z",
+    "badgeColor": "slate",
+    "angle": "Official Launch"
   },
   "supportingStories": [
     {
-      "id": "the-decoder-https://the-decoder.com/?p=43510",
-      "title": "Amazon Launches Ergo Model, Competes with Chinese AI Giants While Restricting Resale",
-      "link": "https://the-decoder.com/amazon-pitches-open-weight-model-ergo-against-chinas-top-ai-but-restricts-resellers-above-20-million/",
-      "sourceName": "The Decoder",
-      "sourceId": "the-decoder",
-      "pubDate": "2026-12-01T20:34:41.000Z",
-      "badgeColor": "slate",
+      "id": "openai-channel-yt:video:p-44TsNnK6A",
+      "title": "OpenAI Expands Dots Availability to All Plus, Pro, Business, and Enterprise Users Worldwide",
+      "link": "https://www.youtube.com/watch?v=p-44TsNnK6A",
+      "sourceName": "OpenAI (YouTube)",
+      "sourceId": "openai-channel",
+      "pubDate": "2026-12-02T14:54:43.000Z",
+      "badgeColor": "emerald",
       "angle": "Industry Analysis"
     },
     {
-      "id": "the-decoder-https://the-decoder.com/?p=43518",
-      "title": "Mistral Unveils Clipstral: An Open Multimodal Embedding Model Rivaling Larger Systems",
-      "link": "https://the-decoder.com/mistral-releases-its-first-open-multimodal-embedding-model-and-it-rivals-systems-six-times-its-size/",
-      "sourceName": "The Decoder",
-      "sourceId": "the-decoder",
-      "pubDate": "2026-12-01T21:12:55.000Z",
-      "badgeColor": "slate",
-      "angle": "Official Release"
+      "id": "techcrunch-ai-https://techcrunch.com/?p=3194280",
+      "title": "OpenAI Introduces Dots Agent in ChatGPT Plus Update",
+      "link": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
+      "sourceName": "TechCrunch – AI",
+      "sourceId": "techcrunch-ai",
+      "pubDate": "2026-12-02T14:35:00.000Z",
+      "badgeColor": "emerald",
+      "angle": "Technical Deep Dive"
+    },
+    {
+      "id": "techcrunch-ai-https://techcrunch.com/?p=3194268",
+      "title": "Motional Launches Fully Driverless Robotaxi Service in Las Vegas via Uber",
+      "link": "https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/",
+      "sourceName": "TechCrunch – AI",
+      "sourceId": "techcrunch-ai",
+      "pubDate": "2026-12-02T13:00:00.000Z",
+      "badgeColor": "emerald"
     }
   ]
 }
