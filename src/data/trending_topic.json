@@ -1,49 +1,48 @@
 {
-  "headline": "Amazon Launches Ergo Model, Competes with Open-Source Giants",
-  "summary": "Amazon has unveiled its new open-weight AI model, Ergo, positioning it as a competitive alternative to China's leading open-source AI models like Kimi. This move is part of a broader trend of major tech companies developing and releasing open-source AI models to expand their influence and reduce reliance on proprietary platforms.",
-  "whyItMatters": "It underscores the growing importance of open-source AI models in the industry and highlights Amazon's strategic shift towards more transparent AI development.",
-  "synthesizedAt": "2026-12-01T23:45:03.452Z",
+  "headline": "Amazon's Ergo 1.1T-A55B Leads Open-Source AI Benchmark, Outpacing Competitors",
+  "summary": "Amazon's new open-source AI model, Ergo 1.1T-A55B, has set a new benchmark in US Open weights, outperforming its competitors. This advancement is driving the open-source AI movement and putting pressure on proprietary models.",
+  "whyItMatters": "It highlights the growing importance of open-source AI models and could lead to broader adoption and innovation in the industry.",
+  "synthesizedAt": "2026-12-02T02:50:57.200Z",
   "modelUsed": "qwen2.5:7b",
   "primaryArticle": {
-    "id": "the-decoder-https://the-decoder.com/?p=43510",
-    "title": "Amazon Launches Ergo Model, Competes with Chinese AI Giants While Restricting Resale",
-    "link": "https://the-decoder.com/amazon-pitches-open-weight-model-ergo-against-chinas-top-ai-but-restricts-resellers-above-20-million/",
-    "sourceName": "The Decoder",
-    "sourceId": "the-decoder",
-    "pubDate": "2026-12-01T20:34:41.000Z",
-    "badgeColor": "slate",
-    "angle": "Official Launch"
+    "id": "latent-space-urn:latent-space:post:post_c1027357-56fc-4820-93a7-9446c52eafdc",
+    "title": "Amazon's Ergo 1.1T-A55B Sets New US Open Weights Benchmark, Outpacing Competitors",
+    "link": "https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky/",
+    "sourceName": "Latent Space (Swyx & Alessio)",
+    "sourceId": "latent-space",
+    "pubDate": "2026-12-02T00:02:51.000Z",
+    "badgeColor": "pink",
+    "angle": "Technical Deep Dive"
   },
   "supportingStories": [
     {
-      "id": "openai-channel-yt:video:JlOGuapN_5k",
-      "title": "Cooking with Codex: OpenAI Demonstrates Interactive AI Simulations and Enhanced Image Generation",
-      "link": "https://www.youtube.com/watch?v=JlOGuapN_5k",
-      "sourceName": "OpenAI (YouTube)",
-      "sourceId": "openai-channel",
-      "pubDate": "2026-12-01T19:24:18.000Z",
-      "badgeColor": "emerald",
+      "id": "simon-willison-https://simonwillison.net/2026/Dec/1/ty/",
+      "title": "ty 1.0: Astral's Python Type Checker Hits Production Readiness at OpenAI",
+      "link": "https://simonwillison.net/2026/Dec/1/ty/",
+      "sourceName": "Simon Willison",
+      "sourceId": "simon-willison",
+      "pubDate": "2026-12-01T21:53:09.000Z",
+      "badgeColor": "green",
       "angle": "Industry Analysis"
     },
     {
-      "id": "techcrunch-ai-https://techcrunch.com/?p=3194081",
-      "title": "OpenAI and Anthropic AI Agents Show Lower Cheating Rates in New Safety Evaluations",
-      "link": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
-      "sourceName": "TechCrunch – AI",
-      "sourceId": "techcrunch-ai",
-      "pubDate": "2026-12-01T18:59:25.000Z",
-      "badgeColor": "emerald",
+      "id": "the-decoder-https://the-decoder.com/?p=43510",
+      "title": "Amazon Launches Ergo Model, Competes with Chinese AI Giants While Restricting Resale",
+      "link": "https://the-decoder.com/amazon-pitches-open-weight-model-ergo-against-chinas-top-ai-but-restricts-resellers-above-20-million/",
+      "sourceName": "The Decoder",
+      "sourceId": "the-decoder",
+      "pubDate": "2026-12-01T20:34:41.000Z",
+      "badgeColor": "slate",
       "angle": "Competitive Landscape"
     },
     {
-      "id": "techcrunch-ai-https://techcrunch.com/?p=3193377",
-      "title": "Amazon Unveils Ergo, Its First Open-Weight AI Model, to Safeguard Enterprise Data",
-      "link": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
+      "id": "techcrunch-ai-https://techcrunch.com/?p=3194139",
+      "title": "SpaceX Aims to Power Starmind Data Center with Bloom Fuel Cells, Bypassing Air Pollution Regulations",
+      "link": "https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations/",
       "sourceName": "TechCrunch – AI",
       "sourceId": "techcrunch-ai",
-      "pubDate": "2026-12-01T17:45:00.000Z",
-      "badgeColor": "emerald",
-      "angle": "Market Response"
+      "pubDate": "2026-12-01T20:16:23.000Z",
+      "badgeColor": "emerald"
     }
   ]
 }
