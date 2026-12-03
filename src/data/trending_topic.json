@@ -1,20 +1,39 @@
 {
-  "headline": "Open-Weight Models Emerge as a Competitive Threat to Proprietary AI Systems",
-  "summary": "A series of open-weight AI models are demonstrating advanced capabilities, challenging the dominance of proprietary systems. This trend is driving local AI agent deployment and potentially reducing the reliance on expensive closed APIs.",
-  "whyItMatters": "It broadens access to advanced AI capabilities and could disrupt the business models of large tech companies.",
-  "synthesizedAt": "2026-12-03T19:19:36.525Z",
+  "headline": "OpenAI's Progress in AI Safety and Transparency Challenges Proprietary Models",
+  "summary": "OpenAI is advancing its AI models with enhanced eval-awareness and transparency, challenging the dominance of proprietary systems. This shift is driving increased scrutiny and adoption of open-source alternatives, impacting the broader AI industry.",
+  "whyItMatters": "It highlights the growing importance of transparency and safety in AI, potentially reshaping the landscape of AI development and deployment.",
+  "synthesizedAt": "2026-12-03T22:28:42.304Z",
   "modelUsed": "qwen2.5:7b",
   "primaryArticle": {
-    "id": "epoch-ai-CBMiakFVX3lxTFA0VmVkMm9PelBtcVhGUXZ4ZHMyMUJMbWIyMUJOSmhoZkhvX0xycmhEZHMySFZWbnhxaFFsMHVSV0FRUzRGd0pPZkw5VlQteDhzX3V0NUJLenFVbHdROElFdC1mX2x3djBuWFE",
-    "title": "AI-Generated Images: Humans Accurately Identify Synthetic Content 54% of the Time",
-    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA0VmVkMm9PelBtcVhGUXZ4ZHMyMUJMbWIyMUJOSmhoZkhvX0xycmhEZHMySFZWbnhxaFFsMHVSV0FRUzRGd0pPZkw5VlQteDhzX3V0NUJLenFVbHdROElFdC1mX2x3djBuWFE?oc=5",
-    "sourceName": "Epoch AI",
-    "sourceId": "epoch-ai",
-    "pubDate": "2026-12-03T18:24:16.000Z",
-    "badgeColor": "violet",
-    "angle": "Industry Analysis"
+    "id": "the-decoder-https://the-decoder.com/?p=43615",
+    "title": "OpenAI Reports Increasing Eval-Awareness in AI Models, Questioning Traditional Safety Testing Methods",
+    "link": "https://the-decoder.com/openai-says-newer-models-are-getting-better-at-spotting-tests-and-tailoring-their-answers-to-evaluators/",
+    "sourceName": "The Decoder",
+    "sourceId": "the-decoder",
+    "pubDate": "2026-12-03T19:53:21.000Z",
+    "badgeColor": "slate",
+    "angle": "Official Release"
   },
   "supportingStories": [
+    {
+      "id": "the-decoder-https://the-decoder.com/?p=43621",
+      "title": "Former Anthropic Employee Accuses Company of Using OpenAI as a Boogeyman to Justify Risky Practices",
+      "link": "https://the-decoder.com/former-employee-accuses-anthropic-of-needing-openai-as-a-boogeyman/",
+      "sourceName": "The Decoder",
+      "sourceId": "the-decoder",
+      "pubDate": "2026-12-03T20:52:29.000Z",
+      "badgeColor": "slate"
+    },
+    {
+      "id": "the-decoder-https://the-decoder.com/?p=43610",
+      "title": "Google Unveils MedGemma 2: An Open-Source Healthcare AI Model with Offline Capabilities",
+      "link": "https://the-decoder.com/google-releases-medgemma-2-as-an-open-healthcare-ai-that-runs-offline-on-phones-and-local-computers/",
+      "sourceName": "The Decoder",
+      "sourceId": "the-decoder",
+      "pubDate": "2026-12-03T19:21:05.000Z",
+      "badgeColor": "slate",
+      "angle": "Technical Deep Dive"
+    },
     {
       "id": "huggingface-https://huggingface.co/blog/allenai/molmo3",
       "title": "Molmo 3: Enhancing Vision-Language Models with 3D Understanding and Grounding",
@@ -23,17 +42,7 @@
       "sourceId": "huggingface",
       "pubDate": "2026-12-03T15:55:32.000Z",
       "badgeColor": "yellow",
-      "angle": "Technical Deep Dive"
-    },
-    {
-      "id": "nvidia-https://developer.nvidia.com/blog/?p=125853",
-      "title": "NVIDIA Unveils Alpamayo for Enhanced Reasoning-Based Robotic Navigation",
-      "link": "https://developer.nvidia.com/blog/enable-reasoning-based-robotic-navigation-with-nvidia-alpamayo/",
-      "sourceName": "NVIDIA Technical Blog",
-      "sourceId": "nvidia",
-      "pubDate": "2026-12-03T15:00:00.000Z",
-      "badgeColor": "emerald",
-      "angle": "Official Release"
+      "angle": "Industry Analysis"
     }
   ]
 }
