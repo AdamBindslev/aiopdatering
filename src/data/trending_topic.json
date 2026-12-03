@@ -1,8 +1,8 @@
 {
-  "headline": "Post-Quantum Cryptography Transition Sparks Industry Urgency",
-  "summary": "Leading tech firms are transitioning to post-quantum cryptography in response to potential quantum threats, signaling a significant shift in cybersecurity strategies. This move is driving urgent action across the industry to protect against quantum attacks.",
-  "whyItMatters": "It underscores the critical need for robust cybersecurity measures and could accelerate the adoption of post-quantum cryptographic techniques, impacting the entire tech industry.",
-  "synthesizedAt": "2026-12-03T06:54:07.967Z",
+  "headline": "Post-Quantum Cryptography Transition Gains Momentum Across Tech Firms",
+  "summary": "Leading tech companies are rapidly transitioning to post-quantum cryptography to protect against potential quantum threats, with urgent calls for industry-wide adoption. This shift is driving significant changes in encryption strategies and security protocols.",
+  "whyItMatters": "It ensures long-term security for sensitive data and critical infrastructure, prompting a major overhaul in cryptographic standards and practices.",
+  "synthesizedAt": "2026-12-03T09:58:19.427Z",
   "modelUsed": "qwen2.5:7b",
   "primaryArticle": {
     "id": "latent-space-urn:latent-space:post:post_3f6c7668-1aca-4b50-8a16-799264f3565c",
@@ -12,38 +12,37 @@
     "sourceId": "latent-space",
     "pubDate": "2026-12-03T06:03:43.000Z",
     "badgeColor": "pink",
-    "angle": "Industry Analysis"
+    "angle": "Official Announcement"
   },
   "supportingStories": [
     {
-      "id": "simon-willison-https://simonwillison.net/2026/Dec/3/matthew-prince/",
-      "title": "Urgent Briefing on Post-Quantum Cryptography Systems",
-      "link": "https://simonwillison.net/2026/Dec/3/matthew-prince/",
-      "sourceName": "Simon Willison",
-      "sourceId": "simon-willison",
-      "pubDate": "2026-12-03T05:06:41.000Z",
-      "badgeColor": "green",
-      "angle": "Technical Deep Dive"
-    },
-    {
-      "id": "arxiv-cl-oai:arXiv.org:2612.02832v1",
-      "title": "LIM-Fuse: New Method for Automated Detection of Lexical Hate Speech via Anchor Identification and Multi-Source Fusion",
-      "link": "https://arxiv.org/abs/2612.02832",
+      "id": "arxiv-cl-oai:arXiv.org:2612.02673v1",
+      "title": "DualBO: Enhancing Prompt Optimization with Diversity-Aware Candidate Generation and Semantics-Behavior Coupled Bayesian Optimization",
+      "link": "https://arxiv.org/abs/2612.02673",
       "sourceName": "arXiv cs.CL (Sprog & LLM)",
       "sourceId": "arxiv-cl",
       "pubDate": "2026-12-03T05:00:00.000Z",
       "badgeColor": "zinc",
-      "angle": "Official Statement"
+      "angle": "Technical Deep Dive"
     },
     {
-      "id": "anthropic-CBMifEFVX3lxTFBpVDM3YUpPdzNMNnQxZEFFZUh6TDN4X254UGZuQUYwLWFiZk9SRUgwTHkxczJKeTh6ZnpKRkhNNmNvWk9xTWdsb0UxTjFNNTVjVVNMcVZnempLR1JiN1JLRzY1M3JtR3VIOUVMZE1ScngwLUpJWEpFOHZuNEY",
-      "title": "Anthropic Issues Joint Statement on Transition to Post-Quantum Cryptography",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBpVDM3YUpPdzNMNnQxZEFFZUh6TDN4X254UGZuQUYwLWFiZk9SRUgwTHkxczJKeTh6ZnpKRkhNNmNvWk9xTWdsb0UxTjFNNTVjVVNMcVZnempLR1JiN1JLRzY1M3JtR3VIOUVMZE1ScngwLUpJWEpFOHZuNEY?oc=5",
-      "sourceName": "Anthropic",
-      "sourceId": "anthropic",
-      "pubDate": "2026-12-03T03:24:45.000Z",
-      "badgeColor": "amber",
-      "angle": "Joint Statement"
+      "id": "arxiv-cl-oai:arXiv.org:2612.02814v1",
+      "title": "RLHF-Optimized Models Introduce Inference-Time Planning for Multi-Turn Dialogues",
+      "link": "https://arxiv.org/abs/2612.02814",
+      "sourceName": "arXiv cs.CL (Sprog & LLM)",
+      "sourceId": "arxiv-cl",
+      "pubDate": "2026-12-03T05:00:00.000Z",
+      "badgeColor": "zinc",
+      "angle": "Industry Analysis"
+    },
+    {
+      "id": "arxiv-cl-oai:arXiv.org:2612.02821v1",
+      "title": "DR Tulu 2: Enhancing Scalability of Deep Research Agents in Long-Horizon Reinforcement Learning",
+      "link": "https://arxiv.org/abs/2612.02821",
+      "sourceName": "arXiv cs.CL (Sprog & LLM)",
+      "sourceId": "arxiv-cl",
+      "pubDate": "2026-12-03T05:00:00.000Z",
+      "badgeColor": "zinc"
     }
   ]
 }
