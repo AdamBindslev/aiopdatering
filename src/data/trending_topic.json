@@ -1,48 +1,48 @@
 {
-  "headline": "Post-Quantum Cryptography Transition Gains Momentum Across Tech Firms",
-  "summary": "Leading tech companies are rapidly transitioning to post-quantum cryptography to protect against potential quantum threats, with urgent calls for industry-wide adoption. This shift is driving significant changes in encryption strategies and security protocols.",
-  "whyItMatters": "It ensures long-term security for sensitive data and critical infrastructure, prompting a major overhaul in cryptographic standards and practices.",
-  "synthesizedAt": "2026-12-03T09:58:19.427Z",
+  "headline": "Quantum-Secure Cryptography Urgently Required as AI Exploits Weaknesses",
+  "summary": "Government agencies and tech companies are issuing urgent warnings about the vulnerabilities in current encryption methods, driven by recent AI discoveries. This is prompting a rapid transition to post-quantum cryptography to ensure security in the face of quantum threats.",
+  "whyItMatters": "This shift is critical for maintaining data security and trust in the AI era, influencing both industry practices and regulatory frameworks.",
+  "synthesizedAt": "2026-12-03T13:05:25.950Z",
   "modelUsed": "qwen2.5:7b",
   "primaryArticle": {
-    "id": "latent-space-urn:latent-space:post:post_3f6c7668-1aca-4b50-8a16-799264f3565c",
-    "title": "Urgent Call to Action: Major Tech Firms Transition to Post-Quantum Cryptography",
-    "link": "https://latent.space/p/ainews-nsa-frontier-labs-and-hyperscalers-raise-highest-alert-to-move-to-post-quantum-cryptography-n/",
-    "sourceName": "Latent Space (Swyx & Alessio)",
-    "sourceId": "latent-space",
-    "pubDate": "2026-12-03T06:03:43.000Z",
-    "badgeColor": "pink",
-    "angle": "Official Announcement"
+    "id": "version2-https://ing.dk/artikel/nsa-slaar-alarm-ai-har-fundet-svagheder-i-krypteringen-internettet-hviler-paa",
+    "title": "NSA Issues Urgent Warning: AI Reveals Vulnerabilities in Internet Encryption",
+    "link": "https://ing.dk/artikel/nsa-slaar-alarm-ai-har-fundet-svagheder-i-krypteringen-internettet-hviler-paa",
+    "sourceName": "Version2 (Ingeniøren)",
+    "sourceId": "version2",
+    "pubDate": "2026-12-03T12:55:15.000Z",
+    "badgeColor": "red",
+    "angle": "Government Warning"
   },
   "supportingStories": [
     {
-      "id": "arxiv-cl-oai:arXiv.org:2612.02673v1",
-      "title": "DualBO: Enhancing Prompt Optimization with Diversity-Aware Candidate Generation and Semantics-Behavior Coupled Bayesian Optimization",
-      "link": "https://arxiv.org/abs/2612.02673",
-      "sourceName": "arXiv cs.CL (Sprog & LLM)",
-      "sourceId": "arxiv-cl",
-      "pubDate": "2026-12-03T05:00:00.000Z",
-      "badgeColor": "zinc",
-      "angle": "Technical Deep Dive"
+      "id": "the-decoder-https://the-decoder.com/?p=43579",
+      "title": "US Cyber Agencies Warn of AI Threats to Encryption Systems",
+      "link": "https://the-decoder.com/nsa-cisa-and-oncd-warn-of-ai-risks-to-current-encryption-systems/",
+      "sourceName": "The Decoder",
+      "sourceId": "the-decoder",
+      "pubDate": "2026-12-03T10:02:11.000Z",
+      "badgeColor": "slate",
+      "angle": "Technical Analysis"
     },
     {
-      "id": "arxiv-cl-oai:arXiv.org:2612.02814v1",
-      "title": "RLHF-Optimized Models Introduce Inference-Time Planning for Multi-Turn Dialogues",
-      "link": "https://arxiv.org/abs/2612.02814",
-      "sourceName": "arXiv cs.CL (Sprog & LLM)",
-      "sourceId": "arxiv-cl",
-      "pubDate": "2026-12-03T05:00:00.000Z",
-      "badgeColor": "zinc",
-      "angle": "Industry Analysis"
+      "id": "latent-space-urn:latent-space:post:post_3f6c7668-1aca-4b50-8a16-799264f3565c",
+      "title": "Urgent Call to Action: Major Tech Firms Transition to Post-Quantum Cryptography",
+      "link": "https://latent.space/p/ainews-nsa-frontier-labs-and-hyperscalers-raise-highest-alert-to-move-to-post-quantum-cryptography-n/",
+      "sourceName": "Latent Space (Swyx & Alessio)",
+      "sourceId": "latent-space",
+      "pubDate": "2026-12-03T06:03:43.000Z",
+      "badgeColor": "pink",
+      "angle": "Industry Response"
     },
     {
-      "id": "arxiv-cl-oai:arXiv.org:2612.02821v1",
-      "title": "DR Tulu 2: Enhancing Scalability of Deep Research Agents in Long-Horizon Reinforcement Learning",
-      "link": "https://arxiv.org/abs/2612.02821",
-      "sourceName": "arXiv cs.CL (Sprog & LLM)",
-      "sourceId": "arxiv-cl",
-      "pubDate": "2026-12-03T05:00:00.000Z",
-      "badgeColor": "zinc"
+      "id": "simon-willison-https://simonwillison.net/2026/Dec/3/matthew-prince/",
+      "title": "Urgent Briefing on Post-Quantum Cryptography Systems",
+      "link": "https://simonwillison.net/2026/Dec/3/matthew-prince/",
+      "sourceName": "Simon Willison",
+      "sourceId": "simon-willison",
+      "pubDate": "2026-12-03T05:06:41.000Z",
+      "badgeColor": "green"
     }
   ]
 }
