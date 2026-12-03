@@ -1,18 +1,18 @@
 {
-  "headline": "NVIDIA's OpenShell Framework Puts Pressure on Proprietary AI Safety Solutions",
-  "summary": "NVIDIA has launched OpenShell, a safety framework for AI agents, which is gaining traction and putting pressure on proprietary closed-API models. This shift is accelerating local AI agent deployment and reducing dependence on expensive commercial platforms.",
-  "whyItMatters": "It broadens access to advanced safety features and reduces costs for developers, potentially reshaping the AI industry's landscape.",
-  "synthesizedAt": "2026-12-03T16:16:47.895Z",
+  "headline": "Open-Weight Models Emerge as a Competitive Threat to Proprietary AI Systems",
+  "summary": "A series of open-weight AI models are demonstrating advanced capabilities, challenging the dominance of proprietary systems. This trend is driving local AI agent deployment and potentially reducing the reliance on expensive closed APIs.",
+  "whyItMatters": "It broadens access to advanced AI capabilities and could disrupt the business models of large tech companies.",
+  "synthesizedAt": "2026-12-03T19:19:36.525Z",
   "modelUsed": "qwen2.5:7b",
   "primaryArticle": {
-    "id": "nvidia-developer-yt:video:KZol-SZsHCo",
-    "title": "NVIDIA Introduces OpenShell: A Safety Framework for AI Agents",
-    "link": "https://www.youtube.com/shorts/KZol-SZsHCo",
-    "sourceName": "NVIDIA Developer",
-    "sourceId": "nvidia-developer",
-    "pubDate": "2026-12-03T15:15:01.000Z",
-    "badgeColor": "green",
-    "angle": "Official Release"
+    "id": "epoch-ai-CBMiakFVX3lxTFA0VmVkMm9PelBtcVhGUXZ4ZHMyMUJMbWIyMUJOSmhoZkhvX0xycmhEZHMySFZWbnhxaFFsMHVSV0FRUzRGd0pPZkw5VlQteDhzX3V0NUJLenFVbHdROElFdC1mX2x3djBuWFE",
+    "title": "AI-Generated Images: Humans Accurately Identify Synthetic Content 54% of the Time",
+    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA0VmVkMm9PelBtcVhGUXZ4ZHMyMUJMbWIyMUJOSmhoZkhvX0xycmhEZHMySFZWbnhxaFFsMHVSV0FRUzRGd0pPZkw5VlQteDhzX3V0NUJLenFVbHdROElFdC1mX2x3djBuWFE?oc=5",
+    "sourceName": "Epoch AI",
+    "sourceId": "epoch-ai",
+    "pubDate": "2026-12-03T18:24:16.000Z",
+    "badgeColor": "violet",
+    "angle": "Industry Analysis"
   },
   "supportingStories": [
     {
@@ -22,7 +22,8 @@
       "sourceName": "Hugging Face Blog",
       "sourceId": "huggingface",
       "pubDate": "2026-12-03T15:55:32.000Z",
-      "badgeColor": "yellow"
+      "badgeColor": "yellow",
+      "angle": "Technical Deep Dive"
     },
     {
       "id": "nvidia-https://developer.nvidia.com/blog/?p=125853",
@@ -32,27 +33,7 @@
       "sourceId": "nvidia",
       "pubDate": "2026-12-03T15:00:00.000Z",
       "badgeColor": "emerald",
-      "angle": "Technical Deep Dive"
-    },
-    {
-      "id": "openai-channel-yt:video:QJC_-z-UkeU",
-      "title": "NightFalcon: OpenAI and Intuit’s AI-Powered Security Review System Identifies 87% Confirmed Vulnerabilities",
-      "link": "https://www.youtube.com/shorts/QJC_-z-UkeU",
-      "sourceName": "OpenAI (YouTube)",
-      "sourceId": "openai-channel",
-      "pubDate": "2026-12-03T14:03:53.000Z",
-      "badgeColor": "emerald",
-      "angle": "Case Study"
-    },
-    {
-      "id": "openai-https://openai.com/business/customer-stories/intuit",
-      "title": "Intuit and OpenAI Unveil NightFalcon: A Joint Solution for Securing Complex Workflows",
-      "link": "https://openai.com/business/customer-stories/intuit",
-      "sourceName": "OpenAI News",
-      "sourceId": "openai",
-      "pubDate": "2026-12-03T14:00:00.000Z",
-      "badgeColor": "emerald",
-      "angle": "Joint Development"
+      "angle": "Official Release"
     }
   ]
 }
