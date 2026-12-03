@@ -1,48 +1,58 @@
 {
-  "headline": "Quantum-Secure Cryptography Urgently Required as AI Exploits Weaknesses",
-  "summary": "Government agencies and tech companies are issuing urgent warnings about the vulnerabilities in current encryption methods, driven by recent AI discoveries. This is prompting a rapid transition to post-quantum cryptography to ensure security in the face of quantum threats.",
-  "whyItMatters": "This shift is critical for maintaining data security and trust in the AI era, influencing both industry practices and regulatory frameworks.",
-  "synthesizedAt": "2026-12-03T13:05:25.950Z",
+  "headline": "NVIDIA's OpenShell Framework Puts Pressure on Proprietary AI Safety Solutions",
+  "summary": "NVIDIA has launched OpenShell, a safety framework for AI agents, which is gaining traction and putting pressure on proprietary closed-API models. This shift is accelerating local AI agent deployment and reducing dependence on expensive commercial platforms.",
+  "whyItMatters": "It broadens access to advanced safety features and reduces costs for developers, potentially reshaping the AI industry's landscape.",
+  "synthesizedAt": "2026-12-03T16:16:47.895Z",
   "modelUsed": "qwen2.5:7b",
   "primaryArticle": {
-    "id": "version2-https://ing.dk/artikel/nsa-slaar-alarm-ai-har-fundet-svagheder-i-krypteringen-internettet-hviler-paa",
-    "title": "NSA Issues Urgent Warning: AI Reveals Vulnerabilities in Internet Encryption",
-    "link": "https://ing.dk/artikel/nsa-slaar-alarm-ai-har-fundet-svagheder-i-krypteringen-internettet-hviler-paa",
-    "sourceName": "Version2 (Ingeniøren)",
-    "sourceId": "version2",
-    "pubDate": "2026-12-03T12:55:15.000Z",
-    "badgeColor": "red",
-    "angle": "Government Warning"
+    "id": "nvidia-developer-yt:video:KZol-SZsHCo",
+    "title": "NVIDIA Introduces OpenShell: A Safety Framework for AI Agents",
+    "link": "https://www.youtube.com/shorts/KZol-SZsHCo",
+    "sourceName": "NVIDIA Developer",
+    "sourceId": "nvidia-developer",
+    "pubDate": "2026-12-03T15:15:01.000Z",
+    "badgeColor": "green",
+    "angle": "Official Release"
   },
   "supportingStories": [
     {
-      "id": "the-decoder-https://the-decoder.com/?p=43579",
-      "title": "US Cyber Agencies Warn of AI Threats to Encryption Systems",
-      "link": "https://the-decoder.com/nsa-cisa-and-oncd-warn-of-ai-risks-to-current-encryption-systems/",
-      "sourceName": "The Decoder",
-      "sourceId": "the-decoder",
-      "pubDate": "2026-12-03T10:02:11.000Z",
-      "badgeColor": "slate",
-      "angle": "Technical Analysis"
+      "id": "huggingface-https://huggingface.co/blog/allenai/molmo3",
+      "title": "Molmo 3: Enhancing Vision-Language Models with 3D Understanding and Grounding",
+      "link": "https://huggingface.co/blog/allenai/molmo3",
+      "sourceName": "Hugging Face Blog",
+      "sourceId": "huggingface",
+      "pubDate": "2026-12-03T15:55:32.000Z",
+      "badgeColor": "yellow"
     },
     {
-      "id": "latent-space-urn:latent-space:post:post_3f6c7668-1aca-4b50-8a16-799264f3565c",
-      "title": "Urgent Call to Action: Major Tech Firms Transition to Post-Quantum Cryptography",
-      "link": "https://latent.space/p/ainews-nsa-frontier-labs-and-hyperscalers-raise-highest-alert-to-move-to-post-quantum-cryptography-n/",
-      "sourceName": "Latent Space (Swyx & Alessio)",
-      "sourceId": "latent-space",
-      "pubDate": "2026-12-03T06:03:43.000Z",
-      "badgeColor": "pink",
-      "angle": "Industry Response"
+      "id": "nvidia-https://developer.nvidia.com/blog/?p=125853",
+      "title": "NVIDIA Unveils Alpamayo for Enhanced Reasoning-Based Robotic Navigation",
+      "link": "https://developer.nvidia.com/blog/enable-reasoning-based-robotic-navigation-with-nvidia-alpamayo/",
+      "sourceName": "NVIDIA Technical Blog",
+      "sourceId": "nvidia",
+      "pubDate": "2026-12-03T15:00:00.000Z",
+      "badgeColor": "emerald",
+      "angle": "Technical Deep Dive"
     },
     {
-      "id": "simon-willison-https://simonwillison.net/2026/Dec/3/matthew-prince/",
-      "title": "Urgent Briefing on Post-Quantum Cryptography Systems",
-      "link": "https://simonwillison.net/2026/Dec/3/matthew-prince/",
-      "sourceName": "Simon Willison",
-      "sourceId": "simon-willison",
-      "pubDate": "2026-12-03T05:06:41.000Z",
-      "badgeColor": "green"
+      "id": "openai-channel-yt:video:QJC_-z-UkeU",
+      "title": "NightFalcon: OpenAI and Intuit’s AI-Powered Security Review System Identifies 87% Confirmed Vulnerabilities",
+      "link": "https://www.youtube.com/shorts/QJC_-z-UkeU",
+      "sourceName": "OpenAI (YouTube)",
+      "sourceId": "openai-channel",
+      "pubDate": "2026-12-03T14:03:53.000Z",
+      "badgeColor": "emerald",
+      "angle": "Case Study"
+    },
+    {
+      "id": "openai-https://openai.com/business/customer-stories/intuit",
+      "title": "Intuit and OpenAI Unveil NightFalcon: A Joint Solution for Securing Complex Workflows",
+      "link": "https://openai.com/business/customer-stories/intuit",
+      "sourceName": "OpenAI News",
+      "sourceId": "openai",
+      "pubDate": "2026-12-03T14:00:00.000Z",
+      "badgeColor": "emerald",
+      "angle": "Joint Development"
     }
   ]
 }
