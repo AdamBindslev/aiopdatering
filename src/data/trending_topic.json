@@ -1,29 +1,69 @@
 {
-  "headline": "OpenAI's GPT-Live Dominates AI Innovation at AWS re:Invent",
-  "summary": "OpenAI showcased GPT-Live at AWS re:Invent, highlighting real-time interaction and backend delegation capabilities. This innovation is driving local AI agent deployment and setting new standards for conversational AI.",
-  "whyItMatters": "GPT-Live's advancements are expanding the capabilities of conversational AI, making real-time interaction and backend delegation more accessible, which could significantly impact the industry's future.",
-  "synthesizedAt": "2026-12-04T04:39:44.258Z",
+  "headline": "OpenAI Expands ChatGPT Integration Capabilities Across Platforms",
+  "summary": "OpenAI is continuously expanding the integration of ChatGPT into various applications and platforms, showcasing real-time data synchronization, voice command capabilities, and backend delegation techniques. This trend is driving broader adoption and enhancing user interaction across multiple industries.",
+  "whyItMatters": "It underscores OpenAI's commitment to making AI more accessible and versatile, potentially revolutionizing how businesses and individuals interact with AI technologies.",
+  "synthesizedAt": "2026-12-04T07:46:12.012Z",
   "modelUsed": "qwen2.5:7b",
   "primaryArticle": {
-    "id": "openai-channel-yt:video:Rfe_6ItDEiI",
-    "title": "OpenAI Unveils Latest Innovations at AWS re:Invent",
-    "link": "https://www.youtube.com/shorts/Rfe_6ItDEiI",
+    "id": "openai-channel-yt:video:la8wDFOcAbM",
+    "title": "OpenAI Demonstrates ChatGPT Site Integration and Real-Time Data Synchronization",
+    "link": "https://www.youtube.com/watch?v=la8wDFOcAbM",
     "sourceName": "OpenAI (YouTube)",
     "sourceId": "openai-channel",
-    "pubDate": "2026-12-04T03:46:51.000Z",
+    "pubDate": "2026-12-04T07:00:38.000Z",
     "badgeColor": "emerald",
     "angle": "Official Release"
   },
   "supportingStories": [
     {
-      "id": "openai-channel-yt:video:87DwPZhcdTQ",
-      "title": "OpenAI Unveils GPT-Live: A Conversational Model with Real-Time Interaction Capabilities",
-      "link": "https://www.youtube.com/watch?v=87DwPZhcdTQ",
+      "id": "openai-channel-yt:video:Y0TCFh57s2A",
+      "title": "OpenAI Launches ChatGPT Sites Integration for Enhanced Dashboard Management",
+      "link": "https://www.youtube.com/watch?v=Y0TCFh57s2A",
       "sourceName": "OpenAI (YouTube)",
       "sourceId": "openai-channel",
-      "pubDate": "2026-12-04T02:50:04.000Z",
+      "pubDate": "2026-12-04T07:00:26.000Z",
       "badgeColor": "emerald",
       "angle": "Technical Deep Dive"
+    },
+    {
+      "id": "openai-channel-yt:video:7WAElql7uJM",
+      "title": "OpenAI Launches Tutorial for Integrating AI into Websites Using ChatGPT",
+      "link": "https://www.youtube.com/watch?v=7WAElql7uJM",
+      "sourceName": "OpenAI (YouTube)",
+      "sourceId": "openai-channel",
+      "pubDate": "2026-12-04T07:00:15.000Z",
+      "badgeColor": "emerald",
+      "angle": "Technical Deep Dive"
+    },
+    {
+      "id": "openai-channel-yt:video:rjs6HzIq_xc",
+      "title": "OpenAI Launches Mobile-Accessible ChatGPT Sites for On-the-Go Customization",
+      "link": "https://www.youtube.com/watch?v=rjs6HzIq_xc",
+      "sourceName": "OpenAI (YouTube)",
+      "sourceId": "openai-channel",
+      "pubDate": "2026-12-04T07:00:12.000Z",
+      "badgeColor": "emerald",
+      "angle": "Technical Deep Dive"
+    },
+    {
+      "id": "openai-channel-yt:video:tivikEpFTIY",
+      "title": "First Episode of ChatGPT Sites Series Teaches Basic App Development with AI",
+      "link": "https://www.youtube.com/watch?v=tivikEpFTIY",
+      "sourceName": "OpenAI (YouTube)",
+      "sourceId": "openai-channel",
+      "pubDate": "2026-12-04T07:00:10.000Z",
+      "badgeColor": "emerald",
+      "angle": "Official Release"
+    },
+    {
+      "id": "openai-channel-yt:video:Rfe_6ItDEiI",
+      "title": "OpenAI Unveils Latest Innovations at AWS re:Invent",
+      "link": "https://www.youtube.com/shorts/Rfe_6ItDEiI",
+      "sourceName": "OpenAI (YouTube)",
+      "sourceId": "openai-channel",
+      "pubDate": "2026-12-04T03:46:51.000Z",
+      "badgeColor": "emerald",
+      "angle": "Official Release"
     },
     {
       "id": "openai-channel-yt:video:1Wg2EFB9hvs",
@@ -33,7 +73,7 @@
       "sourceId": "openai-channel",
       "pubDate": "2026-12-04T02:50:36.000Z",
       "badgeColor": "emerald",
-      "angle": "Integration Showcase"
+      "angle": "Technical Deep Dive"
     },
     {
       "id": "openai-channel-yt:video:KaJxrRVUeDE",
@@ -42,7 +82,78 @@
       "sourceName": "OpenAI (YouTube)",
       "sourceId": "openai-channel",
       "pubDate": "2026-12-04T02:50:36.000Z",
-      "badgeColor": "emerald"
+      "badgeColor": "emerald",
+      "angle": "Technical Deep Dive"
+    },
+    {
+      "id": "openai-channel-yt:video:Sxn7LP2ijrg",
+      "title": "Final Lesson on Evaluating GPT-Live Performance Across Conversation Quality and Task Completion",
+      "link": "https://www.youtube.com/watch?v=Sxn7LP2ijrg",
+      "sourceName": "OpenAI (YouTube)",
+      "sourceId": "openai-channel",
+      "pubDate": "2026-12-04T02:50:36.000Z",
+      "badgeColor": "emerald",
+      "angle": "Technical Deep Dive"
+    },
+    {
+      "id": "openai-channel-yt:video:_ilyEipQSSA",
+      "title": "OpenAI Demonstrates Client Delegation Technique for Enhanced GPT-Live Interaction",
+      "link": "https://www.youtube.com/watch?v=_ilyEipQSSA",
+      "sourceName": "OpenAI (YouTube)",
+      "sourceId": "openai-channel",
+      "pubDate": "2026-12-04T02:50:36.000Z",
+      "badgeColor": "emerald",
+      "angle": "Technical Deep Dive"
+    },
+    {
+      "id": "openai-channel-yt:video:zi6kClQG76w",
+      "title": "OpenAI Unveils Customization Features for GPT-Live Voice Agents",
+      "link": "https://www.youtube.com/watch?v=zi6kClQG76w",
+      "sourceName": "OpenAI (YouTube)",
+      "sourceId": "openai-channel",
+      "pubDate": "2026-12-04T02:50:36.000Z",
+      "badgeColor": "emerald",
+      "angle": "Technical Deep Dive"
+    },
+    {
+      "id": "openai-channel-yt:video:KNXW7mRK0WE",
+      "title": "OpenAI Demonstrates Voice Application Development with GPT-Live",
+      "link": "https://www.youtube.com/watch?v=KNXW7mRK0WE",
+      "sourceName": "OpenAI (YouTube)",
+      "sourceId": "openai-channel",
+      "pubDate": "2026-12-04T02:50:20.000Z",
+      "badgeColor": "emerald",
+      "angle": "Technical Deep Dive"
+    },
+    {
+      "id": "openai-channel-yt:video:iuVLXY4x9ic",
+      "title": "Voice Agents Evolve: From Cascaded Systems to GPT-Live",
+      "link": "https://www.youtube.com/watch?v=iuVLXY4x9ic",
+      "sourceName": "OpenAI (YouTube)",
+      "sourceId": "openai-channel",
+      "pubDate": "2026-12-04T02:50:07.000Z",
+      "badgeColor": "emerald",
+      "angle": "Technical Deep Dive"
+    },
+    {
+      "id": "openai-channel-yt:video:87DwPZhcdTQ",
+      "title": "OpenAI Unveils GPT-Live: A Conversational Model with Real-Time Interaction Capabilities",
+      "link": "https://www.youtube.com/watch?v=87DwPZhcdTQ",
+      "sourceName": "OpenAI (YouTube)",
+      "sourceId": "openai-channel",
+      "pubDate": "2026-12-04T02:50:04.000Z",
+      "badgeColor": "emerald",
+      "angle": "Official Release"
+    },
+    {
+      "id": "openai-channel-yt:video:XpP1A9elAGU",
+      "title": "Pilates Instructor Demonstrates Real-World Application of ChatGPT Sites for Class Planning",
+      "link": "https://www.youtube.com/watch?v=XpP1A9elAGU",
+      "sourceName": "OpenAI (YouTube)",
+      "sourceId": "openai-channel",
+      "pubDate": "2026-12-04T01:00:17.000Z",
+      "badgeColor": "emerald",
+      "angle": "Real-World Application"
     }
   ]
 }
