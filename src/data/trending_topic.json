@@ -1,39 +1,49 @@
 {
-  "headline": "Computing Costs Remain the Primary Barrier to Unchecked AI Expansion",
-  "summary": "TechCrunch highlights that high computing costs are the main obstacle to the widespread adoption of AI, underscoring the need for more efficient and cost-effective solutions to drive AI's expansion.",
-  "whyItMatters": "Understanding and addressing the computing cost issue is crucial for the industry to scale AI applications more broadly, potentially unlocking new use cases and applications.",
-  "synthesizedAt": "2026-12-04T13:59:27.377Z",
+  "headline": "OpenAI's ChatGPT Enterprise Expansion Sparks AI Integration Boom",
+  "summary": "OpenAI's rollout of ChatGPT Enterprise to California public servants is driving a wave of AI integration across various industries, showcasing the potential for widespread adoption and the challenges of scaling enterprise AI solutions.",
+  "whyItMatters": "It highlights the growing importance of enterprise AI solutions and the strategic implications for tech companies, policymakers, and public sector organizations.",
+  "synthesizedAt": "2026-12-04T17:09:29.055Z",
   "modelUsed": "qwen2.5:7b",
   "primaryArticle": {
-    "id": "techcrunch-ai-https://techcrunch.com/?p=3195095",
-    "title": "Computing Costs Remain the Primary Barrier to Unchecked AI Expansion",
-    "link": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
-    "sourceName": "TechCrunch – AI",
-    "sourceId": "techcrunch-ai",
-    "pubDate": "2026-12-04T13:00:00.000Z",
+    "id": "openai-https://openai.com/index/expanding-ai-access-california-government",
+    "title": "OpenAI Offers Free ChatGPT Enterprise to California Public Servants",
+    "link": "https://openai.com/index/expanding-ai-access-california-government",
+    "sourceName": "OpenAI News",
+    "sourceId": "openai",
+    "pubDate": "2026-12-04T16:00:00.000Z",
     "badgeColor": "emerald",
-    "angle": "Industry Analysis"
+    "angle": "Official Launch"
   },
   "supportingStories": [
     {
-      "id": "the-decoder-https://the-decoder.com/?p=43630",
-      "title": "Alibaba's Qwen4-35B-A3B Model Offers Substantially Reduced Costs for Language and Image Processing",
-      "link": "https://the-decoder.com/alibabas-new-open-qwen-model-runs-tasks-for-0-55-roughly-6x-cheaper-than-its-predecessor/",
+      "id": "the-decoder-https://the-decoder.com/?p=43626",
+      "title": "EU and Major Corporations Unveil Chip and AI Projects to Compete with Global Leaders",
+      "link": "https://the-decoder.com/eu-and-eight-major-corporations-launch-chip-and-industrial-ai-push-to-catch-up-with-the-us-and-china/",
       "sourceName": "The Decoder",
       "sourceId": "the-decoder",
-      "pubDate": "2026-12-04T10:17:36.000Z",
+      "pubDate": "2026-12-04T17:01:32.000Z",
       "badgeColor": "slate",
-      "angle": "Cost-Effective Solutions"
+      "angle": "Industry Analysis"
     },
     {
-      "id": "nvidia-developer-yt:video:qtsh2OmbQqM",
-      "title": "NVIDIA and IIT Madras AI4Bharat Lab Unveil Indic Language AI Model with Nemotron 3.5",
-      "link": "https://www.youtube.com/watch?v=qtsh2OmbQqM",
-      "sourceName": "NVIDIA Developer",
-      "sourceId": "nvidia-developer",
-      "pubDate": "2026-12-04T06:21:54.000Z",
-      "badgeColor": "green",
-      "angle": "AI Model Development"
+      "id": "the-decoder-https://the-decoder.com/?p=43657",
+      "title": "Bill Gates Warns of Upcoming AI-Driven Cyberattacks on Critical Infrastructure",
+      "link": "https://the-decoder.com/bill-gates-warns-an-unprecedented-wave-of-ai-cyberattacks-will-hit-banks-and-hospitals-before-ai-code-secures-them/",
+      "sourceName": "The Decoder",
+      "sourceId": "the-decoder",
+      "pubDate": "2026-12-04T15:18:53.000Z",
+      "badgeColor": "slate",
+      "angle": "Security Implications"
+    },
+    {
+      "id": "techcrunch-ai-https://techcrunch.com/?p=3195095",
+      "title": "Computing Costs Remain the Primary Barrier to Unchecked AI Expansion",
+      "link": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
+      "sourceName": "TechCrunch – AI",
+      "sourceId": "techcrunch-ai",
+      "pubDate": "2026-12-04T13:00:00.000Z",
+      "badgeColor": "emerald",
+      "angle": "Cost Barriers"
     }
   ]
 }
