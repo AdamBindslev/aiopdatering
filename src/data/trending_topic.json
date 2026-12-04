@@ -1,49 +1,48 @@
 {
-  "headline": "OpenAI's ChatGPT Enterprise Expansion Sparks AI Integration Boom",
-  "summary": "OpenAI's rollout of ChatGPT Enterprise to California public servants is driving a wave of AI integration across various industries, showcasing the potential for widespread adoption and the challenges of scaling enterprise AI solutions.",
-  "whyItMatters": "It highlights the growing importance of enterprise AI solutions and the strategic implications for tech companies, policymakers, and public sector organizations.",
-  "synthesizedAt": "2026-12-04T17:09:29.055Z",
+  "headline": "Open-Source AI Models Emerge as a Competitive Threat to Proprietary Systems",
+  "summary": "A surge in open-source AI models is challenging established proprietary systems, driving innovation and reducing costs. This trend is reshaping the AI landscape, making advanced capabilities more accessible to a broader range of developers and organizations.",
+  "whyItMatters": "It democratizes access to advanced AI capabilities, potentially disrupting the market and forcing proprietary players to adapt or risk losing ground.",
+  "synthesizedAt": "2026-12-04T20:14:03.309Z",
   "modelUsed": "qwen2.5:7b",
   "primaryArticle": {
-    "id": "openai-https://openai.com/index/expanding-ai-access-california-government",
-    "title": "OpenAI Offers Free ChatGPT Enterprise to California Public Servants",
-    "link": "https://openai.com/index/expanding-ai-access-california-government",
-    "sourceName": "OpenAI News",
-    "sourceId": "openai",
-    "pubDate": "2026-12-04T16:00:00.000Z",
-    "badgeColor": "emerald",
-    "angle": "Official Launch"
+    "id": "latent-space-urn:latent-space:post:post_ae1681b5-5593-48c6-85e5-87ac9e2a20c8",
+    "title": "Inside ODE: Anthropic's Strategy for Dominating the AI Services Market",
+    "link": "https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly/",
+    "sourceName": "Latent Space (Swyx & Alessio)",
+    "sourceId": "latent-space",
+    "pubDate": "2026-12-04T19:48:56.000Z",
+    "badgeColor": "pink",
+    "angle": "Official Release"
   },
   "supportingStories": [
     {
-      "id": "the-decoder-https://the-decoder.com/?p=43626",
-      "title": "EU and Major Corporations Unveil Chip and AI Projects to Compete with Global Leaders",
-      "link": "https://the-decoder.com/eu-and-eight-major-corporations-launch-chip-and-industrial-ai-push-to-catch-up-with-the-us-and-china/",
+      "id": "the-decoder-https://the-decoder.com/?p=43663",
+      "title": "Alibaba’s Qwen3.8-27B Surpasses Hugging Face Benchmarks to Top Spot",
+      "link": "https://the-decoder.com/alibabas-qwen3-8-27b-becomes-hugging-faces-most-liked-model/",
       "sourceName": "The Decoder",
       "sourceId": "the-decoder",
-      "pubDate": "2026-12-04T17:01:32.000Z",
+      "pubDate": "2026-12-04T17:12:56.000Z",
       "badgeColor": "slate",
+      "angle": "Technical Deep Dive"
+    },
+    {
+      "id": "nvidia-https://developer.nvidia.com/blog/?p=125118",
+      "title": "NVIDIA NIM Tuning Doubles Throughput for New Open Models",
+      "link": "https://developer.nvidia.com/blog/how-nvidia-nim-tuning-delivers-2x-throughput-for-open-models/",
+      "sourceName": "NVIDIA Technical Blog",
+      "sourceId": "nvidia",
+      "pubDate": "2026-12-04T17:49:23.000Z",
+      "badgeColor": "emerald",
       "angle": "Industry Analysis"
     },
     {
-      "id": "the-decoder-https://the-decoder.com/?p=43657",
-      "title": "Bill Gates Warns of Upcoming AI-Driven Cyberattacks on Critical Infrastructure",
-      "link": "https://the-decoder.com/bill-gates-warns-an-unprecedented-wave-of-ai-cyberattacks-will-hit-banks-and-hospitals-before-ai-code-secures-them/",
-      "sourceName": "The Decoder",
-      "sourceId": "the-decoder",
-      "pubDate": "2026-12-04T15:18:53.000Z",
-      "badgeColor": "slate",
-      "angle": "Security Implications"
-    },
-    {
-      "id": "techcrunch-ai-https://techcrunch.com/?p=3195095",
-      "title": "Computing Costs Remain the Primary Barrier to Unchecked AI Expansion",
-      "link": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
-      "sourceName": "TechCrunch – AI",
-      "sourceId": "techcrunch-ai",
-      "pubDate": "2026-12-04T13:00:00.000Z",
-      "badgeColor": "emerald",
-      "angle": "Cost Barriers"
+      "id": "nvidia-developer-yt:video:8dk-Gbkrhr8",
+      "title": "Smart Grid Flexibility Enables Sustainable AI Data Centers",
+      "link": "https://www.youtube.com/watch?v=8dk-Gbkrhr8",
+      "sourceName": "NVIDIA Developer",
+      "sourceId": "nvidia-developer",
+      "pubDate": "2026-12-04T15:46:23.000Z",
+      "badgeColor": "green"
     }
   ]
 }
