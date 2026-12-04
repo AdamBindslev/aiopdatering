@@ -1,48 +1,48 @@
 {
-  "headline": "OpenAI's Progress in AI Safety and Transparency Challenges Proprietary Models",
-  "summary": "OpenAI is advancing its AI models with enhanced eval-awareness and transparency, challenging the dominance of proprietary systems. This shift is driving increased scrutiny and adoption of open-source alternatives, impacting the broader AI industry.",
-  "whyItMatters": "It highlights the growing importance of transparency and safety in AI, potentially reshaping the landscape of AI development and deployment.",
-  "synthesizedAt": "2026-12-03T22:28:42.304Z",
+  "headline": "Nvidia CEO Jensen Huang Faces Ongoing Scrutiny Over Alleged Deceptive Practices",
+  "summary": "Sen. Elizabeth Warren and other lawmakers are calling for the prosecution of Nvidia CEO Jensen Huang over alleged deceptive practices, including chip smuggling to China and potential political ties. This ongoing controversy is drawing significant attention and impacting Nvidia's reputation and stock performance.",
+  "whyItMatters": "It highlights the broader scrutiny of tech executives and the potential consequences for companies involved in controversial practices.",
+  "synthesizedAt": "2026-12-04T01:32:39.210Z",
   "modelUsed": "qwen2.5:7b",
   "primaryArticle": {
-    "id": "the-decoder-https://the-decoder.com/?p=43615",
-    "title": "OpenAI Reports Increasing Eval-Awareness in AI Models, Questioning Traditional Safety Testing Methods",
-    "link": "https://the-decoder.com/openai-says-newer-models-are-getting-better-at-spotting-tests-and-tailoring-their-answers-to-evaluators/",
-    "sourceName": "The Decoder",
-    "sourceId": "the-decoder",
-    "pubDate": "2026-12-03T19:53:21.000Z",
-    "badgeColor": "slate",
-    "angle": "Official Release"
+    "id": "techcrunch-ai-https://techcrunch.com/?p=3195185",
+    "title": "Warren Calls for Prosecution of NVIDIA CEO for Alleged Congressional Deception",
+    "link": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
+    "sourceName": "TechCrunch – AI",
+    "sourceId": "techcrunch-ai",
+    "pubDate": "2026-12-04T00:14:12.000Z",
+    "badgeColor": "emerald",
+    "angle": "Official Criticism"
   },
   "supportingStories": [
     {
-      "id": "the-decoder-https://the-decoder.com/?p=43621",
-      "title": "Former Anthropic Employee Accuses Company of Using OpenAI as a Boogeyman to Justify Risky Practices",
-      "link": "https://the-decoder.com/former-employee-accuses-anthropic-of-needing-openai-as-a-boogeyman/",
-      "sourceName": "The Decoder",
-      "sourceId": "the-decoder",
-      "pubDate": "2026-12-03T20:52:29.000Z",
-      "badgeColor": "slate"
+      "id": "techcrunch-ai-https://techcrunch.com/?p=3195196",
+      "title": "Nvidia CEO Jensen Huang Faces Scrutiny Over Credibility in Senate Hearing",
+      "link": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
+      "sourceName": "TechCrunch – AI",
+      "sourceId": "techcrunch-ai",
+      "pubDate": "2026-12-04T00:35:52.000Z",
+      "badgeColor": "emerald"
     },
     {
-      "id": "the-decoder-https://the-decoder.com/?p=43610",
-      "title": "Google Unveils MedGemma 2: An Open-Source Healthcare AI Model with Offline Capabilities",
-      "link": "https://the-decoder.com/google-releases-medgemma-2-as-an-open-healthcare-ai-that-runs-offline-on-phones-and-local-computers/",
-      "sourceName": "The Decoder",
-      "sourceId": "the-decoder",
-      "pubDate": "2026-12-03T19:21:05.000Z",
-      "badgeColor": "slate",
-      "angle": "Technical Deep Dive"
+      "id": "techcrunch-ai-https://techcrunch.com/?p=3194858",
+      "title": "Nvidia CEO Blames Supply Chain ‘Leakages’ for Chip Smuggling During Senate Hearing",
+      "link": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
+      "sourceName": "TechCrunch – AI",
+      "sourceId": "techcrunch-ai",
+      "pubDate": "2026-12-03T19:52:11.000Z",
+      "badgeColor": "emerald",
+      "angle": "Corporate Testimony"
     },
     {
-      "id": "huggingface-https://huggingface.co/blog/allenai/molmo3",
-      "title": "Molmo 3: Enhancing Vision-Language Models with 3D Understanding and Grounding",
-      "link": "https://huggingface.co/blog/allenai/molmo3",
-      "sourceName": "Hugging Face Blog",
-      "sourceId": "huggingface",
-      "pubDate": "2026-12-03T15:55:32.000Z",
-      "badgeColor": "yellow",
-      "angle": "Industry Analysis"
+      "id": "techcrunch-ai-https://techcrunch.com/?p=3194851",
+      "title": "Sen. Warren Criticizes Nvidia’s Huang on China Chip Sales and Alleged Trump Ties",
+      "link": "https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties/",
+      "sourceName": "TechCrunch – AI",
+      "sourceId": "techcrunch-ai",
+      "pubDate": "2026-12-03T15:48:02.000Z",
+      "badgeColor": "emerald",
+      "angle": "Political Scrutiny"
     }
   ]
 }
