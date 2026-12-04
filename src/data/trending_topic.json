@@ -1,8 +1,8 @@
 {
-  "headline": "Open-Source AI Models Emerge as a Competitive Threat to Proprietary Systems",
-  "summary": "A surge in open-source AI models is challenging established proprietary systems, driving innovation and reducing costs. This trend is reshaping the AI landscape, making advanced capabilities more accessible to a broader range of developers and organizations.",
-  "whyItMatters": "It democratizes access to advanced AI capabilities, potentially disrupting the market and forcing proprietary players to adapt or risk losing ground.",
-  "synthesizedAt": "2026-12-04T20:14:03.309Z",
+  "headline": "Open-Weight Models Challenge Proprietary AI Ecosystems",
+  "summary": "A series of advancements in open-weight AI models is pushing back against proprietary systems, with companies like Anthropic and Alibaba releasing top-tier models. This trend is increasing access to advanced AI capabilities and putting pressure on closed platforms.",
+  "whyItMatters": "It broadens the landscape of available AI tools, reduces dependency on proprietary solutions, and could lead to more competitive and diverse AI ecosystems.",
+  "synthesizedAt": "2026-12-04T23:19:41.319Z",
   "modelUsed": "qwen2.5:7b",
   "primaryArticle": {
     "id": "latent-space-urn:latent-space:post:post_ae1681b5-5593-48c6-85e5-87ac9e2a20c8",
@@ -12,7 +12,7 @@
     "sourceId": "latent-space",
     "pubDate": "2026-12-04T19:48:56.000Z",
     "badgeColor": "pink",
-    "angle": "Official Release"
+    "angle": "Strategy & Investment"
   },
   "supportingStories": [
     {
@@ -23,26 +23,26 @@
       "sourceId": "the-decoder",
       "pubDate": "2026-12-04T17:12:56.000Z",
       "badgeColor": "slate",
-      "angle": "Technical Deep Dive"
+      "angle": "Benchmarking"
     },
     {
-      "id": "nvidia-https://developer.nvidia.com/blog/?p=125118",
-      "title": "NVIDIA NIM Tuning Doubles Throughput for New Open Models",
-      "link": "https://developer.nvidia.com/blog/how-nvidia-nim-tuning-delivers-2x-throughput-for-open-models/",
-      "sourceName": "NVIDIA Technical Blog",
-      "sourceId": "nvidia",
-      "pubDate": "2026-12-04T17:49:23.000Z",
-      "badgeColor": "emerald",
-      "angle": "Industry Analysis"
+      "id": "simon-willison-https://simonwillison.net/2026/Dec/4/november/",
+      "title": "Simon Willison's Sponsors-Only Newsletter Highlights LLM Inflection Points and Engineering Impact",
+      "link": "https://simonwillison.net/2026/Dec/4/november/",
+      "sourceName": "Simon Willison",
+      "sourceId": "simon-willison",
+      "pubDate": "2026-12-04T18:48:52.000Z",
+      "badgeColor": "green",
+      "angle": "Technical Innovation"
     },
     {
-      "id": "nvidia-developer-yt:video:8dk-Gbkrhr8",
-      "title": "Smart Grid Flexibility Enables Sustainable AI Data Centers",
-      "link": "https://www.youtube.com/watch?v=8dk-Gbkrhr8",
-      "sourceName": "NVIDIA Developer",
-      "sourceId": "nvidia-developer",
-      "pubDate": "2026-12-04T15:46:23.000Z",
-      "badgeColor": "green"
+      "id": "openai-https://openai.com/index/expanding-ai-access-california-government",
+      "title": "OpenAI Offers Free ChatGPT Enterprise to California Public Servants",
+      "link": "https://openai.com/index/expanding-ai-access-california-government",
+      "sourceName": "OpenAI News",
+      "sourceId": "openai",
+      "pubDate": "2026-12-04T16:00:00.000Z",
+      "badgeColor": "emerald"
     }
   ]
 }
