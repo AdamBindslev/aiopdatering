@@ -1,20 +1,29 @@
 {
-  "headline": "Open-Weight Models Challenge Proprietary AI Ecosystems",
-  "summary": "A series of advancements in open-weight AI models is pushing back against proprietary systems, with companies like Anthropic and Alibaba releasing top-tier models. This trend is increasing access to advanced AI capabilities and putting pressure on closed platforms.",
-  "whyItMatters": "It broadens the landscape of available AI tools, reduces dependency on proprietary solutions, and could lead to more competitive and diverse AI ecosystems.",
-  "synthesizedAt": "2026-12-04T23:19:41.319Z",
+  "headline": "OpenAI's Open-Weight Models Spark AI Industry Shift",
+  "summary": "OpenAI's release of open-weight models is demonstrating advanced reasoning capabilities, challenging proprietary systems and driving local AI agent deployment. This trend is reshaping the AI landscape, increasing access and reducing dependency on closed platforms.",
+  "whyItMatters": "It broadens access to advanced AI capabilities and reduces costs, fostering innovation and competition.",
+  "synthesizedAt": "2026-12-05T02:25:57.073Z",
   "modelUsed": "qwen2.5:7b",
   "primaryArticle": {
-    "id": "latent-space-urn:latent-space:post:post_ae1681b5-5593-48c6-85e5-87ac9e2a20c8",
-    "title": "Inside ODE: Anthropic's Strategy for Dominating the AI Services Market",
-    "link": "https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly/",
-    "sourceName": "Latent Space (Swyx & Alessio)",
-    "sourceId": "latent-space",
-    "pubDate": "2026-12-04T19:48:56.000Z",
-    "badgeColor": "pink",
-    "angle": "Strategy & Investment"
+    "id": "techcrunch-ai-https://techcrunch.com/?p=3195408",
+    "title": "OpenAI Restricts Independent Evaluators in Lab Pilot, Apollo Research Executive Claims",
+    "link": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+    "sourceName": "TechCrunch – AI",
+    "sourceId": "techcrunch-ai",
+    "pubDate": "2026-12-04T21:02:42.000Z",
+    "badgeColor": "emerald",
+    "angle": "Official Release"
   },
   "supportingStories": [
+    {
+      "id": "techcrunch-ai-https://techcrunch.com/?p=3195549",
+      "title": "TSMC Invests $100 Billion in Arizona Chip Factory to Meet Global Demand",
+      "link": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+      "sourceName": "TechCrunch – AI",
+      "sourceId": "techcrunch-ai",
+      "pubDate": "2026-12-04T22:07:35.000Z",
+      "badgeColor": "emerald"
+    },
     {
       "id": "the-decoder-https://the-decoder.com/?p=43663",
       "title": "Alibaba’s Qwen3.8-27B Surpasses Hugging Face Benchmarks to Top Spot",
@@ -23,26 +32,7 @@
       "sourceId": "the-decoder",
       "pubDate": "2026-12-04T17:12:56.000Z",
       "badgeColor": "slate",
-      "angle": "Benchmarking"
-    },
-    {
-      "id": "simon-willison-https://simonwillison.net/2026/Dec/4/november/",
-      "title": "Simon Willison's Sponsors-Only Newsletter Highlights LLM Inflection Points and Engineering Impact",
-      "link": "https://simonwillison.net/2026/Dec/4/november/",
-      "sourceName": "Simon Willison",
-      "sourceId": "simon-willison",
-      "pubDate": "2026-12-04T18:48:52.000Z",
-      "badgeColor": "green",
-      "angle": "Technical Innovation"
-    },
-    {
-      "id": "openai-https://openai.com/index/expanding-ai-access-california-government",
-      "title": "OpenAI Offers Free ChatGPT Enterprise to California Public Servants",
-      "link": "https://openai.com/index/expanding-ai-access-california-government",
-      "sourceName": "OpenAI News",
-      "sourceId": "openai",
-      "pubDate": "2026-12-04T16:00:00.000Z",
-      "badgeColor": "emerald"
+      "angle": "Technical Deep Dive"
     }
   ]
 }
