@@ -1,48 +1,39 @@
 {
-  "headline": "OpenAI's GPT-6.2 Astra Demonstrates Advanced Cybersecurity Threat Detection Capabilities",
-  "summary": "OpenAI's latest model, GPT-6.2 Astra, has shown advanced cybersecurity threat detection capabilities, outperforming existing systems. This advancement is driving industry interest and potentially reshaping cybersecurity strategies.",
-  "whyItMatters": "It highlights the growing importance of AI in cybersecurity and could lead to more robust and automated threat detection systems.",
-  "synthesizedAt": "2026-12-05T11:46:31.002Z",
+  "headline": "OpenAI's Daybreak Integration Boosts AI Security, Sparking Industry Dialogue",
+  "summary": "GoDaddy's adoption of OpenAI's Daybreak for scalable threat management highlights the growing importance of AI in cybersecurity. This trend is fostering broader discussions on AI's role in security and raising questions about its limitations and ethical implications.",
+  "whyItMatters": "It underscores the increasing reliance on AI for security and prompts a critical examination of AI's capabilities and potential risks in this domain.",
+  "synthesizedAt": "2026-12-05T14:53:11.119Z",
   "modelUsed": "qwen2.5:7b",
   "primaryArticle": {
-    "id": "the-decoder-https://the-decoder.com/?p=43523",
-    "title": "OpenAI's GPT-6.2 Astra Demonstrates Advanced Cybersecurity Threat Detection Capabilities",
-    "link": "https://the-decoder.com/openais-latest-ai-models-can-now-break-into-a-complex-simulated-network-without-any-human-help/",
-    "sourceName": "The Decoder",
-    "sourceId": "the-decoder",
-    "pubDate": "2026-12-05T10:29:04.000Z",
-    "badgeColor": "slate",
-    "angle": "Official Release"
+    "id": "openai-channel-yt:video:v_8JKG3rwQc",
+    "title": "GoDaddy Enhances Security with OpenAI’s Daybreak for Scalable Threat Management",
+    "link": "https://www.youtube.com/shorts/v_8JKG3rwQc",
+    "sourceName": "OpenAI (YouTube)",
+    "sourceId": "openai-channel",
+    "pubDate": "2026-12-04T22:31:42.000Z",
+    "badgeColor": "emerald",
+    "angle": "Case Study"
   },
   "supportingStories": [
     {
-      "id": "ml-street-talk-yt:video:_UAuT0lICmg",
-      "title": "Paul Lessard Explains Why Removing Hand-Crafted Parse Trees Improved NLP Systems",
-      "link": "https://www.youtube.com/shorts/_UAuT0lICmg",
-      "sourceName": "Machine Learning Street Talk",
-      "sourceId": "ml-street-talk",
-      "pubDate": "2026-12-05T11:16:38.000Z",
-      "badgeColor": "violet"
+      "id": "the-decoder-https://the-decoder.com/?p=43523",
+      "title": "OpenAI's GPT-6.2 Astra Demonstrates Advanced Cybersecurity Threat Detection Capabilities",
+      "link": "https://the-decoder.com/openais-latest-ai-models-can-now-break-into-a-complex-simulated-network-without-any-human-help/",
+      "sourceName": "The Decoder",
+      "sourceId": "the-decoder",
+      "pubDate": "2026-12-05T10:29:04.000Z",
+      "badgeColor": "slate",
+      "angle": "Advanced Capabilities"
     },
     {
-      "id": "latent-space-urn:latent-space:post:post_08a9d012-7e9c-4eae-aa3e-5804ad99c77d",
-      "title": "Anthropic Joins OpenAI and MAI, Revealing Pretraining Progress",
-      "link": "https://latent.space/p/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve/",
-      "sourceName": "Latent Space (Swyx & Alessio)",
-      "sourceId": "latent-space",
-      "pubDate": "2026-12-05T02:53:58.000Z",
-      "badgeColor": "pink",
-      "angle": "Industry Analysis"
-    },
-    {
-      "id": "openai-channel-yt:video:v_8JKG3rwQc",
-      "title": "GoDaddy Enhances Security with OpenAI’s Daybreak for Scalable Threat Management",
-      "link": "https://www.youtube.com/shorts/v_8JKG3rwQc",
-      "sourceName": "OpenAI (YouTube)",
-      "sourceId": "openai-channel",
-      "pubDate": "2026-12-04T22:31:42.000Z",
-      "badgeColor": "emerald",
-      "angle": "Case Study"
+      "id": "ars-technica-https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent/",
+      "title": "California Mandates Human Agent Availability for Chatbot Users Starting 2027",
+      "link": "https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent/",
+      "sourceName": "Ars Technica – AI",
+      "sourceId": "ars-technica",
+      "pubDate": "2026-12-04T22:52:03.000Z",
+      "badgeColor": "orange",
+      "angle": "Regulatory Impact"
     }
   ]
 }
