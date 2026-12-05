@@ -1,39 +1,49 @@
 {
-  "headline": "OpenAI's Strategic Shift and Industry Competition Intensify",
-  "summary": "OpenAI's recent restrictions on independent evaluators and Anthropic's collaboration with OpenAI and MAI highlight the intensifying competition in the AI services market. These moves are reshaping industry dynamics and raising concerns about innovation and openness.",
-  "whyItMatters": "These developments underscore the strategic importance of maintaining open standards and independent evaluation in the AI sector, impacting developer trust and innovation.",
-  "synthesizedAt": "2026-12-05T05:32:02.627Z",
+  "headline": "OpenAI's Proactive Assistant 'Dot' Pioneers Enhanced Chatbot Engagement",
+  "summary": "OpenAI has introduced 'Dot,' a proactive assistant for ChatGPT that remains active between user sessions, learning user preferences and enhancing engagement. This feature is commanding industry attention as it sets a new standard for chatbot interaction and user experience.",
+  "whyItMatters": "It showcases OpenAI's commitment to innovation in chatbot technology and could significantly improve user engagement and satisfaction, potentially setting a new benchmark for the industry.",
+  "synthesizedAt": "2026-12-05T08:39:00.370Z",
   "modelUsed": "qwen2.5:7b",
   "primaryArticle": {
-    "id": "techcrunch-ai-https://techcrunch.com/?p=3195408",
-    "title": "OpenAI Restricts Independent Evaluators in Lab Pilot, Apollo Research Executive Claims",
-    "link": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
-    "sourceName": "TechCrunch – AI",
-    "sourceId": "techcrunch-ai",
-    "pubDate": "2026-12-04T21:02:42.000Z",
+    "id": "openai-channel-yt:video:HyOg_PdrvGg",
+    "title": "OpenAI Introduces Proactive Assistant 'Dot' for Enhanced ChatGPT Experience",
+    "link": "https://www.youtube.com/watch?v=HyOg_PdrvGg",
+    "sourceName": "OpenAI (YouTube)",
+    "sourceId": "openai-channel",
+    "pubDate": "2026-12-04T18:00:05.000Z",
     "badgeColor": "emerald",
-    "angle": "Official Restriction"
+    "angle": "Official Launch"
   },
   "supportingStories": [
     {
-      "id": "latent-space-urn:latent-space:post:post_08a9d012-7e9c-4eae-aa3e-5804ad99c77d",
-      "title": "Anthropic Joins OpenAI and MAI, Revealing Pretraining Progress",
-      "link": "https://latent.space/p/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve/",
-      "sourceName": "Latent Space (Swyx & Alessio)",
-      "sourceId": "latent-space",
-      "pubDate": "2026-12-05T02:53:58.000Z",
-      "badgeColor": "pink",
-      "angle": "Collaboration Announcement"
+      "id": "techcrunch-ai-https://techcrunch.com/?p=3195443",
+      "title": "OpenAI's Annualized Revenue Stagnates Amid Billing Issues with New Models",
+      "link": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+      "sourceName": "TechCrunch – AI",
+      "sourceId": "techcrunch-ai",
+      "pubDate": "2026-12-05T00:14:47.000Z",
+      "badgeColor": "emerald",
+      "angle": "Revenue Impact"
     },
     {
-      "id": "latent-space-urn:latent-space:post:post_ae1681b5-5593-48c6-85e5-87ac9e2a20c8",
-      "title": "Inside ODE: Anthropic's Strategy for Dominating the AI Services Market",
-      "link": "https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly/",
-      "sourceName": "Latent Space (Swyx & Alessio)",
-      "sourceId": "latent-space",
-      "pubDate": "2026-12-04T19:48:56.000Z",
-      "badgeColor": "pink",
-      "angle": "Strategic Analysis"
+      "id": "techcrunch-ai-https://techcrunch.com/?p=3195408",
+      "title": "OpenAI Restricts Independent Evaluators in Lab Pilot, Apollo Research Executive Claims",
+      "link": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+      "sourceName": "TechCrunch – AI",
+      "sourceId": "techcrunch-ai",
+      "pubDate": "2026-12-04T21:02:42.000Z",
+      "badgeColor": "emerald",
+      "angle": "Complaints and Restrictions"
+    },
+    {
+      "id": "openai-https://openai.com/index/expanding-ai-access-california-government",
+      "title": "OpenAI Offers Free ChatGPT Enterprise to California Public Servants",
+      "link": "https://openai.com/index/expanding-ai-access-california-government",
+      "sourceName": "OpenAI News",
+      "sourceId": "openai",
+      "pubDate": "2026-12-04T16:00:00.000Z",
+      "badgeColor": "emerald",
+      "angle": "Enterprise Access"
     }
   ]
 }
