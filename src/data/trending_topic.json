@@ -1,8 +1,8 @@
 {
   "headline": "OpenAI and Anthropic Collaborate on Cryptographic Advances to Enhance AI Security",
-  "summary": "OpenAI and Anthropic have joined forces to address cryptographic vulnerabilities and enhance AI security, highlighting the growing importance of secure AI models in an increasingly complex digital landscape.",
-  "whyItMatters": "This collaboration underscores the critical need for robust security measures in AI development and deployment, influencing industry practices and standards.",
-  "synthesizedAt": "2026-12-06T00:12:42.483Z",
+  "summary": "OpenAI and Anthropic have collaborated to address cryptographic vulnerabilities, highlighting the growing importance of secure AI systems. This partnership underscores the industry's commitment to enhancing security and privacy in AI technologies.",
+  "whyItMatters": "It demonstrates the industry's proactive approach to addressing security challenges, which is crucial for maintaining trust and ensuring the safe deployment of advanced AI models.",
+  "synthesizedAt": "2026-12-06T03:19:28.803Z",
   "modelUsed": "qwen2.5:7b",
   "primaryArticle": {
     "id": "anthropic-CBMia0FVX3lxTE90X09tUXlQQnU2emdNdXcycE5xWHVBTDV3aWdtZ1o2VWcxWTVGSk4tTnphU2ltTVVBZmZWbnlraGdSRTdyelNvTEd0M0ZhelpONmVRaHl3alkxUmpmS3p2WUNYQlB5VGZhVkFB",
@@ -12,7 +12,7 @@
     "sourceId": "anthropic",
     "pubDate": "2026-12-05T17:26:01.000Z",
     "badgeColor": "amber",
-    "angle": "Joint Statement"
+    "angle": "Official Collaboration"
   },
   "supportingStories": [
     {
@@ -26,23 +26,14 @@
       "angle": "Joint Statement"
     },
     {
-      "id": "the-decoder-https://the-decoder.com/?p=43713",
-      "title": "Rival AI Labs OpenAI and Anthropic Collaborate to Set Safety Protocols for Powerful New Models",
-      "link": "https://the-decoder.com/rival-ai-labs-anthropic-and-openai-are-working-together-to-figure-out-when-new-models-become-too-powerful-too-fast/",
-      "sourceName": "The Decoder",
-      "sourceId": "the-decoder",
-      "pubDate": "2026-12-05T13:32:45.000Z",
-      "badgeColor": "slate",
-      "angle": "Industry Analysis"
-    },
-    {
       "id": "openai-https://openai.com/index/joint-statement-recent-advances-cryptography",
       "title": "OpenAI and Anthropic Issue Joint Statement on Cryptography Weaknesses and Post-Quantum Standard Adoption",
       "link": "https://openai.com/index/joint-statement-recent-advances-cryptography",
       "sourceName": "OpenAI News",
       "sourceId": "openai",
       "pubDate": "2026-12-05T09:00:00.000Z",
-      "badgeColor": "emerald"
+      "badgeColor": "emerald",
+      "angle": "Industry Analysis"
     }
   ]
 }
