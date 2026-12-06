@@ -1,8 +1,8 @@
 {
-  "headline": "OpenAI and Anthropic's Cryptographic Security Advances Spark AI Industry Shift",
-  "summary": "OpenAI and Anthropic have acknowledged and addressed cryptographic vulnerabilities, leading to a series of joint statements and collaborative efforts to enhance AI security. This trend is commanding industry attention as it impacts the broader landscape of AI development and deployment.",
-  "whyItMatters": "It highlights the growing importance of security in AI research and development, influencing future AI model designs and deployment strategies.",
-  "synthesizedAt": "2026-12-06T09:32:52.216Z",
+  "headline": "OpenAI and Anthropic Acknowledge AI-Identified Cryptographic Weaknesses, Prompting Industry-Wide Security Upgrades",
+  "summary": "OpenAI and Anthropic have confirmed that their AI models have identified vulnerabilities in internet encryption, leading to a push for mid-2027 upgrades. This development is prompting a reassessment of cryptographic security across the industry.",
+  "whyItMatters": "It underscores the growing importance of AI in identifying security flaws and the need for proactive measures to enhance cryptographic safety.",
+  "synthesizedAt": "2026-12-06T12:40:31.235Z",
   "modelUsed": "qwen2.5:7b",
   "primaryArticle": {
     "id": "the-decoder-https://the-decoder.com/?p=43733",
@@ -12,7 +12,7 @@
     "sourceId": "the-decoder",
     "pubDate": "2026-12-05T20:04:56.000Z",
     "badgeColor": "slate",
-    "angle": "Official Statement"
+    "angle": "Industry Impact"
   },
   "supportingStories": [
     {
@@ -23,7 +23,7 @@
       "sourceId": "techcrunch-ai",
       "pubDate": "2026-12-05T20:22:40.000Z",
       "badgeColor": "emerald",
-      "angle": "Technical Analysis"
+      "angle": "Official Statement"
     },
     {
       "id": "simon-willison-https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/",
@@ -33,37 +33,7 @@
       "sourceId": "simon-willison",
       "pubDate": "2026-12-05T18:13:53.000Z",
       "badgeColor": "green",
-      "angle": "Joint Collaboration"
-    },
-    {
-      "id": "anthropic-CBMia0FVX3lxTE90X09tUXlQQnU2emdNdXcycE5xWHVBTDV3aWdtZ1o2VWcxWTVGSk4tTnphU2ltTVVBZmZWbnlraGdSRTdyelNvTEd0M0ZhelpONmVRaHl3alkxUmpmS3p2WUNYQlB5VGZhVkFB",
-      "title": "Anthropic and OpenAI Collaborate on Cryptographic Advances to Enhance AI Security",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE90X09tUXlQQnU2emdNdXcycE5xWHVBTDV3aWdtZ1o2VWcxWTVGSk4tTnphU2ltTVVBZmZWbnlraGdSRTdyelNvTEd0M0ZhelpONmVRaHl3alkxUmpmS3p2WUNYQlB5VGZhVkFB?oc=5",
-      "sourceName": "Anthropic",
-      "sourceId": "anthropic",
-      "pubDate": "2026-12-05T17:26:01.000Z",
-      "badgeColor": "amber",
-      "angle": "Industry Collaboration"
-    },
-    {
-      "id": "the-decoder-https://the-decoder.com/?p=43713",
-      "title": "Rival AI Labs OpenAI and Anthropic Collaborate to Set Safety Protocols for Powerful New Models",
-      "link": "https://the-decoder.com/rival-ai-labs-anthropic-and-openai-are-working-together-to-figure-out-when-new-models-become-too-powerful-too-fast/",
-      "sourceName": "The Decoder",
-      "sourceId": "the-decoder",
-      "pubDate": "2026-12-05T13:32:45.000Z",
-      "badgeColor": "slate",
-      "angle": "Industry Analysis"
-    },
-    {
-      "id": "the-decoder-https://the-decoder.com/?p=43523",
-      "title": "OpenAI's GPT-6.2 Astra Demonstrates Advanced Cybersecurity Threat Detection Capabilities",
-      "link": "https://the-decoder.com/openais-latest-ai-models-can-now-break-into-a-complex-simulated-network-without-any-human-help/",
-      "sourceName": "The Decoder",
-      "sourceId": "the-decoder",
-      "pubDate": "2026-12-05T10:29:04.000Z",
-      "badgeColor": "slate",
-      "angle": "Technical Deep Dive"
+      "angle": "Technical Details"
     },
     {
       "id": "openai-https://openai.com/index/joint-statement-recent-advances-cryptography",
