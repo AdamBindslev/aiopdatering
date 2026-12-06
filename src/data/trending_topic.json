@@ -1,49 +1,39 @@
 {
-  "headline": "OpenAI and Anthropic Address Cryptographic Weaknesses, Sparking Industry-Wide Security Concerns",
-  "summary": "OpenAI and Anthropic have jointly issued statements addressing vulnerabilities in internet cryptography, which have prompted a reassessment of security protocols across the AI industry. This development highlights the growing importance of cryptographic security in AI systems.",
-  "whyItMatters": "It underscores the critical need for robust cryptographic practices in AI, influencing both technical development and regulatory frameworks.",
-  "synthesizedAt": "2026-12-05T21:07:02.319Z",
+  "headline": "OpenAI and Anthropic Collaborate on Cryptographic Advances to Enhance AI Security",
+  "summary": "OpenAI and Anthropic have joined forces to address cryptographic vulnerabilities and enhance AI security, highlighting the growing importance of secure AI models in an increasingly complex digital landscape.",
+  "whyItMatters": "This collaboration underscores the critical need for robust security measures in AI development and deployment, influencing industry practices and standards.",
+  "synthesizedAt": "2026-12-06T00:12:42.483Z",
   "modelUsed": "qwen2.5:7b",
   "primaryArticle": {
-    "id": "simon-willison-https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/",
-    "title": "OpenAI and Anthropic Issue Joint Statement on Cryptographic Weaknesses",
-    "link": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/",
-    "sourceName": "Simon Willison",
-    "sourceId": "simon-willison",
-    "pubDate": "2026-12-05T18:13:53.000Z",
-    "badgeColor": "green",
+    "id": "anthropic-CBMia0FVX3lxTE90X09tUXlQQnU2emdNdXcycE5xWHVBTDV3aWdtZ1o2VWcxWTVGSk4tTnphU2ltTVVBZmZWbnlraGdSRTdyelNvTEd0M0ZhelpONmVRaHl3alkxUmpmS3p2WUNYQlB5VGZhVkFB",
+    "title": "Anthropic and OpenAI Collaborate on Cryptographic Advances to Enhance AI Security",
+    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE90X09tUXlQQnU2emdNdXcycE5xWHVBTDV3aWdtZ1o2VWcxWTVGSk4tTnphU2ltTVVBZmZWbnlraGdSRTdyelNvTEd0M0ZhelpONmVRaHl3alkxUmpmS3p2WUNYQlB5VGZhVkFB?oc=5",
+    "sourceName": "Anthropic",
+    "sourceId": "anthropic",
+    "pubDate": "2026-12-05T17:26:01.000Z",
+    "badgeColor": "amber",
     "angle": "Joint Statement"
   },
   "supportingStories": [
     {
-      "id": "techcrunch-ai-https://techcrunch.com/?p=3195735",
-      "title": "OpenAI and Anthropic Downplay New Cryptography Vulnerabilities, Emphasizing Immediate Low Risk",
-      "link": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
-      "sourceName": "TechCrunch – AI",
-      "sourceId": "techcrunch-ai",
-      "pubDate": "2026-12-05T20:22:40.000Z",
-      "badgeColor": "emerald",
-      "angle": "Downplaying Vulnerabilities"
+      "id": "simon-willison-https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/",
+      "title": "OpenAI and Anthropic Issue Joint Statement on Cryptographic Weaknesses",
+      "link": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/",
+      "sourceName": "Simon Willison",
+      "sourceId": "simon-willison",
+      "pubDate": "2026-12-05T18:13:53.000Z",
+      "badgeColor": "green",
+      "angle": "Joint Statement"
     },
     {
-      "id": "the-decoder-https://the-decoder.com/?p=43733",
-      "title": "OpenAI and Anthropic Confirm Unreleased AI Models Identify Weaknesses in Internet Encryption, Prompting Mid-2027 Upgrade",
-      "link": "https://the-decoder.com/openai-and-anthropic-confirm-unreleased-ai-models-found-weak-spots-in-internet-encryption-prompting-a-mid-2027-upgrade/",
+      "id": "the-decoder-https://the-decoder.com/?p=43713",
+      "title": "Rival AI Labs OpenAI and Anthropic Collaborate to Set Safety Protocols for Powerful New Models",
+      "link": "https://the-decoder.com/rival-ai-labs-anthropic-and-openai-are-working-together-to-figure-out-when-new-models-become-too-powerful-too-fast/",
       "sourceName": "The Decoder",
       "sourceId": "the-decoder",
-      "pubDate": "2026-12-05T20:04:56.000Z",
+      "pubDate": "2026-12-05T13:32:45.000Z",
       "badgeColor": "slate",
-      "angle": "Unreleased Model Findings"
-    },
-    {
-      "id": "anthropic-CBMia0FVX3lxTE90X09tUXlQQnU2emdNdXcycE5xWHVBTDV3aWdtZ1o2VWcxWTVGSk4tTnphU2ltTVVBZmZWbnlraGdSRTdyelNvTEd0M0ZhelpONmVRaHl3alkxUmpmS3p2WUNYQlB5VGZhVkFB",
-      "title": "Anthropic and OpenAI Collaborate on Cryptographic Advances to Enhance AI Security",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE90X09tUXlQQnU2emdNdXcycE5xWHVBTDV3aWdtZ1o2VWcxWTVGSk4tTnphU2ltTVVBZmZWbnlraGdSRTdyelNvTEd0M0ZhelpONmVRaHl3alkxUmpmS3p2WUNYQlB5VGZhVkFB?oc=5",
-      "sourceName": "Anthropic",
-      "sourceId": "anthropic",
-      "pubDate": "2026-12-05T17:26:01.000Z",
-      "badgeColor": "amber",
-      "angle": "Safety Protocols"
+      "angle": "Industry Analysis"
     },
     {
       "id": "openai-https://openai.com/index/joint-statement-recent-advances-cryptography",
@@ -52,8 +42,7 @@
       "sourceName": "OpenAI News",
       "sourceId": "openai",
       "pubDate": "2026-12-05T09:00:00.000Z",
-      "badgeColor": "emerald",
-      "angle": "Joint Statement on Cryptography"
+      "badgeColor": "emerald"
     }
   ]
 }
