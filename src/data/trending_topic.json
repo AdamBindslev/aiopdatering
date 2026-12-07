@@ -1,39 +1,39 @@
 {
-  "headline": "Open-Weight Models Emerge as a Threat to Proprietary AI Research",
-  "summary": "NVIDIA's live-streamed session at NeurIPS introduces Nemotron, a family of open-weight models that challenge the dominance of proprietary AI research platforms. This shift is prompting a broader debate on the future of AI development and access.",
-  "whyItMatters": "It highlights the growing trend towards open-source AI models, potentially reducing the reliance on closed platforms and fostering greater innovation and transparency.",
-  "synthesizedAt": "2026-12-07T10:26:59.716Z",
+  "headline": "NVIDIA's Nemotron 60B Model Challenges Proprietary AI Landscape",
+  "summary": "NVIDIA has unveiled the Nemotron 60B, a post-trained model with reduced parameters while maintaining similar performance to the original 124.5 billion parameter Nemotron 3.5 Super VL. This move is part of a broader trend of open-weight models challenging proprietary AI platforms.",
+  "whyItMatters": "It highlights the growing trend of open-weight models that can compete with proprietary systems, potentially reducing costs and increasing accessibility.",
+  "synthesizedAt": "2026-12-07T13:37:44.883Z",
   "modelUsed": "qwen2.5:7b",
   "primaryArticle": {
-    "id": "nvidia-developer-yt:video:PjmrQ4hxhug",
-    "title": "NVIDIA Researchers Unveil Nemotron: A Family of Open Models at NeurIPS",
-    "link": "https://www.youtube.com/watch?v=PjmrQ4hxhug",
+    "id": "nvidia-developer-yt:video:jiMTU8y0sJ8",
+    "title": "Multiverse Computing Launches Comet 60B, a Post-Trained Model from NVIDIA Nemotron 3.5 Super VL",
+    "link": "https://www.youtube.com/watch?v=jiMTU8y0sJ8",
     "sourceName": "NVIDIA Developer",
     "sourceId": "nvidia-developer",
-    "pubDate": "2026-12-07T01:57:56.000Z",
+    "pubDate": "2026-12-07T12:40:05.000Z",
     "badgeColor": "green",
-    "angle": "Official Release"
+    "angle": "Technical Deep Dive"
   },
   "supportingStories": [
     {
-      "id": "the-decoder-https://the-decoder.com/?p=43797",
-      "title": "US Intelligence Agencies Propose Limits on AI Research to Halt Potential Encryption Breaches",
-      "link": "https://the-decoder.com/us-intelligence-wants-new-limits-on-ai-research-that-could-one-day-help-crack-the-internets-encryption/",
-      "sourceName": "The Decoder",
-      "sourceId": "the-decoder",
-      "pubDate": "2026-12-07T09:37:20.000Z",
-      "badgeColor": "slate",
+      "id": "techcrunch-ai-https://techcrunch.com/?p=3195535",
+      "title": "QIZ Security Secures $19 Million Series A to Enhance Encryption Solutions",
+      "link": "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/",
+      "sourceName": "TechCrunch – AI",
+      "sourceId": "techcrunch-ai",
+      "pubDate": "2026-12-07T13:00:00.000Z",
+      "badgeColor": "emerald",
       "angle": "Industry Analysis"
     },
     {
-      "id": "the-decoder-https://the-decoder.com/?p=43748",
-      "title": "AI2 Trains DR Tulu 2 on DIY Mini-Internet for Fraction of Live Web Costs, Outperforming Larger Rivals",
-      "link": "https://the-decoder.com/a-fake-mini-internet-built-for-under-20-can-train-ai-research-tools-that-outperform-systems-trained-on-the-live-web/",
-      "sourceName": "The Decoder",
-      "sourceId": "the-decoder",
-      "pubDate": "2026-12-06T09:47:05.000Z",
-      "badgeColor": "slate",
-      "angle": "Technical Deep Dive"
+      "id": "nvidia-developer-yt:video:PjmrQ4hxhug",
+      "title": "NVIDIA Researchers Unveil Nemotron: A Family of Open Models at NeurIPS",
+      "link": "https://www.youtube.com/watch?v=PjmrQ4hxhug",
+      "sourceName": "NVIDIA Developer",
+      "sourceId": "nvidia-developer",
+      "pubDate": "2026-12-07T01:57:56.000Z",
+      "badgeColor": "green",
+      "angle": "Official Release"
     }
   ]
 }
