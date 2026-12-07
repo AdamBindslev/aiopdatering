@@ -1,39 +1,48 @@
 {
-  "headline": "NVIDIA's Nemotron 60B Model Challenges Proprietary AI Landscape",
-  "summary": "NVIDIA has unveiled the Nemotron 60B, a post-trained model with reduced parameters while maintaining similar performance to the original 124.5 billion parameter Nemotron 3.5 Super VL. This move is part of a broader trend of open-weight models challenging proprietary AI platforms.",
-  "whyItMatters": "It highlights the growing trend of open-weight models that can compete with proprietary systems, potentially reducing costs and increasing accessibility.",
-  "synthesizedAt": "2026-12-07T13:37:44.883Z",
+  "headline": "AWS Launches Agentic OS for Deterministic Coordination of AI Agents",
+  "summary": "AWS has introduced Agentic OS, a specialized operating system designed to run and coordinate AI agents in a deterministic manner. This new service is aimed at enhancing the efficiency and control of AI agents across various applications, marking a significant step in the development of agentic AI.",
+  "whyItMatters": "It provides a robust framework for managing and scaling AI agents, which is crucial for enterprises looking to integrate AI into their operations with precision and reliability.",
+  "synthesizedAt": "2026-12-07T16:43:58.612Z",
   "modelUsed": "qwen2.5:7b",
   "primaryArticle": {
-    "id": "nvidia-developer-yt:video:jiMTU8y0sJ8",
-    "title": "Multiverse Computing Launches Comet 60B, a Post-Trained Model from NVIDIA Nemotron 3.5 Super VL",
-    "link": "https://www.youtube.com/watch?v=jiMTU8y0sJ8",
-    "sourceName": "NVIDIA Developer",
-    "sourceId": "nvidia-developer",
-    "pubDate": "2026-12-07T12:40:05.000Z",
-    "badgeColor": "green",
-    "angle": "Technical Deep Dive"
+    "id": "aws-ml-f39f93c80466984a67d2cb1882d428c5f7f97d6b",
+    "title": "AWS Launches Agentic OS for Deterministic Coordination of AI Agents",
+    "link": "https://aws.amazon.com/blogs/machine-learning/agentic-os-how-aws-quick-runs-and-coordinates-agents/",
+    "sourceName": "AWS Machine Learning",
+    "sourceId": "aws-ml",
+    "pubDate": "2026-12-07T16:13:29.000Z",
+    "badgeColor": "amber",
+    "angle": "Official Release"
   },
   "supportingStories": [
     {
-      "id": "techcrunch-ai-https://techcrunch.com/?p=3195535",
-      "title": "QIZ Security Secures $19 Million Series A to Enhance Encryption Solutions",
-      "link": "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/",
-      "sourceName": "TechCrunch – AI",
-      "sourceId": "techcrunch-ai",
-      "pubDate": "2026-12-07T13:00:00.000Z",
-      "badgeColor": "emerald",
+      "id": "aws-ml-a2f84c4fcc1765081a4a776cfc65db337d3ddf90",
+      "title": "Phoenix AWS Quick User Group Explores Agentic AI Capabilities",
+      "link": "https://aws.amazon.com/blogs/machine-learning/phoenix-aws-quick-user-group-gets-hands-on-with-agentic-ai/",
+      "sourceName": "AWS Machine Learning",
+      "sourceId": "aws-ml",
+      "pubDate": "2026-12-07T16:25:10.000Z",
+      "badgeColor": "amber",
+      "angle": "Hands-on Benchmark"
+    },
+    {
+      "id": "aws-ml-5c631daa80aa5606ba49efe4f3af252694516521",
+      "title": "Telia Implements Team-Oriented AI Agents on Amazon Bedrock AgentCore for Enhanced Scalability",
+      "link": "https://aws.amazon.com/blogs/machine-learning/how-telia-scales-team-owned-ai-agents-on-amazon-bedrock-agentcore/",
+      "sourceName": "AWS Machine Learning",
+      "sourceId": "aws-ml",
+      "pubDate": "2026-12-07T16:04:49.000Z",
+      "badgeColor": "amber",
       "angle": "Industry Analysis"
     },
     {
-      "id": "nvidia-developer-yt:video:PjmrQ4hxhug",
-      "title": "NVIDIA Researchers Unveil Nemotron: A Family of Open Models at NeurIPS",
-      "link": "https://www.youtube.com/watch?v=PjmrQ4hxhug",
-      "sourceName": "NVIDIA Developer",
-      "sourceId": "nvidia-developer",
-      "pubDate": "2026-12-07T01:57:56.000Z",
-      "badgeColor": "green",
-      "angle": "Official Release"
+      "id": "the-decoder-https://the-decoder.com/?p=43810",
+      "title": "Burj Khalifa Developer Embraces AI Agents While Warning Labs of Legal Risks",
+      "link": "https://the-decoder.com/burj-khalifa-builder-bets-on-ai-agents-and-warns-labs-theyll-face-lawsuits-if-they-cant-keep-their-models-in-check/",
+      "sourceName": "The Decoder",
+      "sourceId": "the-decoder",
+      "pubDate": "2026-12-07T15:37:59.000Z",
+      "badgeColor": "slate"
     }
   ]
 }
