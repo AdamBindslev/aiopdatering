@@ -1,59 +1,39 @@
 {
-  "headline": "US AI Job Cuts Surge as Companies Adapt to Automation",
-  "summary": "US employers reported a significant increase in AI-related job cuts, with nearly 21,000 planned layoffs in November 2026, compared to just 1,265 in October. This trend highlights the growing automation of jobs and the economic pressures driving AI adoption.",
-  "whyItMatters": "The surge in AI job cuts underscores the rapid pace of automation and its broader economic and social implications, affecting workforce planning and corporate strategy.",
-  "synthesizedAt": "2026-12-07T19:48:50.912Z",
+  "headline": "Cohere's Transcribe 2 Dominates ASR Benchmarks, Sparking Open-Weight Model Momentum",
+  "summary": "Cohere's release of Transcribe 2 and Transcribe 2 Nano has significantly outperformed competitors in speech recognition benchmarks, driving a renewed focus on open-weight models and their potential to disrupt the AI industry.",
+  "whyItMatters": "This breakthrough underscores the growing importance of open-source and open-weight models, potentially reducing costs and increasing accessibility in the AI sector.",
+  "synthesizedAt": "2026-12-07T22:55:51.486Z",
   "modelUsed": "qwen2.5:7b",
   "primaryArticle": {
-    "id": "the-decoder-https://the-decoder.com/?p=43825",
-    "title": "US Companies Increasingly Cite AI as Reason for Job Cuts, Despite Economic Factors",
-    "link": "https://the-decoder.com/more-us-companies-are-blaming-ai-for-layoffs-though-economic-conditions-remain-the-top-driver/",
+    "id": "the-decoder-https://the-decoder.com/?p=43830",
+    "title": "Cohere's Transcribe 2 Leads Open-Weight Speech Recognition Benchmarks",
+    "link": "https://the-decoder.com/coheres-transcribe-2-tops-open-weight-speech-recognition-benchmarks/",
     "sourceName": "The Decoder",
     "sourceId": "the-decoder",
-    "pubDate": "2026-12-07T18:36:06.000Z",
+    "pubDate": "2026-12-07T18:34:50.000Z",
     "badgeColor": "slate",
-    "angle": "Industry Trend"
+    "angle": "Official Release"
   },
   "supportingStories": [
     {
-      "id": "the-decoder-https://the-decoder.com/?p=43830",
-      "title": "Cohere's Transcribe 2 Leads Open-Weight Speech Recognition Benchmarks",
-      "link": "https://the-decoder.com/coheres-transcribe-2-tops-open-weight-speech-recognition-benchmarks/",
-      "sourceName": "The Decoder",
-      "sourceId": "the-decoder",
-      "pubDate": "2026-12-07T18:34:50.000Z",
-      "badgeColor": "slate",
-      "angle": "Technical Benchmark"
+      "id": "epoch-ai-CBMicEFVX3lxTE5MVTdzSTFyOEhBd2hseHptSllNcFgwRnFUemJiWVNsRlNLeF8xY0VlZEo4UDMwZUtQS1VBRU1xcmVoLU1XLUlwckpycXYxbW9xMUhTN2NEQnRzWmJnWkFnQ19OUGNmczdYZExydkxEM0E",
+      "title": "AI Matches Human Learning Efficiency on EBR-Bench: Epoch AI",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5MVTdzSTFyOEhBd2hseHptSllNcFgwRnFUemJiWVNsRlNLeF8xY0VlZEo4UDMwZUtQS1VBRU1xcmVoLU1XLUlwckpycXYxbW9xMUhTN2NEQnRzWmJnWkFnQ19OUGNmczdYZExydkxEM0E?oc=5",
+      "sourceName": "Epoch AI",
+      "sourceId": "epoch-ai",
+      "pubDate": "2026-12-07T21:57:39.000Z",
+      "badgeColor": "violet",
+      "angle": "Technical Deep Dive"
     },
     {
-      "id": "mit-tech-review-https://www.technologyreview.com/?p=1151431",
-      "title": "AI's Cryptography Crisis Highlights Persistent Communication Gaps",
-      "link": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
-      "sourceName": "MIT Technology Review",
-      "sourceId": "mit-tech-review",
-      "pubDate": "2026-12-07T18:28:21.000Z",
-      "badgeColor": "red",
-      "angle": "Security Concerns"
-    },
-    {
-      "id": "google-ai-https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
-      "title": "Google and Kaggle Launch 5-Day AI Evaluation Intensive Course",
-      "link": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
-      "sourceName": "Google News AI",
-      "sourceId": "google-ai",
-      "pubDate": "2026-12-07T18:00:00.000Z",
-      "badgeColor": "cyan",
-      "angle": "Training Opportunity"
-    },
-    {
-      "id": "ars-technica-https://arstechnica.com/ai/2026/12/crusader-kings-3-director-admits-undisclosed-ai-use-led-to-low-quality-writing/",
-      "title": "Paradox Admits to AI-Assisted Writing in Crusader Kings 3, Highlighting Insufficiencies in Steam's Disclosure Rules",
-      "link": "https://arstechnica.com/ai/2026/12/crusader-kings-3-director-admits-undisclosed-ai-use-led-to-low-quality-writing/",
-      "sourceName": "Ars Technica – AI",
-      "sourceId": "ars-technica",
-      "pubDate": "2026-12-07T17:52:54.000Z",
-      "badgeColor": "orange",
-      "angle": "Ethical Implications"
+      "id": "techcrunch-ai-https://techcrunch.com/?p=3196015",
+      "title": "Suno Aims to Rethink AI-Generated Music Labeling",
+      "link": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
+      "sourceName": "TechCrunch – AI",
+      "sourceId": "techcrunch-ai",
+      "pubDate": "2026-12-07T20:00:00.000Z",
+      "badgeColor": "emerald",
+      "angle": "Industry Analysis"
     }
   ]
 }
