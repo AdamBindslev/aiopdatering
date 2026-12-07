@@ -1,48 +1,39 @@
 {
-  "headline": "AI Models Disprove Century-Old Mathematical Conjecture, Shaking Up Research Landscape",
-  "summary": "OpenAI's AI model has reportedly disproved the generalized Poincaré conjecture, a significant Millennium Prize Problem, signaling a major breakthrough in AI-assisted mathematical research.",
-  "whyItMatters": "This achievement underscores AI's potential to solve complex mathematical problems and could lead to new methodologies in AI-assisted research.",
-  "synthesizedAt": "2026-12-06T22:00:33.445Z",
+  "headline": "OpenAI and Anthropic Confirm AI Models Identify Cryptographic Vulnerabilities",
+  "summary": "OpenAI and Anthropic have acknowledged that their unreleased AI models have identified significant vulnerabilities in internet encryption, prompting a mid-2027 upgrade. This revelation underscores the growing importance of AI in cybersecurity and the potential for AI to uncover critical security flaws.",
+  "whyItMatters": "It highlights the increasing role of AI in identifying and addressing security vulnerabilities, potentially leading to more robust cryptographic systems and heightened awareness of AI's capabilities in critical infrastructure protection.",
+  "synthesizedAt": "2026-12-07T01:06:21.783Z",
   "modelUsed": "qwen2.5:7b",
   "primaryArticle": {
-    "id": "the-decoder-https://the-decoder.com/?p=43746",
-    "title": "OpenAI Model Claims to Disprove Generalized Poincaré Conjecture, Aiming to Solve Century-Old Mathematical Problem",
-    "link": "https://the-decoder.com/an-openai-model-could-close-a-chapter-in-mathematics-spanning-more-than-a-century-if-its-claimed-proof-holds-up/",
+    "id": "the-decoder-https://the-decoder.com/?p=43733",
+    "title": "OpenAI and Anthropic Confirm Unreleased AI Models Identify Weaknesses in Internet Encryption, Prompting Mid-2027 Upgrade",
+    "link": "https://the-decoder.com/openai-and-anthropic-confirm-unreleased-ai-models-found-weak-spots-in-internet-encryption-prompting-a-mid-2027-upgrade/",
     "sourceName": "The Decoder",
     "sourceId": "the-decoder",
-    "pubDate": "2026-12-06T09:57:43.000Z",
+    "pubDate": "2026-12-05T20:04:56.000Z",
     "badgeColor": "slate",
-    "angle": "Breakthrough Discovery"
+    "angle": "Critical Debate"
   },
   "supportingStories": [
     {
-      "id": "the-decoder-https://the-decoder.com/?p=43759",
-      "title": "Stanford Researchers Enable Shared Knowledge Between AI Models",
-      "link": "https://the-decoder.com/ai-models-may-be-building-platos-vision-of-one-shared-factual-world/",
-      "sourceName": "The Decoder",
-      "sourceId": "the-decoder",
-      "pubDate": "2026-12-06T11:10:17.000Z",
-      "badgeColor": "slate",
-      "angle": "Research Innovation"
+      "id": "techcrunch-ai-https://techcrunch.com/?p=3195735",
+      "title": "OpenAI and Anthropic Downplay New Cryptography Vulnerabilities, Emphasizing Immediate Low Risk",
+      "link": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+      "sourceName": "TechCrunch – AI",
+      "sourceId": "techcrunch-ai",
+      "pubDate": "2026-12-05T20:22:40.000Z",
+      "badgeColor": "emerald",
+      "angle": "Official Statement"
     },
     {
-      "id": "the-decoder-https://the-decoder.com/?p=43748",
-      "title": "AI2 Trains DR Tulu 2 on DIY Mini-Internet for Fraction of Live Web Costs, Outperforming Larger Rivals",
-      "link": "https://the-decoder.com/a-fake-mini-internet-built-for-under-20-can-train-ai-research-tools-that-outperform-systems-trained-on-the-live-web/",
-      "sourceName": "The Decoder",
-      "sourceId": "the-decoder",
-      "pubDate": "2026-12-06T09:47:05.000Z",
-      "badgeColor": "slate",
-      "angle": "Cost-Effective Training"
-    },
-    {
-      "id": "the-decoder-https://the-decoder.com/?p=43733",
-      "title": "OpenAI and Anthropic Confirm Unreleased AI Models Identify Weaknesses in Internet Encryption, Prompting Mid-2027 Upgrade",
-      "link": "https://the-decoder.com/openai-and-anthropic-confirm-unreleased-ai-models-found-weak-spots-in-internet-encryption-prompting-a-mid-2027-upgrade/",
-      "sourceName": "The Decoder",
-      "sourceId": "the-decoder",
-      "pubDate": "2026-12-05T20:04:56.000Z",
-      "badgeColor": "slate"
+      "id": "simon-willison-https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/",
+      "title": "OpenAI and Anthropic Issue Joint Statement on Cryptographic Weaknesses",
+      "link": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/",
+      "sourceName": "Simon Willison",
+      "sourceId": "simon-willison",
+      "pubDate": "2026-12-05T18:13:53.000Z",
+      "badgeColor": "green",
+      "angle": "Joint Statement"
     }
   ]
 }
