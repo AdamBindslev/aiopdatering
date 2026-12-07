@@ -1,8 +1,8 @@
 {
-  "headline": "Open-Source AI Models Challenge Proprietary Systems, Driving Industry Shift",
-  "summary": "NVIDIA's Nemotron models and other open-source initiatives are demonstrating advanced capabilities, challenging proprietary AI platforms and leading to increased accessibility and competition in the AI ecosystem.",
-  "whyItMatters": "This shift is reducing barriers to entry for developers, fostering innovation, and potentially lowering costs for businesses and researchers.",
-  "synthesizedAt": "2026-12-07T07:20:01.781Z",
+  "headline": "Open-Weight Models Emerge as a Threat to Proprietary AI Research",
+  "summary": "NVIDIA's live-streamed session at NeurIPS introduces Nemotron, a family of open-weight models that challenge the dominance of proprietary AI research platforms. This shift is prompting a broader debate on the future of AI development and access.",
+  "whyItMatters": "It highlights the growing trend towards open-source AI models, potentially reducing the reliance on closed platforms and fostering greater innovation and transparency.",
+  "synthesizedAt": "2026-12-07T10:26:59.716Z",
   "modelUsed": "qwen2.5:7b",
   "primaryArticle": {
     "id": "nvidia-developer-yt:video:PjmrQ4hxhug",
@@ -16,23 +16,24 @@
   },
   "supportingStories": [
     {
-      "id": "simon-willison-https://simonwillison.net/2026/Dec/7/llm-ui-smells/",
-      "title": "LLM UI Smells and Strategies to Mitigate Them",
-      "link": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/",
-      "sourceName": "Simon Willison",
-      "sourceId": "simon-willison",
-      "pubDate": "2026-12-07T05:33:18.000Z",
-      "badgeColor": "green"
+      "id": "the-decoder-https://the-decoder.com/?p=43797",
+      "title": "US Intelligence Agencies Propose Limits on AI Research to Halt Potential Encryption Breaches",
+      "link": "https://the-decoder.com/us-intelligence-wants-new-limits-on-ai-research-that-could-one-day-help-crack-the-internets-encryption/",
+      "sourceName": "The Decoder",
+      "sourceId": "the-decoder",
+      "pubDate": "2026-12-07T09:37:20.000Z",
+      "badgeColor": "slate",
+      "angle": "Industry Analysis"
     },
     {
-      "id": "latent-space-urn:latent-space:post:pod_ep_01a248d3-1efc-74ce-a997-6bbad7e2a971",
-      "title": "NeurIPS 2026 Preview: Recursive Language Models Top the List",
-      "link": "https://latent.space/p/neurips_2026_preview_alphaxiv_s_top_100_papers_of_2026/",
-      "sourceName": "Latent Space (Swyx & Alessio)",
-      "sourceId": "latent-space",
-      "pubDate": "2026-12-06T05:37:01.000Z",
-      "badgeColor": "pink",
-      "angle": "Industry Analysis"
+      "id": "the-decoder-https://the-decoder.com/?p=43748",
+      "title": "AI2 Trains DR Tulu 2 on DIY Mini-Internet for Fraction of Live Web Costs, Outperforming Larger Rivals",
+      "link": "https://the-decoder.com/a-fake-mini-internet-built-for-under-20-can-train-ai-research-tools-that-outperform-systems-trained-on-the-live-web/",
+      "sourceName": "The Decoder",
+      "sourceId": "the-decoder",
+      "pubDate": "2026-12-06T09:47:05.000Z",
+      "badgeColor": "slate",
+      "angle": "Technical Deep Dive"
     }
   ]
 }
