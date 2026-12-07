@@ -1,39 +1,48 @@
 {
-  "headline": "OpenAI and Anthropic Confirm AI Models Identify Cryptographic Vulnerabilities",
-  "summary": "OpenAI and Anthropic have acknowledged that their unreleased AI models have identified significant vulnerabilities in internet encryption, prompting a mid-2027 upgrade. This revelation underscores the growing importance of AI in cybersecurity and the potential for AI to uncover critical security flaws.",
-  "whyItMatters": "It highlights the increasing role of AI in identifying and addressing security vulnerabilities, potentially leading to more robust cryptographic systems and heightened awareness of AI's capabilities in critical infrastructure protection.",
-  "synthesizedAt": "2026-12-07T01:06:21.783Z",
+  "headline": "Open-Source AI Models Gain Momentum, Challenging Proprietary Platforms",
+  "summary": "NVIDIA's Nemotron open-source models are leading a wave of advancements, highlighting the benefits of open-source AI over proprietary systems. This trend is driving local AI agent deployment and reducing reliance on closed platforms.",
+  "whyItMatters": "It broadens access to advanced AI capabilities and fosters innovation by enabling more developers to contribute to and build upon existing models.",
+  "synthesizedAt": "2026-12-07T04:13:48.408Z",
   "modelUsed": "qwen2.5:7b",
   "primaryArticle": {
-    "id": "the-decoder-https://the-decoder.com/?p=43733",
-    "title": "OpenAI and Anthropic Confirm Unreleased AI Models Identify Weaknesses in Internet Encryption, Prompting Mid-2027 Upgrade",
-    "link": "https://the-decoder.com/openai-and-anthropic-confirm-unreleased-ai-models-found-weak-spots-in-internet-encryption-prompting-a-mid-2027-upgrade/",
-    "sourceName": "The Decoder",
-    "sourceId": "the-decoder",
-    "pubDate": "2026-12-05T20:04:56.000Z",
-    "badgeColor": "slate",
-    "angle": "Critical Debate"
+    "id": "nvidia-developer-yt:video:PjmrQ4hxhug",
+    "title": "NVIDIA Researchers Unveil Nemotron: A Family of Open Models at NeurIPS",
+    "link": "https://www.youtube.com/watch?v=PjmrQ4hxhug",
+    "sourceName": "NVIDIA Developer",
+    "sourceId": "nvidia-developer",
+    "pubDate": "2026-12-07T01:57:56.000Z",
+    "badgeColor": "green",
+    "angle": "Official Release"
   },
   "supportingStories": [
     {
-      "id": "techcrunch-ai-https://techcrunch.com/?p=3195735",
-      "title": "OpenAI and Anthropic Downplay New Cryptography Vulnerabilities, Emphasizing Immediate Low Risk",
-      "link": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
-      "sourceName": "TechCrunch – AI",
-      "sourceId": "techcrunch-ai",
-      "pubDate": "2026-12-05T20:22:40.000Z",
-      "badgeColor": "emerald",
-      "angle": "Official Statement"
+      "id": "dwarkesh-podcast-yt:video:msX_xrSKo0Y",
+      "title": "Expert Warns Against Pausing AI Development for Alignment Concerns",
+      "link": "https://www.youtube.com/shorts/msX_xrSKo0Y",
+      "sourceName": "Dwarkesh Podcast",
+      "sourceId": "dwarkesh-podcast",
+      "pubDate": "2026-12-06T18:56:48.000Z",
+      "badgeColor": "indigo",
+      "angle": "Industry Analysis"
     },
     {
-      "id": "simon-willison-https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/",
-      "title": "OpenAI and Anthropic Issue Joint Statement on Cryptographic Weaknesses",
-      "link": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/",
-      "sourceName": "Simon Willison",
-      "sourceId": "simon-willison",
-      "pubDate": "2026-12-05T18:13:53.000Z",
-      "badgeColor": "green",
-      "angle": "Joint Statement"
+      "id": "the-decoder-https://the-decoder.com/?p=43759",
+      "title": "Stanford Researchers Enable Shared Knowledge Between AI Models",
+      "link": "https://the-decoder.com/ai-models-may-be-building-platos-vision-of-one-shared-factual-world/",
+      "sourceName": "The Decoder",
+      "sourceId": "the-decoder",
+      "pubDate": "2026-12-06T11:10:17.000Z",
+      "badgeColor": "slate",
+      "angle": "Technical Deep Dive"
+    },
+    {
+      "id": "the-decoder-https://the-decoder.com/?p=43748",
+      "title": "AI2 Trains DR Tulu 2 on DIY Mini-Internet for Fraction of Live Web Costs, Outperforming Larger Rivals",
+      "link": "https://the-decoder.com/a-fake-mini-internet-built-for-under-20-can-train-ai-research-tools-that-outperform-systems-trained-on-the-live-web/",
+      "sourceName": "The Decoder",
+      "sourceId": "the-decoder",
+      "pubDate": "2026-12-06T09:47:05.000Z",
+      "badgeColor": "slate"
     }
   ]
 }
