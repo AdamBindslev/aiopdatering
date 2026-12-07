@@ -1,48 +1,59 @@
 {
-  "headline": "AWS Launches Agentic OS for Deterministic Coordination of AI Agents",
-  "summary": "AWS has introduced Agentic OS, a specialized operating system designed to run and coordinate AI agents in a deterministic manner. This new service is aimed at enhancing the efficiency and control of AI agents across various applications, marking a significant step in the development of agentic AI.",
-  "whyItMatters": "It provides a robust framework for managing and scaling AI agents, which is crucial for enterprises looking to integrate AI into their operations with precision and reliability.",
-  "synthesizedAt": "2026-12-07T16:43:58.612Z",
+  "headline": "US AI Job Cuts Surge as Companies Adapt to Automation",
+  "summary": "US employers reported a significant increase in AI-related job cuts, with nearly 21,000 planned layoffs in November 2026, compared to just 1,265 in October. This trend highlights the growing automation of jobs and the economic pressures driving AI adoption.",
+  "whyItMatters": "The surge in AI job cuts underscores the rapid pace of automation and its broader economic and social implications, affecting workforce planning and corporate strategy.",
+  "synthesizedAt": "2026-12-07T19:48:50.912Z",
   "modelUsed": "qwen2.5:7b",
   "primaryArticle": {
-    "id": "aws-ml-f39f93c80466984a67d2cb1882d428c5f7f97d6b",
-    "title": "AWS Launches Agentic OS for Deterministic Coordination of AI Agents",
-    "link": "https://aws.amazon.com/blogs/machine-learning/agentic-os-how-aws-quick-runs-and-coordinates-agents/",
-    "sourceName": "AWS Machine Learning",
-    "sourceId": "aws-ml",
-    "pubDate": "2026-12-07T16:13:29.000Z",
-    "badgeColor": "amber",
-    "angle": "Official Release"
+    "id": "the-decoder-https://the-decoder.com/?p=43825",
+    "title": "US Companies Increasingly Cite AI as Reason for Job Cuts, Despite Economic Factors",
+    "link": "https://the-decoder.com/more-us-companies-are-blaming-ai-for-layoffs-though-economic-conditions-remain-the-top-driver/",
+    "sourceName": "The Decoder",
+    "sourceId": "the-decoder",
+    "pubDate": "2026-12-07T18:36:06.000Z",
+    "badgeColor": "slate",
+    "angle": "Industry Trend"
   },
   "supportingStories": [
     {
-      "id": "aws-ml-a2f84c4fcc1765081a4a776cfc65db337d3ddf90",
-      "title": "Phoenix AWS Quick User Group Explores Agentic AI Capabilities",
-      "link": "https://aws.amazon.com/blogs/machine-learning/phoenix-aws-quick-user-group-gets-hands-on-with-agentic-ai/",
-      "sourceName": "AWS Machine Learning",
-      "sourceId": "aws-ml",
-      "pubDate": "2026-12-07T16:25:10.000Z",
-      "badgeColor": "amber",
-      "angle": "Hands-on Benchmark"
-    },
-    {
-      "id": "aws-ml-5c631daa80aa5606ba49efe4f3af252694516521",
-      "title": "Telia Implements Team-Oriented AI Agents on Amazon Bedrock AgentCore for Enhanced Scalability",
-      "link": "https://aws.amazon.com/blogs/machine-learning/how-telia-scales-team-owned-ai-agents-on-amazon-bedrock-agentcore/",
-      "sourceName": "AWS Machine Learning",
-      "sourceId": "aws-ml",
-      "pubDate": "2026-12-07T16:04:49.000Z",
-      "badgeColor": "amber",
-      "angle": "Industry Analysis"
-    },
-    {
-      "id": "the-decoder-https://the-decoder.com/?p=43810",
-      "title": "Burj Khalifa Developer Embraces AI Agents While Warning Labs of Legal Risks",
-      "link": "https://the-decoder.com/burj-khalifa-builder-bets-on-ai-agents-and-warns-labs-theyll-face-lawsuits-if-they-cant-keep-their-models-in-check/",
+      "id": "the-decoder-https://the-decoder.com/?p=43830",
+      "title": "Cohere's Transcribe 2 Leads Open-Weight Speech Recognition Benchmarks",
+      "link": "https://the-decoder.com/coheres-transcribe-2-tops-open-weight-speech-recognition-benchmarks/",
       "sourceName": "The Decoder",
       "sourceId": "the-decoder",
-      "pubDate": "2026-12-07T15:37:59.000Z",
-      "badgeColor": "slate"
+      "pubDate": "2026-12-07T18:34:50.000Z",
+      "badgeColor": "slate",
+      "angle": "Technical Benchmark"
+    },
+    {
+      "id": "mit-tech-review-https://www.technologyreview.com/?p=1151431",
+      "title": "AI's Cryptography Crisis Highlights Persistent Communication Gaps",
+      "link": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
+      "sourceName": "MIT Technology Review",
+      "sourceId": "mit-tech-review",
+      "pubDate": "2026-12-07T18:28:21.000Z",
+      "badgeColor": "red",
+      "angle": "Security Concerns"
+    },
+    {
+      "id": "google-ai-https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+      "title": "Google and Kaggle Launch 5-Day AI Evaluation Intensive Course",
+      "link": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+      "sourceName": "Google News AI",
+      "sourceId": "google-ai",
+      "pubDate": "2026-12-07T18:00:00.000Z",
+      "badgeColor": "cyan",
+      "angle": "Training Opportunity"
+    },
+    {
+      "id": "ars-technica-https://arstechnica.com/ai/2026/12/crusader-kings-3-director-admits-undisclosed-ai-use-led-to-low-quality-writing/",
+      "title": "Paradox Admits to AI-Assisted Writing in Crusader Kings 3, Highlighting Insufficiencies in Steam's Disclosure Rules",
+      "link": "https://arstechnica.com/ai/2026/12/crusader-kings-3-director-admits-undisclosed-ai-use-led-to-low-quality-writing/",
+      "sourceName": "Ars Technica – AI",
+      "sourceId": "ars-technica",
+      "pubDate": "2026-12-07T17:52:54.000Z",
+      "badgeColor": "orange",
+      "angle": "Ethical Implications"
     }
   ]
 }
