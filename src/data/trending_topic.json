@@ -1,39 +1,39 @@
 {
-  "headline": "Government Influence on AI Development Sparks Transparency Advocacy",
-  "summary": "TechPolicy Press and Datatilsynet highlight the lack of transparency in government influence on AI development and deployment, sparking calls for greater accountability. This trend is gaining momentum as industry and regulatory bodies grapple with ethical and privacy concerns.",
-  "whyItMatters": "Increased transparency is crucial for building public trust and ensuring that AI technologies are developed and deployed responsibly.",
-  "synthesizedAt": "2026-12-08T11:21:06.887Z",
+  "headline": "Open-Source AI Models Emerge as a Contender to Proprietary Solutions",
+  "summary": "The release of Qwen 4 35B, a high-performance open-source AI model, is sparking debate and adoption among developers, challenging the dominance of proprietary systems. This shift is driving innovation and reducing costs in the AI community.",
+  "whyItMatters": "It broadens access to advanced AI capabilities and could disrupt the market for expensive, closed-source AI solutions, fostering greater competition and innovation.",
+  "synthesizedAt": "2026-12-08T14:29:01.938Z",
   "modelUsed": "qwen2.5:7b",
   "primaryArticle": {
-    "id": "tech-policy-press-https://techpolicy.press/government-influence-on-ai-chatbots-is-a-black-box-that-must-change",
-    "title": "Government Influence on AI Chatbots Remains Opaque; Advocacy for Transparency Urged",
-    "link": "https://techpolicy.press/government-influence-on-ai-chatbots-is-a-black-box-that-must-change",
-    "sourceName": "Tech Policy Press",
-    "sourceId": "tech-policy-press",
-    "pubDate": "2026-12-08T10:32:37.000Z",
-    "badgeColor": "slate",
+    "id": "two-minute-papers-yt:video:9cAkSBXcPUk",
+    "title": "Controversy Surrounds Free Availability of High-Performance AI Model Qwen 4 35B",
+    "link": "https://www.youtube.com/watch?v=9cAkSBXcPUk",
+    "sourceName": "Two Minute Papers",
+    "sourceId": "two-minute-papers",
+    "pubDate": "2026-12-08T14:23:44.000Z",
+    "badgeColor": "amber",
     "angle": "Official Release"
   },
   "supportingStories": [
     {
-      "id": "version2-https://ing.dk/artikel/ai-overvaagning-hos-skat-faar-kritik-af-eksperter-nu-kraever-datatilsynet-svar",
-      "title": "Datatilsynet Launches Investigation into AI Tax Oversight, Drawing Expert Criticism",
-      "link": "https://ing.dk/artikel/ai-overvaagning-hos-skat-faar-kritik-af-eksperter-nu-kraever-datatilsynet-svar",
-      "sourceName": "Version2 (Ingeniøren)",
-      "sourceId": "version2",
-      "pubDate": "2026-12-08T04:00:00.000Z",
-      "badgeColor": "red",
+      "id": "the-decoder-https://the-decoder.com/?p=43857",
+      "title": "Anthropic Urges Companies to Assess Simple Code Solutions Before Deploying AI Agents",
+      "link": "https://the-decoder.com/anthropic-tells-companies-to-check-whether-simple-code-will-do-before-building-an-ai-agent/",
+      "sourceName": "The Decoder",
+      "sourceId": "the-decoder",
+      "pubDate": "2026-12-08T13:11:17.000Z",
+      "badgeColor": "slate",
       "angle": "Industry Analysis"
     },
     {
-      "id": "the-decoder-https://the-decoder.com/?p=43825",
-      "title": "US Companies Increasingly Cite AI as Reason for Job Cuts, Despite Economic Factors",
-      "link": "https://the-decoder.com/more-us-companies-are-blaming-ai-for-layoffs-though-economic-conditions-remain-the-top-driver/",
-      "sourceName": "The Decoder",
-      "sourceId": "the-decoder",
-      "pubDate": "2026-12-07T18:36:06.000Z",
-      "badgeColor": "slate",
-      "angle": "Critical Debate"
+      "id": "openai-https://openai.com/index/millennium-expands-openai-access",
+      "title": "Millennium Expands Access to OpenAI Models and Expertise Through Multiyear Agreement",
+      "link": "https://openai.com/index/millennium-expands-openai-access",
+      "sourceName": "OpenAI News",
+      "sourceId": "openai",
+      "pubDate": "2026-12-08T05:00:00.000Z",
+      "badgeColor": "emerald",
+      "angle": "Business Impact"
     }
   ]
 }
