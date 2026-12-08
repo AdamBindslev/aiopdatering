@@ -1,8 +1,8 @@
 {
-  "headline": "Epoch AI's Breakthrough in Human-Level Learning Efficiency Challenges Industry Norms",
-  "summary": "Epoch AI has achieved a significant milestone by matching human learning efficiency on the EBR-bench, a benchmark for evaluating AI learning capabilities. This breakthrough could redefine how AI is developed and deployed, potentially accelerating adoption and innovation.",
-  "whyItMatters": "It underscores the rapid advancement in AI learning algorithms, potentially reducing development time and costs, and setting a new standard for AI performance.",
-  "synthesizedAt": "2026-12-08T02:06:20.126Z",
+  "headline": "Epoch AI's Breakthrough in Human-Like Learning Efficiency Challenges Industry Norms",
+  "summary": "Epoch AI has reported that their AI can now learn from practical experience almost as efficiently as humans on the EBR-bench, a benchmark for evaluating learning efficiency. This breakthrough is causing significant industry debate and could redefine how AI is developed and deployed.",
+  "whyItMatters": "It challenges the current understanding of AI learning efficiency and could lead to more human-like AI systems, impacting various industries from education to automation.",
+  "synthesizedAt": "2026-12-08T05:07:49.079Z",
   "modelUsed": "qwen2.5:7b",
   "primaryArticle": {
     "id": "epoch-ai-CBMicEFVX3lxTE5MVTdzSTFyOEhBd2hseHptSllNcFgwRnFUemJiWVNsRlNLeF8xY0VlZEo4UDMwZUtQS1VBRU1xcmVoLU1XLUlwckpycXYxbW9xMUhTN2NEQnRzWmJnWkFnQ19OUGNmczdYZExydkxEM0E",
@@ -16,24 +16,23 @@
   },
   "supportingStories": [
     {
-      "id": "simon-willison-https://simonwillison.net/2026/Dec/7/llm/",
-      "title": "Simon Willison Explores LLM CLI Tool Integration with OpenAI and Datasette",
-      "link": "https://simonwillison.net/2026/Dec/7/llm/",
-      "sourceName": "Simon Willison",
-      "sourceId": "simon-willison",
-      "pubDate": "2026-12-07T23:57:32.000Z",
-      "badgeColor": "green",
-      "angle": "Industry Analysis"
+      "id": "latent-space-urn:latent-space:post:post_1866c78e-ba56-4c8d-83d6-57bf78bfd069",
+      "title": "NeurIPS 2026 Highlights Top 100 Papers and Key Trends",
+      "link": "https://latent.space/p/ainews-top-100-papers-of-2026-and-neurips-2026-field-report/",
+      "sourceName": "Latent Space (Swyx & Alessio)",
+      "sourceId": "latent-space",
+      "pubDate": "2026-12-08T04:26:52.000Z",
+      "badgeColor": "pink"
     },
     {
-      "id": "simon-willison-https://simonwillison.net/2026/Dec/7/transcribe-2/",
-      "title": "Cohere Launches Transcribe 2 Family of Speech-to-Text Models with Web App Demo",
-      "link": "https://simonwillison.net/2026/Dec/7/transcribe-2/",
-      "sourceName": "Simon Willison",
-      "sourceId": "simon-willison",
-      "pubDate": "2026-12-07T21:46:56.000Z",
-      "badgeColor": "green",
-      "angle": "Official Release"
+      "id": "openai-channel-yt:video:rS0mS78XcGY",
+      "title": "FurtherAI Deploys GPT-6 to Automate Insurance Processes with OpenAI Agents SDK",
+      "link": "https://www.youtube.com/watch?v=rS0mS78XcGY",
+      "sourceName": "OpenAI (YouTube)",
+      "sourceId": "openai-channel",
+      "pubDate": "2026-12-07T20:26:37.000Z",
+      "badgeColor": "emerald",
+      "angle": "Industry Application"
     },
     {
       "id": "the-decoder-https://the-decoder.com/?p=43830",
@@ -43,7 +42,7 @@
       "sourceId": "the-decoder",
       "pubDate": "2026-12-07T18:34:50.000Z",
       "badgeColor": "slate",
-      "angle": "Hands-on Benchmark"
+      "angle": "Benchmark Comparison"
     }
   ]
 }
