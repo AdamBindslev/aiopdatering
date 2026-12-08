@@ -1,39 +1,49 @@
 {
-  "headline": "Cohere's Transcribe 2 Dominates ASR Benchmarks, Sparking Open-Weight Model Momentum",
-  "summary": "Cohere's release of Transcribe 2 and Transcribe 2 Nano has significantly outperformed competitors in speech recognition benchmarks, driving a renewed focus on open-weight models and their potential to disrupt the AI industry.",
-  "whyItMatters": "This breakthrough underscores the growing importance of open-source and open-weight models, potentially reducing costs and increasing accessibility in the AI sector.",
-  "synthesizedAt": "2026-12-07T22:55:51.486Z",
+  "headline": "Epoch AI's Breakthrough in Human-Level Learning Efficiency Challenges Industry Norms",
+  "summary": "Epoch AI has achieved a significant milestone by matching human learning efficiency on the EBR-bench, a benchmark for evaluating AI learning capabilities. This breakthrough could redefine how AI is developed and deployed, potentially accelerating adoption and innovation.",
+  "whyItMatters": "It underscores the rapid advancement in AI learning algorithms, potentially reducing development time and costs, and setting a new standard for AI performance.",
+  "synthesizedAt": "2026-12-08T02:06:20.126Z",
   "modelUsed": "qwen2.5:7b",
   "primaryArticle": {
-    "id": "the-decoder-https://the-decoder.com/?p=43830",
-    "title": "Cohere's Transcribe 2 Leads Open-Weight Speech Recognition Benchmarks",
-    "link": "https://the-decoder.com/coheres-transcribe-2-tops-open-weight-speech-recognition-benchmarks/",
-    "sourceName": "The Decoder",
-    "sourceId": "the-decoder",
-    "pubDate": "2026-12-07T18:34:50.000Z",
-    "badgeColor": "slate",
-    "angle": "Official Release"
+    "id": "epoch-ai-CBMicEFVX3lxTE5MVTdzSTFyOEhBd2hseHptSllNcFgwRnFUemJiWVNsRlNLeF8xY0VlZEo4UDMwZUtQS1VBRU1xcmVoLU1XLUlwckpycXYxbW9xMUhTN2NEQnRzWmJnWkFnQ19OUGNmczdYZExydkxEM0E",
+    "title": "AI Matches Human Learning Efficiency on EBR-Bench: Epoch AI",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5MVTdzSTFyOEhBd2hseHptSllNcFgwRnFUemJiWVNsRlNLeF8xY0VlZEo4UDMwZUtQS1VBRU1xcmVoLU1XLUlwckpycXYxbW9xMUhTN2NEQnRzWmJnWkFnQ19OUGNmczdYZExydkxEM0E?oc=5",
+    "sourceName": "Epoch AI",
+    "sourceId": "epoch-ai",
+    "pubDate": "2026-12-07T21:57:39.000Z",
+    "badgeColor": "violet",
+    "angle": "Technical Deep Dive"
   },
   "supportingStories": [
     {
-      "id": "epoch-ai-CBMicEFVX3lxTE5MVTdzSTFyOEhBd2hseHptSllNcFgwRnFUemJiWVNsRlNLeF8xY0VlZEo4UDMwZUtQS1VBRU1xcmVoLU1XLUlwckpycXYxbW9xMUhTN2NEQnRzWmJnWkFnQ19OUGNmczdYZExydkxEM0E",
-      "title": "AI Matches Human Learning Efficiency on EBR-Bench: Epoch AI",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5MVTdzSTFyOEhBd2hseHptSllNcFgwRnFUemJiWVNsRlNLeF8xY0VlZEo4UDMwZUtQS1VBRU1xcmVoLU1XLUlwckpycXYxbW9xMUhTN2NEQnRzWmJnWkFnQ19OUGNmczdYZExydkxEM0E?oc=5",
-      "sourceName": "Epoch AI",
-      "sourceId": "epoch-ai",
-      "pubDate": "2026-12-07T21:57:39.000Z",
-      "badgeColor": "violet",
-      "angle": "Technical Deep Dive"
+      "id": "simon-willison-https://simonwillison.net/2026/Dec/7/llm/",
+      "title": "Simon Willison Explores LLM CLI Tool Integration with OpenAI and Datasette",
+      "link": "https://simonwillison.net/2026/Dec/7/llm/",
+      "sourceName": "Simon Willison",
+      "sourceId": "simon-willison",
+      "pubDate": "2026-12-07T23:57:32.000Z",
+      "badgeColor": "green",
+      "angle": "Industry Analysis"
     },
     {
-      "id": "techcrunch-ai-https://techcrunch.com/?p=3196015",
-      "title": "Suno Aims to Rethink AI-Generated Music Labeling",
-      "link": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
-      "sourceName": "TechCrunch – AI",
-      "sourceId": "techcrunch-ai",
-      "pubDate": "2026-12-07T20:00:00.000Z",
-      "badgeColor": "emerald",
-      "angle": "Industry Analysis"
+      "id": "simon-willison-https://simonwillison.net/2026/Dec/7/transcribe-2/",
+      "title": "Cohere Launches Transcribe 2 Family of Speech-to-Text Models with Web App Demo",
+      "link": "https://simonwillison.net/2026/Dec/7/transcribe-2/",
+      "sourceName": "Simon Willison",
+      "sourceId": "simon-willison",
+      "pubDate": "2026-12-07T21:46:56.000Z",
+      "badgeColor": "green",
+      "angle": "Official Release"
+    },
+    {
+      "id": "the-decoder-https://the-decoder.com/?p=43830",
+      "title": "Cohere's Transcribe 2 Leads Open-Weight Speech Recognition Benchmarks",
+      "link": "https://the-decoder.com/coheres-transcribe-2-tops-open-weight-speech-recognition-benchmarks/",
+      "sourceName": "The Decoder",
+      "sourceId": "the-decoder",
+      "pubDate": "2026-12-07T18:34:50.000Z",
+      "badgeColor": "slate",
+      "angle": "Hands-on Benchmark"
     }
   ]
 }
