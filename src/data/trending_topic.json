@@ -1,39 +1,39 @@
 {
-  "headline": "Open-Weight Models Emerge as a Game-Changer in AI Research and Deployment",
-  "summary": "A surge in open-weight AI models is pushing the boundaries of what's possible in reasoning and decision-making, with significant implications for various industries. This trend is driving local AI agent deployment and challenging proprietary models.",
-  "whyItMatters": "It broadens access to advanced reasoning capabilities and reduces developer dependence on closed proprietary platforms, fostering innovation and competition.",
-  "synthesizedAt": "2026-12-08T08:14:24.455Z",
+  "headline": "Government Influence on AI Development Sparks Transparency Advocacy",
+  "summary": "TechPolicy Press and Datatilsynet highlight the lack of transparency in government influence on AI development and deployment, sparking calls for greater accountability. This trend is gaining momentum as industry and regulatory bodies grapple with ethical and privacy concerns.",
+  "whyItMatters": "Increased transparency is crucial for building public trust and ensuring that AI technologies are developed and deployed responsibly.",
+  "synthesizedAt": "2026-12-08T11:21:06.887Z",
   "modelUsed": "qwen2.5:7b",
   "primaryArticle": {
-    "id": "simon-willison-https://simonwillison.net/2026/Dec/7/llm/",
-    "title": "Simon Willison Explores LLM CLI Tool Integration with OpenAI and Datasette",
-    "link": "https://simonwillison.net/2026/Dec/7/llm/",
-    "sourceName": "Simon Willison",
-    "sourceId": "simon-willison",
-    "pubDate": "2026-12-07T23:57:32.000Z",
-    "badgeColor": "green",
-    "angle": "Hands-on Benchmark"
+    "id": "tech-policy-press-https://techpolicy.press/government-influence-on-ai-chatbots-is-a-black-box-that-must-change",
+    "title": "Government Influence on AI Chatbots Remains Opaque; Advocacy for Transparency Urged",
+    "link": "https://techpolicy.press/government-influence-on-ai-chatbots-is-a-black-box-that-must-change",
+    "sourceName": "Tech Policy Press",
+    "sourceId": "tech-policy-press",
+    "pubDate": "2026-12-08T10:32:37.000Z",
+    "badgeColor": "slate",
+    "angle": "Official Release"
   },
   "supportingStories": [
     {
-      "id": "tech-policy-press-https://techpolicy.press/if-ai-reads-your-medical-record-it-should-show-its-work",
-      "title": "AI in Healthcare Must Explain Its Decisions to Ensure Transparency and Trust",
-      "link": "https://techpolicy.press/if-ai-reads-your-medical-record-it-should-show-its-work",
-      "sourceName": "Tech Policy Press",
-      "sourceId": "tech-policy-press",
-      "pubDate": "2026-12-08T07:24:19.000Z",
-      "badgeColor": "slate",
+      "id": "version2-https://ing.dk/artikel/ai-overvaagning-hos-skat-faar-kritik-af-eksperter-nu-kraever-datatilsynet-svar",
+      "title": "Datatilsynet Launches Investigation into AI Tax Oversight, Drawing Expert Criticism",
+      "link": "https://ing.dk/artikel/ai-overvaagning-hos-skat-faar-kritik-af-eksperter-nu-kraever-datatilsynet-svar",
+      "sourceName": "Version2 (Ingeniøren)",
+      "sourceId": "version2",
+      "pubDate": "2026-12-08T04:00:00.000Z",
+      "badgeColor": "red",
       "angle": "Industry Analysis"
     },
     {
-      "id": "the-decoder-https://the-decoder.com/?p=43830",
-      "title": "Cohere's Transcribe 2 Leads Open-Weight Speech Recognition Benchmarks",
-      "link": "https://the-decoder.com/coheres-transcribe-2-tops-open-weight-speech-recognition-benchmarks/",
+      "id": "the-decoder-https://the-decoder.com/?p=43825",
+      "title": "US Companies Increasingly Cite AI as Reason for Job Cuts, Despite Economic Factors",
+      "link": "https://the-decoder.com/more-us-companies-are-blaming-ai-for-layoffs-though-economic-conditions-remain-the-top-driver/",
       "sourceName": "The Decoder",
       "sourceId": "the-decoder",
-      "pubDate": "2026-12-07T18:34:50.000Z",
+      "pubDate": "2026-12-07T18:36:06.000Z",
       "badgeColor": "slate",
-      "angle": "Technical Deep Dive"
+      "angle": "Critical Debate"
     }
   ]
 }
