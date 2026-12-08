@@ -1,39 +1,58 @@
 {
-  "headline": "Open-Source AI Models Emerge as a Contender to Proprietary Solutions",
-  "summary": "The release of Qwen 4 35B, a high-performance open-source AI model, is sparking debate and adoption among developers, challenging the dominance of proprietary systems. This shift is driving innovation and reducing costs in the AI community.",
-  "whyItMatters": "It broadens access to advanced AI capabilities and could disrupt the market for expensive, closed-source AI solutions, fostering greater competition and innovation.",
-  "synthesizedAt": "2026-12-08T14:29:01.938Z",
+  "headline": "AI Agents and Models Drive Innovation Across Industries",
+  "summary": "A surge in AI agent and model releases is transforming industries from precision medicine to gaming and beyond, showcasing enhanced capabilities and broader accessibility. This trend is driving significant advancements and setting new standards for AI integration.",
+  "whyItMatters": "It highlights the growing importance of AI agents and models in driving innovation and efficiency across various sectors, influencing future development and deployment strategies.",
+  "synthesizedAt": "2026-12-08T17:40:21.709Z",
   "modelUsed": "qwen2.5:7b",
   "primaryArticle": {
-    "id": "two-minute-papers-yt:video:9cAkSBXcPUk",
-    "title": "Controversy Surrounds Free Availability of High-Performance AI Model Qwen 4 35B",
-    "link": "https://www.youtube.com/watch?v=9cAkSBXcPUk",
-    "sourceName": "Two Minute Papers",
-    "sourceId": "two-minute-papers",
-    "pubDate": "2026-12-08T14:23:44.000Z",
-    "badgeColor": "amber",
-    "angle": "Official Release"
+    "id": "cognitive-revolution-yt:video:-mnSlsGtYtY",
+    "title": "AI Agents Revolutionize Workflows: Automation, Monitoring, and Reliability",
+    "link": "https://www.youtube.com/watch?v=-mnSlsGtYtY",
+    "sourceName": "The Cognitive Revolution",
+    "sourceId": "cognitive-revolution",
+    "pubDate": "2026-12-08T16:50:14.000Z",
+    "badgeColor": "teal",
+    "angle": "Industry Analysis"
   },
   "supportingStories": [
     {
-      "id": "the-decoder-https://the-decoder.com/?p=43857",
-      "title": "Anthropic Urges Companies to Assess Simple Code Solutions Before Deploying AI Agents",
-      "link": "https://the-decoder.com/anthropic-tells-companies-to-check-whether-simple-code-will-do-before-building-an-ai-agent/",
-      "sourceName": "The Decoder",
-      "sourceId": "the-decoder",
-      "pubDate": "2026-12-08T13:11:17.000Z",
-      "badgeColor": "slate",
-      "angle": "Industry Analysis"
+      "id": "google-ai-https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+      "title": "Google Unveils Nano Banana 3 for Enhanced Image Editing in Search",
+      "link": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+      "sourceName": "Google News AI",
+      "sourceId": "google-ai",
+      "pubDate": "2026-12-08T17:00:00.000Z",
+      "badgeColor": "cyan"
     },
     {
-      "id": "openai-https://openai.com/index/millennium-expands-openai-access",
-      "title": "Millennium Expands Access to OpenAI Models and Expertise Through Multiyear Agreement",
-      "link": "https://openai.com/index/millennium-expands-openai-access",
-      "sourceName": "OpenAI News",
-      "sourceId": "openai",
-      "pubDate": "2026-12-08T05:00:00.000Z",
+      "id": "techcrunch-ai-https://techcrunch.com/?p=3196306",
+      "title": "Google Unveils Nano Banana 3: A Breakthrough in Non-Destructive Image Editing with Layer Support",
+      "link": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
+      "sourceName": "TechCrunch – AI",
+      "sourceId": "techcrunch-ai",
+      "pubDate": "2026-12-08T17:00:00.000Z",
       "badgeColor": "emerald",
-      "angle": "Business Impact"
+      "angle": "Technical Deep Dive"
+    },
+    {
+      "id": "techcrunch-ai-https://techcrunch.com/?p=3196361",
+      "title": "Nori Unveils SuperNori, an AI Agent for Daily Family Management",
+      "link": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/",
+      "sourceName": "TechCrunch – AI",
+      "sourceId": "techcrunch-ai",
+      "pubDate": "2026-12-08T16:00:00.000Z",
+      "badgeColor": "emerald",
+      "angle": "Official Launch"
+    },
+    {
+      "id": "deepmind-https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+      "title": "DeepMind Unveils Nano Banana 3 for Enhanced Image Editing Precision",
+      "link": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+      "sourceName": "Google DeepMind",
+      "sourceId": "deepmind",
+      "pubDate": "2026-12-08T14:20:38.000Z",
+      "badgeColor": "cyan",
+      "angle": "Official Launch"
     }
   ]
 }
