@@ -1,20 +1,29 @@
 {
-  "headline": "AI Agents Emerge as Key Tools in Web and Mobile Development",
-  "summary": "A surge in the integration of AI agents into web and mobile development platforms is democratizing access to advanced coding capabilities. Companies like Netlify, Google, and Meta are leveraging AI agents to enhance user experience and streamline development processes.",
-  "whyItMatters": "This trend is driving innovation in software development, making complex coding tasks more accessible to a broader range of developers and businesses.",
-  "synthesizedAt": "2026-12-09T18:32:05.649Z",
+  "headline": "AI Agents and Automation Surge Across Industries",
+  "summary": "A proliferation of AI agent tools and integrations is transforming web development, customer service, and commerce. These advancements highlight the growing importance of AI-driven automation in various sectors, driving both innovation and operational efficiency.",
+  "whyItMatters": "This trend underscores the increasing reliance on AI agents for streamlining processes and enhancing user experiences, with significant implications for developers, businesses, and consumers.",
+  "synthesizedAt": "2026-12-09T21:37:47.418Z",
   "modelUsed": "qwen2.5:7b",
   "primaryArticle": {
-    "id": "openai-channel-yt:video:Inf8K0wTALQ",
-    "title": "Netlify CEO Matt Biilmann Explores Web App Building with Coding Agents Like Codex",
-    "link": "https://www.youtube.com/shorts/Inf8K0wTALQ",
-    "sourceName": "OpenAI (YouTube)",
-    "sourceId": "openai-channel",
-    "pubDate": "2026-12-09T18:14:05.000Z",
-    "badgeColor": "emerald",
-    "angle": "Industry Analysis"
+    "id": "cognitive-revolution-yt:video:VNUYN7UkHaQ",
+    "title": "AI:AM Video Highlights Advancements in AI Agent Automation, Monitoring, and Reliability",
+    "link": "https://www.youtube.com/watch?v=VNUYN7UkHaQ",
+    "sourceName": "The Cognitive Revolution",
+    "sourceId": "cognitive-revolution",
+    "pubDate": "2026-12-09T20:01:59.000Z",
+    "badgeColor": "teal",
+    "angle": "Tech Showcase"
   },
   "supportingStories": [
+    {
+      "id": "openai-channel-yt:video:8Goad9DKtM0",
+      "title": "OpenAI Unveils Decisions API for Streamlined Decision Workflows",
+      "link": "https://www.youtube.com/watch?v=8Goad9DKtM0",
+      "sourceName": "OpenAI (YouTube)",
+      "sourceId": "openai-channel",
+      "pubDate": "2026-12-09T21:33:10.000Z",
+      "badgeColor": "emerald"
+    },
     {
       "id": "openai-channel-yt:video:q3b7xJ_6svY",
       "title": "Netlify Sees Surge in User Growth with Integration of Coding Agents",
@@ -33,16 +42,17 @@
       "sourceId": "techcrunch-ai",
       "pubDate": "2026-12-09T17:50:19.000Z",
       "badgeColor": "emerald",
-      "angle": "AI Assistant Ecosystem"
+      "angle": "Ecosystem Expansion"
     },
     {
-      "id": "techcrunch-ai-https://techcrunch.com/?p=3196813",
-      "title": "Google Introduces Gemini Minis: Adorable AI Assistants for Work",
-      "link": "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/",
-      "sourceName": "TechCrunch – AI",
-      "sourceId": "techcrunch-ai",
-      "pubDate": "2026-12-09T14:30:00.000Z",
-      "badgeColor": "emerald"
+      "id": "huggingface-https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
+      "title": "Hugging Face Unveils CUGA Agents: Autonomous AI Entities Capable of Waking Up and Acting Independently",
+      "link": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
+      "sourceName": "Hugging Face Blog",
+      "sourceId": "huggingface",
+      "pubDate": "2026-12-09T17:04:49.000Z",
+      "badgeColor": "yellow",
+      "angle": "Autonomous Entities"
     }
   ]
 }
