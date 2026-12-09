@@ -1,49 +1,49 @@
 {
-  "headline": "OpenShell Launches New Era of Secure AI Governance",
-  "summary": "NVIDIA's OpenShell introduces a comprehensive reference architecture for securing and governing autonomous AI agents, signaling a shift towards more transparent and controllable AI systems. This move is gaining significant attention as it challenges existing proprietary models and opens new avenues for secure AI deployment.",
-  "whyItMatters": "It underscores the growing importance of secure and transparent AI governance, potentially reshaping the landscape of AI development and deployment by offering a new standard for security and control.",
-  "synthesizedAt": "2026-12-09T09:11:10.199Z",
+  "headline": "New Research Challenges Traditional Approaches to Reasoning in AI",
+  "summary": "A series of recent studies published on arXiv challenge traditional assumptions about how AI agents reason, particularly in natural language processing and multimodal models. These findings could significantly impact the development and deployment of AI systems.",
+  "whyItMatters": "These challenges to established paradigms could lead to more robust and efficient AI models, potentially reshaping the landscape of AI research and application.",
+  "synthesizedAt": "2026-12-09T12:16:23.159Z",
   "modelUsed": "qwen2.5:7b",
   "primaryArticle": {
-    "id": "nvidia-developer-yt:video:XzRPsWW4ROQ",
-    "title": "NVIDIA Unveils OpenShell for Secure Governance of Autonomous AI Agents",
-    "link": "https://www.youtube.com/watch?v=XzRPsWW4ROQ",
-    "sourceName": "NVIDIA Developer",
-    "sourceId": "nvidia-developer",
-    "pubDate": "2026-12-09T07:00:46.000Z",
-    "badgeColor": "green",
-    "angle": "Official Release"
+    "id": "arxiv-cl-oai:arXiv.org:2612.11743v1",
+    "title": "New Research Challenges the Notion That Agents Reason in Natural Language",
+    "link": "https://arxiv.org/abs/2612.11743",
+    "sourceName": "arXiv cs.CL (Sprog & LLM)",
+    "sourceId": "arxiv-cl",
+    "pubDate": "2026-12-09T05:00:00.000Z",
+    "badgeColor": "zinc",
+    "angle": "Critical Debate"
   },
   "supportingStories": [
     {
-      "id": "ml-street-talk-yt:video:bWaBdFvc794",
-      "title": "Expert Warns of False Trust in AI Chain-of-Thought Traces",
-      "link": "https://www.youtube.com/shorts/bWaBdFvc794",
-      "sourceName": "Machine Learning Street Talk",
-      "sourceId": "ml-street-talk",
-      "pubDate": "2026-12-09T06:43:59.000Z",
-      "badgeColor": "violet",
+      "id": "arxiv-cl-oai:arXiv.org:2612.11785v1",
+      "title": "fihrIA-ASR: Advancing Speech Recognition for Moroccan Darija",
+      "link": "https://arxiv.org/abs/2612.11785",
+      "sourceName": "arXiv cs.CL (Sprog & LLM)",
+      "sourceId": "arxiv-cl",
+      "pubDate": "2026-12-09T05:00:00.000Z",
+      "badgeColor": "zinc",
       "angle": "Technical Deep Dive"
     },
     {
-      "id": "ml-street-talk-yt:video:kHl9EFwa5AY",
-      "title": "AI Expert Debunks LLM Intermediate Tokens as 'Magic Incantations'",
-      "link": "https://www.youtube.com/shorts/kHl9EFwa5AY",
-      "sourceName": "Machine Learning Street Talk",
-      "sourceId": "ml-street-talk",
-      "pubDate": "2026-12-09T06:43:46.000Z",
-      "badgeColor": "violet",
-      "angle": "Critical Debate"
-    },
-    {
-      "id": "arxiv-cl-oai:arXiv.org:2612.11743v1",
-      "title": "New Research Challenges the Notion That Agents Reason in Natural Language",
-      "link": "https://arxiv.org/abs/2612.11743",
+      "id": "arxiv-cl-oai:arXiv.org:2612.11852v1",
+      "title": "Self-Exciting Error Dynamics in Mathematical Chain-of-Thought Reasoning Unveiled",
+      "link": "https://arxiv.org/abs/2612.11852",
       "sourceName": "arXiv cs.CL (Sprog & LLM)",
       "sourceId": "arxiv-cl",
       "pubDate": "2026-12-09T05:00:00.000Z",
       "badgeColor": "zinc",
       "angle": "Industry Analysis"
+    },
+    {
+      "id": "arxiv-ai-oai:arXiv.org:2612.11820v1",
+      "title": "CRDO-AC Architecture Enables Dynamic Decision-Making for Language Models",
+      "link": "https://arxiv.org/abs/2612.11820",
+      "sourceName": "arXiv cs.AI (Kunstig Intelligens)",
+      "sourceId": "arxiv-ai",
+      "pubDate": "2026-12-09T05:00:00.000Z",
+      "badgeColor": "zinc",
+      "angle": "Hands-on Benchmark"
     }
   ]
 }
