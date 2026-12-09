@@ -1,58 +1,48 @@
 {
-  "headline": "AI Reasoning Models Challenge Traditional Approaches, Sparking Debate",
-  "summary": "A series of recent studies and model releases are challenging traditional approaches to AI reasoning, with new models and techniques pushing the boundaries of what AI can do. This is sparking a broader debate on the future of AI development and deployment.",
-  "whyItMatters": "It highlights the rapid advancements in AI reasoning and could lead to significant changes in how AI is developed, deployed, and regulated.",
-  "synthesizedAt": "2026-12-09T15:23:45.965Z",
+  "headline": "AI Agents Emerge as Key Tools in Web and Mobile Development",
+  "summary": "A surge in the integration of AI agents into web and mobile development platforms is democratizing access to advanced coding capabilities. Companies like Netlify, Google, and Meta are leveraging AI agents to enhance user experience and streamline development processes.",
+  "whyItMatters": "This trend is driving innovation in software development, making complex coding tasks more accessible to a broader range of developers and businesses.",
+  "synthesizedAt": "2026-12-09T18:32:05.649Z",
   "modelUsed": "qwen2.5:7b",
   "primaryArticle": {
-    "id": "arxiv-cl-oai:arXiv.org:2612.11743v1",
-    "title": "New Research Challenges the Notion That Agents Reason in Natural Language",
-    "link": "https://arxiv.org/abs/2612.11743",
-    "sourceName": "arXiv cs.CL (Sprog & LLM)",
-    "sourceId": "arxiv-cl",
-    "pubDate": "2026-12-09T05:00:00.000Z",
-    "badgeColor": "zinc",
-    "angle": "New Research"
+    "id": "openai-channel-yt:video:Inf8K0wTALQ",
+    "title": "Netlify CEO Matt Biilmann Explores Web App Building with Coding Agents Like Codex",
+    "link": "https://www.youtube.com/shorts/Inf8K0wTALQ",
+    "sourceName": "OpenAI (YouTube)",
+    "sourceId": "openai-channel",
+    "pubDate": "2026-12-09T18:14:05.000Z",
+    "badgeColor": "emerald",
+    "angle": "Industry Analysis"
   },
   "supportingStories": [
     {
-      "id": "ml-street-talk-yt:video:ytemKIdw3jk",
-      "title": "Phillip Isola Explains Neural Thickets: Why Next-Token Prediction Excels in Meta-Learning",
-      "link": "https://www.youtube.com/shorts/ytemKIdw3jk",
-      "sourceName": "Machine Learning Street Talk",
-      "sourceId": "ml-street-talk",
-      "pubDate": "2026-12-09T09:46:01.000Z",
-      "badgeColor": "violet",
-      "angle": "Expert Analysis"
+      "id": "openai-channel-yt:video:q3b7xJ_6svY",
+      "title": "Netlify Sees Surge in User Growth with Integration of Coding Agents",
+      "link": "https://www.youtube.com/watch?v=q3b7xJ_6svY",
+      "sourceName": "OpenAI (YouTube)",
+      "sourceId": "openai-channel",
+      "pubDate": "2026-12-09T18:10:59.000Z",
+      "badgeColor": "emerald",
+      "angle": "User Growth"
     },
     {
-      "id": "ml-street-talk-yt:video:bWaBdFvc794",
-      "title": "Expert Warns of False Trust in AI Chain-of-Thought Traces",
-      "link": "https://www.youtube.com/shorts/bWaBdFvc794",
-      "sourceName": "Machine Learning Street Talk",
-      "sourceId": "ml-street-talk",
-      "pubDate": "2026-12-09T06:43:59.000Z",
-      "badgeColor": "violet",
-      "angle": "Critical Debate"
+      "id": "techcrunch-ai-https://techcrunch.com/?p=3197217",
+      "title": "Meta Deploys AI Agent 'Muse' in Messenger, Expanding AI Assistant Ecosystem",
+      "link": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
+      "sourceName": "TechCrunch – AI",
+      "sourceId": "techcrunch-ai",
+      "pubDate": "2026-12-09T17:50:19.000Z",
+      "badgeColor": "emerald",
+      "angle": "AI Assistant Ecosystem"
     },
     {
-      "id": "ml-street-talk-yt:video:kHl9EFwa5AY",
-      "title": "AI Expert Debunks LLM Intermediate Tokens as 'Magic Incantations'",
-      "link": "https://www.youtube.com/shorts/kHl9EFwa5AY",
-      "sourceName": "Machine Learning Street Talk",
-      "sourceId": "ml-street-talk",
-      "pubDate": "2026-12-09T06:43:46.000Z",
-      "badgeColor": "violet",
-      "angle": "Expert Analysis"
-    },
-    {
-      "id": "arxiv-cl-oai:arXiv.org:2612.11792v1",
-      "title": "New Research Challenges Traditional Approaches to Visually Grounded Reasoning in Multimodal Models",
-      "link": "https://arxiv.org/abs/2612.11792",
-      "sourceName": "arXiv cs.CL (Sprog & LLM)",
-      "sourceId": "arxiv-cl",
-      "pubDate": "2026-12-09T05:00:00.000Z",
-      "badgeColor": "zinc"
+      "id": "techcrunch-ai-https://techcrunch.com/?p=3196813",
+      "title": "Google Introduces Gemini Minis: Adorable AI Assistants for Work",
+      "link": "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/",
+      "sourceName": "TechCrunch – AI",
+      "sourceId": "techcrunch-ai",
+      "pubDate": "2026-12-09T14:30:00.000Z",
+      "badgeColor": "emerald"
     }
   ]
 }
