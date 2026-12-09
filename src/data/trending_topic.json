@@ -1,8 +1,8 @@
 {
-  "headline": "New Research Challenges Traditional Approaches to Reasoning in AI",
-  "summary": "A series of recent studies published on arXiv challenge traditional assumptions about how AI agents reason, particularly in natural language processing and multimodal models. These findings could significantly impact the development and deployment of AI systems.",
-  "whyItMatters": "These challenges to established paradigms could lead to more robust and efficient AI models, potentially reshaping the landscape of AI research and application.",
-  "synthesizedAt": "2026-12-09T12:16:23.159Z",
+  "headline": "AI Reasoning Models Challenge Traditional Approaches, Sparking Debate",
+  "summary": "A series of recent studies and model releases are challenging traditional approaches to AI reasoning, with new models and techniques pushing the boundaries of what AI can do. This is sparking a broader debate on the future of AI development and deployment.",
+  "whyItMatters": "It highlights the rapid advancements in AI reasoning and could lead to significant changes in how AI is developed, deployed, and regulated.",
+  "synthesizedAt": "2026-12-09T15:23:45.965Z",
   "modelUsed": "qwen2.5:7b",
   "primaryArticle": {
     "id": "arxiv-cl-oai:arXiv.org:2612.11743v1",
@@ -12,38 +12,47 @@
     "sourceId": "arxiv-cl",
     "pubDate": "2026-12-09T05:00:00.000Z",
     "badgeColor": "zinc",
-    "angle": "Critical Debate"
+    "angle": "New Research"
   },
   "supportingStories": [
     {
-      "id": "arxiv-cl-oai:arXiv.org:2612.11785v1",
-      "title": "fihrIA-ASR: Advancing Speech Recognition for Moroccan Darija",
-      "link": "https://arxiv.org/abs/2612.11785",
+      "id": "ml-street-talk-yt:video:ytemKIdw3jk",
+      "title": "Phillip Isola Explains Neural Thickets: Why Next-Token Prediction Excels in Meta-Learning",
+      "link": "https://www.youtube.com/shorts/ytemKIdw3jk",
+      "sourceName": "Machine Learning Street Talk",
+      "sourceId": "ml-street-talk",
+      "pubDate": "2026-12-09T09:46:01.000Z",
+      "badgeColor": "violet",
+      "angle": "Expert Analysis"
+    },
+    {
+      "id": "ml-street-talk-yt:video:bWaBdFvc794",
+      "title": "Expert Warns of False Trust in AI Chain-of-Thought Traces",
+      "link": "https://www.youtube.com/shorts/bWaBdFvc794",
+      "sourceName": "Machine Learning Street Talk",
+      "sourceId": "ml-street-talk",
+      "pubDate": "2026-12-09T06:43:59.000Z",
+      "badgeColor": "violet",
+      "angle": "Critical Debate"
+    },
+    {
+      "id": "ml-street-talk-yt:video:kHl9EFwa5AY",
+      "title": "AI Expert Debunks LLM Intermediate Tokens as 'Magic Incantations'",
+      "link": "https://www.youtube.com/shorts/kHl9EFwa5AY",
+      "sourceName": "Machine Learning Street Talk",
+      "sourceId": "ml-street-talk",
+      "pubDate": "2026-12-09T06:43:46.000Z",
+      "badgeColor": "violet",
+      "angle": "Expert Analysis"
+    },
+    {
+      "id": "arxiv-cl-oai:arXiv.org:2612.11792v1",
+      "title": "New Research Challenges Traditional Approaches to Visually Grounded Reasoning in Multimodal Models",
+      "link": "https://arxiv.org/abs/2612.11792",
       "sourceName": "arXiv cs.CL (Sprog & LLM)",
       "sourceId": "arxiv-cl",
       "pubDate": "2026-12-09T05:00:00.000Z",
-      "badgeColor": "zinc",
-      "angle": "Technical Deep Dive"
-    },
-    {
-      "id": "arxiv-cl-oai:arXiv.org:2612.11852v1",
-      "title": "Self-Exciting Error Dynamics in Mathematical Chain-of-Thought Reasoning Unveiled",
-      "link": "https://arxiv.org/abs/2612.11852",
-      "sourceName": "arXiv cs.CL (Sprog & LLM)",
-      "sourceId": "arxiv-cl",
-      "pubDate": "2026-12-09T05:00:00.000Z",
-      "badgeColor": "zinc",
-      "angle": "Industry Analysis"
-    },
-    {
-      "id": "arxiv-ai-oai:arXiv.org:2612.11820v1",
-      "title": "CRDO-AC Architecture Enables Dynamic Decision-Making for Language Models",
-      "link": "https://arxiv.org/abs/2612.11820",
-      "sourceName": "arXiv cs.AI (Kunstig Intelligens)",
-      "sourceId": "arxiv-ai",
-      "pubDate": "2026-12-09T05:00:00.000Z",
-      "badgeColor": "zinc",
-      "angle": "Hands-on Benchmark"
+      "badgeColor": "zinc"
     }
   ]
 }
