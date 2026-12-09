@@ -1,58 +1,49 @@
 {
-  "headline": "LLM Agents Expand into Diverse Applications, Driving Industry Transformation",
-  "summary": "A series of recent studies demonstrate the versatility of Large Language Model (LLM) agents across various industries, from healthcare and hardware model checking to UAV navigation and power-line maintenance. These advancements underscore LLMs' growing importance in real-world applications.",
-  "whyItMatters": "This trend highlights the broad applicability of LLMs, driving innovation and potentially reducing reliance on specialized tools and expertise in diverse sectors.",
-  "synthesizedAt": "2026-12-09T06:07:49.981Z",
+  "headline": "OpenShell Launches New Era of Secure AI Governance",
+  "summary": "NVIDIA's OpenShell introduces a comprehensive reference architecture for securing and governing autonomous AI agents, signaling a shift towards more transparent and controllable AI systems. This move is gaining significant attention as it challenges existing proprietary models and opens new avenues for secure AI deployment.",
+  "whyItMatters": "It underscores the growing importance of secure and transparent AI governance, potentially reshaping the landscape of AI development and deployment by offering a new standard for security and control.",
+  "synthesizedAt": "2026-12-09T09:11:10.199Z",
   "modelUsed": "qwen2.5:7b",
   "primaryArticle": {
-    "id": "arxiv-ai-oai:arXiv.org:2612.11765v1",
-    "title": "Study Reveals Success of LLM Agent in Optimizing RTL Design for Timing Closure",
-    "link": "https://arxiv.org/abs/2612.11765",
-    "sourceName": "arXiv cs.AI (Kunstig Intelligens)",
-    "sourceId": "arxiv-ai",
-    "pubDate": "2026-12-09T05:00:00.000Z",
-    "badgeColor": "zinc",
-    "angle": "Case Study"
+    "id": "nvidia-developer-yt:video:XzRPsWW4ROQ",
+    "title": "NVIDIA Unveils OpenShell for Secure Governance of Autonomous AI Agents",
+    "link": "https://www.youtube.com/watch?v=XzRPsWW4ROQ",
+    "sourceName": "NVIDIA Developer",
+    "sourceId": "nvidia-developer",
+    "pubDate": "2026-12-09T07:00:46.000Z",
+    "badgeColor": "green",
+    "angle": "Official Release"
   },
   "supportingStories": [
     {
-      "id": "arxiv-ai-oai:arXiv.org:2612.11759v1",
-      "title": "Benchmarking Trustworthy LLMs for Healthcare: Balancing Clinical Precision and Patient Empathy",
-      "link": "https://arxiv.org/abs/2612.11759",
-      "sourceName": "arXiv cs.AI (Kunstig Intelligens)",
-      "sourceId": "arxiv-ai",
-      "pubDate": "2026-12-09T05:00:00.000Z",
-      "badgeColor": "zinc",
-      "angle": "Healthcare"
+      "id": "ml-street-talk-yt:video:bWaBdFvc794",
+      "title": "Expert Warns of False Trust in AI Chain-of-Thought Traces",
+      "link": "https://www.youtube.com/shorts/bWaBdFvc794",
+      "sourceName": "Machine Learning Street Talk",
+      "sourceId": "ml-street-talk",
+      "pubDate": "2026-12-09T06:43:59.000Z",
+      "badgeColor": "violet",
+      "angle": "Technical Deep Dive"
     },
     {
-      "id": "arxiv-ai-oai:arXiv.org:2612.11766v1",
-      "title": "Graph-Based Multimodal Agent Enhances Trustworthy Power-Line Maintenance",
-      "link": "https://arxiv.org/abs/2612.11766",
-      "sourceName": "arXiv cs.AI (Kunstig Intelligens)",
-      "sourceId": "arxiv-ai",
-      "pubDate": "2026-12-09T05:00:00.000Z",
-      "badgeColor": "zinc",
-      "angle": "Power-Line Maintenance"
+      "id": "ml-street-talk-yt:video:kHl9EFwa5AY",
+      "title": "AI Expert Debunks LLM Intermediate Tokens as 'Magic Incantations'",
+      "link": "https://www.youtube.com/shorts/kHl9EFwa5AY",
+      "sourceName": "Machine Learning Street Talk",
+      "sourceId": "ml-street-talk",
+      "pubDate": "2026-12-09T06:43:46.000Z",
+      "badgeColor": "violet",
+      "angle": "Critical Debate"
     },
     {
-      "id": "arxiv-ai-oai:arXiv.org:2612.11771v1",
-      "title": "CLAD Introduces LLM Agents to Overcome IC3 Sticking Points in Hardware Model Checking",
-      "link": "https://arxiv.org/abs/2612.11771",
-      "sourceName": "arXiv cs.AI (Kunstig Intelligens)",
-      "sourceId": "arxiv-ai",
+      "id": "arxiv-cl-oai:arXiv.org:2612.11743v1",
+      "title": "New Research Challenges the Notion That Agents Reason in Natural Language",
+      "link": "https://arxiv.org/abs/2612.11743",
+      "sourceName": "arXiv cs.CL (Sprog & LLM)",
+      "sourceId": "arxiv-cl",
       "pubDate": "2026-12-09T05:00:00.000Z",
       "badgeColor": "zinc",
-      "angle": "Hardware Model Checking"
-    },
-    {
-      "id": "arxiv-ai-oai:arXiv.org:2612.11870v1",
-      "title": "Generalist Language Models Tested for UAV Navigation: A Capability-Boundary Study",
-      "link": "https://arxiv.org/abs/2612.11870",
-      "sourceName": "arXiv cs.AI (Kunstig Intelligens)",
-      "sourceId": "arxiv-ai",
-      "pubDate": "2026-12-09T05:00:00.000Z",
-      "badgeColor": "zinc"
+      "angle": "Industry Analysis"
     }
   ]
 }
