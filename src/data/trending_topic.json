@@ -1,29 +1,58 @@
 {
-  "headline": "Open-Source AI Models Erode Proprietary Monopolies, Boosting Research Transparency",
-  "summary": "Hugging Face's release of open data for Nemotron models and the UK court's ruling on AI model weights from copyrighted photos are signaling a shift towards open-source AI, reducing dependence on proprietary platforms and fostering greater research transparency.",
-  "whyItMatters": "This trend democratizes access to advanced AI models, driving innovation and competition while challenging established tech giants.",
-  "synthesizedAt": "2026-12-10T19:26:50.119Z",
+  "headline": "Open-Source AI Models Erode Proprietary Monopolies",
+  "summary": "A surge in open-source AI models, particularly those from research institutions and tech giants, is challenging the dominance of proprietary systems, driving down costs and increasing accessibility for developers and organizations.",
+  "whyItMatters": "This trend democratizes advanced AI capabilities, fostering innovation and reducing barriers to entry for smaller players in the AI ecosystem.",
+  "synthesizedAt": "2026-12-10T22:33:20.521Z",
   "modelUsed": "qwen2.5:7b",
   "primaryArticle": {
-    "id": "huggingface-https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
-    "title": "Hugging Face Unveils Open Data for Nemotron Models, Boosting Research Transparency",
-    "link": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
-    "sourceName": "Hugging Face Blog",
-    "sourceId": "huggingface",
-    "pubDate": "2026-12-10T19:15:09.000Z",
-    "badgeColor": "yellow",
+    "id": "the-decoder-https://the-decoder.com/?p=43975",
+    "title": "Google Unveils Gemini Transcribe 1 and Live 1: Enhanced Speech Recognition with Lower Costs",
+    "link": "https://the-decoder.com/google-releases-gemini-transcribe-1-and-gemini-transcribe-live-1-with-lower-prices-and-fewer-errors/",
+    "sourceName": "The Decoder",
+    "sourceId": "the-decoder",
+    "pubDate": "2026-12-10T20:55:33.000Z",
+    "badgeColor": "slate",
     "angle": "Official Release"
   },
   "supportingStories": [
     {
-      "id": "the-decoder-https://the-decoder.com/?p=43954",
-      "title": "UK Court Rules AI Model Weights from Copyrighted Photos Aren't Infringing",
-      "link": "https://the-decoder.com/uk-court-rules-ai-model-weights-arent-an-infringing-copy/",
+      "id": "lesswrong-ai-7SxFBD5jrQMsC7bk7",
+      "title": "Distributed AI Training Lessens Concerns and Leverages Existing Infrastructure",
+      "link": "https://www.lesswrong.com/posts/7SxFBD5jrQMsC7bk7/distributed-ai-training-is-less-scary-than-i-thought",
+      "sourceName": "LessWrong (Curated AI)",
+      "sourceId": "lesswrong-ai",
+      "pubDate": "2026-12-10T22:22:28.000Z",
+      "badgeColor": "emerald",
+      "angle": "Industry Analysis"
+    },
+    {
+      "id": "cognitive-revolution-yt:video:11fgc9bbytM",
+      "title": "AI:AM: Exploring the Risks and Benefits of Frontier AI Systems",
+      "link": "https://www.youtube.com/watch?v=11fgc9bbytM",
+      "sourceName": "The Cognitive Revolution",
+      "sourceId": "cognitive-revolution",
+      "pubDate": "2026-12-10T22:05:19.000Z",
+      "badgeColor": "teal",
+      "angle": "Technical Deep Dive"
+    },
+    {
+      "id": "the-decoder-https://the-decoder.com/?p=43970",
+      "title": "Anthropic Unveils Claude Duet Globally, Eliminating Waitlist",
+      "link": "https://the-decoder.com/anthropic-officially-launches-claude-duet-in-more-than-150-countries-without-a-waitlist/",
       "sourceName": "The Decoder",
       "sourceId": "the-decoder",
-      "pubDate": "2026-12-10T19:01:31.000Z",
+      "pubDate": "2026-12-10T20:20:21.000Z",
       "badgeColor": "slate",
-      "angle": "Legal Impact"
+      "angle": "Market Impact"
+    },
+    {
+      "id": "huggingface-https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+      "title": "Hugging Face Unveils Open Data for Nemotron Models, Boosting Research Transparency",
+      "link": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+      "sourceName": "Hugging Face Blog",
+      "sourceId": "huggingface",
+      "pubDate": "2026-12-10T19:15:09.000Z",
+      "badgeColor": "yellow"
     }
   ]
 }
