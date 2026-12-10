@@ -164464,5 +164464,374 @@
     "whyItMatters": "By providing a straightforward way to integrate diverse language models with existing infrastructure, datasette-llama-server 0.1a0 simplifies the deployment and management of AI services across various applications.",
     "enrichedAt": "2026-12-10T03:49:33.444Z",
     "modelUsed": "qwen2.5:7b"
+  },
+  "arxiv-lg-oai:arXiv.org:2612.13757v1": {
+    "title": "New Supervised Machine Learning Model Predicts Intimate Partner Violence from Survey Data",
+    "summary": "Researchers have developed a supervised machine learning model to predict intimate partner violence (IPV) using population-based survey data. This model aims to enhance early detection and intervention strategies to protect women's safety and well-being.",
+    "danishTitle": "New Supervised Machine Learning Model Predicts Intimate Partner Violence from Survey Data",
+    "danishSummary": "Researchers have developed a supervised machine learning model to predict intimate partner violence (IPV) using population-based survey data. This model aims to enhance early detection and intervention strategies to protect women's safety and well-being.",
+    "whyItMatters": "The predictive capabilities of this model could significantly improve public health interventions and policy-making efforts to prevent IPV, potentially saving lives and reducing the societal impact of gender-based violence.",
+    "enrichedAt": "2026-12-10T06:55:35.699Z",
+    "modelUsed": "qwen2.5:7b"
+  },
+  "https://arxiv.org/abs/2612.13757": {
+    "title": "New Supervised Machine Learning Model Predicts Intimate Partner Violence from Survey Data",
+    "summary": "Researchers have developed a supervised machine learning model to predict intimate partner violence (IPV) using population-based survey data. This model aims to enhance early detection and intervention strategies to protect women's safety and well-being.",
+    "danishTitle": "New Supervised Machine Learning Model Predicts Intimate Partner Violence from Survey Data",
+    "danishSummary": "Researchers have developed a supervised machine learning model to predict intimate partner violence (IPV) using population-based survey data. This model aims to enhance early detection and intervention strategies to protect women's safety and well-being.",
+    "whyItMatters": "The predictive capabilities of this model could significantly improve public health interventions and policy-making efforts to prevent IPV, potentially saving lives and reducing the societal impact of gender-based violence.",
+    "enrichedAt": "2026-12-10T06:55:35.699Z",
+    "modelUsed": "qwen2.5:7b"
+  },
+  "arxiv-lg-oai:arXiv.org:2612.13758v1": {
+    "title": "PIKA: A Physics-Informed Koopman Autoencoder for Glacier Mass Balance Forecasting",
+    "summary": "PIKA, a novel physics-informed Koopman autoencoder, is introduced for forecasting glacier mass balance, addressing the critical issue of anthropogenic warming and its impact on global water supplies and sea-level rise.",
+    "danishTitle": "PIKA: A Physics-Informed Koopman Autoencoder for Glacier Mass Balance Forecasting",
+    "danishSummary": "PIKA, a novel physics-informed Koopman autoencoder, is introduced for forecasting glacier mass balance, addressing the critical issue of anthropogenic warming and its impact on global water supplies and sea-level rise.",
+    "whyItMatters": "By enhancing the accuracy of glacier mass balance predictions, PIKA can significantly inform climate change mitigation strategies and water resource management policies.",
+    "enrichedAt": "2026-12-10T06:55:45.669Z",
+    "modelUsed": "qwen2.5:7b"
+  },
+  "https://arxiv.org/abs/2612.13758": {
+    "title": "PIKA: A Physics-Informed Koopman Autoencoder for Glacier Mass Balance Forecasting",
+    "summary": "PIKA, a novel physics-informed Koopman autoencoder, is introduced for forecasting glacier mass balance, addressing the critical issue of anthropogenic warming and its impact on global water supplies and sea-level rise.",
+    "danishTitle": "PIKA: A Physics-Informed Koopman Autoencoder for Glacier Mass Balance Forecasting",
+    "danishSummary": "PIKA, a novel physics-informed Koopman autoencoder, is introduced for forecasting glacier mass balance, addressing the critical issue of anthropogenic warming and its impact on global water supplies and sea-level rise.",
+    "whyItMatters": "By enhancing the accuracy of glacier mass balance predictions, PIKA can significantly inform climate change mitigation strategies and water resource management policies.",
+    "enrichedAt": "2026-12-10T06:55:45.669Z",
+    "modelUsed": "qwen2.5:7b"
+  },
+  "arxiv-lg-oai:arXiv.org:2612.13759v1": {
+    "title": "Next-Generation ETA Prediction: Uncertainty-Aware Probabilistic Multi-Task Modeling for On-Demand Delivery",
+    "summary": "A new research paper proposes an advanced ETA prediction model that incorporates uncertainty-aware probabilistic multi-task learning, enhancing the accuracy and reliability of on-demand delivery platforms, particularly in dynamic and diverse operational environments.",
+    "danishTitle": "Next-Generation ETA Prediction: Uncertainty-Aware Probabilistic Multi-Task Modeling for On-Demand Delivery",
+    "danishSummary": "A new research paper proposes an advanced ETA prediction model that incorporates uncertainty-aware probabilistic multi-task learning, enhancing the accuracy and reliability of on-demand delivery platforms, particularly in dynamic and diverse operational environments.",
+    "whyItMatters": "By improving ETA prediction accuracy and handling uncertainty, this model could significantly boost customer satisfaction and operational efficiency in the on-demand delivery industry.",
+    "enrichedAt": "2026-12-10T06:55:55.890Z",
+    "modelUsed": "qwen2.5:7b"
+  },
+  "https://arxiv.org/abs/2612.13759": {
+    "title": "Next-Generation ETA Prediction: Uncertainty-Aware Probabilistic Multi-Task Modeling for On-Demand Delivery",
+    "summary": "A new research paper proposes an advanced ETA prediction model that incorporates uncertainty-aware probabilistic multi-task learning, enhancing the accuracy and reliability of on-demand delivery platforms, particularly in dynamic and diverse operational environments.",
+    "danishTitle": "Next-Generation ETA Prediction: Uncertainty-Aware Probabilistic Multi-Task Modeling for On-Demand Delivery",
+    "danishSummary": "A new research paper proposes an advanced ETA prediction model that incorporates uncertainty-aware probabilistic multi-task learning, enhancing the accuracy and reliability of on-demand delivery platforms, particularly in dynamic and diverse operational environments.",
+    "whyItMatters": "By improving ETA prediction accuracy and handling uncertainty, this model could significantly boost customer satisfaction and operational efficiency in the on-demand delivery industry.",
+    "enrichedAt": "2026-12-10T06:55:55.890Z",
+    "modelUsed": "qwen2.5:7b"
+  },
+  "arxiv-lg-oai:arXiv.org:2612.13760v1": {
+    "title": "SHAPE: A New Approach to Probabilistic Time Series Forecasting with Shift-Aware Preference Alignment",
+    "summary": "SHAPE, a novel method for probabilistic time series forecasting, introduces shift-aware preference alignment to enhance the accuracy and reliability of predictions, particularly in risk-sensitive applications. This approach aims to provide more precise uncertainty estimates by accounting for temporal shifts in data patterns.",
+    "danishTitle": "SHAPE: A New Approach to Probabilistic Time Series Forecasting with Shift-Aware Preference Alignment",
+    "danishSummary": "SHAPE, a novel method for probabilistic time series forecasting, introduces shift-aware preference alignment to enhance the accuracy and reliability of predictions, particularly in risk-sensitive applications. This approach aims to provide more precise uncertainty estimates by accounting for temporal shifts in data patterns.",
+    "whyItMatters": "By improving the accuracy and reliability of probabilistic forecasts, SHAPE could significantly impact industries such as finance, healthcare, and logistics, where precise predictions and uncertainty estimates are crucial for decision-making processes.",
+    "enrichedAt": "2026-12-10T06:56:08.095Z",
+    "modelUsed": "qwen2.5:7b"
+  },
+  "https://arxiv.org/abs/2612.13760": {
+    "title": "SHAPE: A New Approach to Probabilistic Time Series Forecasting with Shift-Aware Preference Alignment",
+    "summary": "SHAPE, a novel method for probabilistic time series forecasting, introduces shift-aware preference alignment to enhance the accuracy and reliability of predictions, particularly in risk-sensitive applications. This approach aims to provide more precise uncertainty estimates by accounting for temporal shifts in data patterns.",
+    "danishTitle": "SHAPE: A New Approach to Probabilistic Time Series Forecasting with Shift-Aware Preference Alignment",
+    "danishSummary": "SHAPE, a novel method for probabilistic time series forecasting, introduces shift-aware preference alignment to enhance the accuracy and reliability of predictions, particularly in risk-sensitive applications. This approach aims to provide more precise uncertainty estimates by accounting for temporal shifts in data patterns.",
+    "whyItMatters": "By improving the accuracy and reliability of probabilistic forecasts, SHAPE could significantly impact industries such as finance, healthcare, and logistics, where precise predictions and uncertainty estimates are crucial for decision-making processes.",
+    "enrichedAt": "2026-12-10T06:56:08.095Z",
+    "modelUsed": "qwen2.5:7b"
+  },
+  "arxiv-lg-oai:arXiv.org:2612.13761v1": {
+    "title": "Darwinian Training: A Novel Approach to Mitigate Label Noise in Deep Learning Models",
+    "summary": "A new method called Darwinian Training, presented in an arXiv paper, proposes a history-dependent soft reweighting technique to improve the generalization of deep neural networks in the presence of noisy labels. This approach aims to address the common issue of memorization of corrupted labels, enhancing model robustness and reliability.",
+    "danishTitle": "Darwinian Training: A Novel Approach to Mitigate Label Noise in Deep Learning Models",
+    "danishSummary": "A new method called Darwinian Training, presented in an arXiv paper, proposes a history-dependent soft reweighting technique to improve the generalization of deep neural networks in the presence of noisy labels. This approach aims to address the common issue of memorization of corrupted labels, enhancing model robustness and reliability.",
+    "whyItMatters": "By providing a more effective solution to label noise, Darwinian Training could significantly improve the performance and reliability of deep learning models in real-world applications where data quality is often compromised.",
+    "enrichedAt": "2026-12-10T06:56:20.689Z",
+    "modelUsed": "qwen2.5:7b"
+  },
+  "https://arxiv.org/abs/2612.13761": {
+    "title": "Darwinian Training: A Novel Approach to Mitigate Label Noise in Deep Learning Models",
+    "summary": "A new method called Darwinian Training, presented in an arXiv paper, proposes a history-dependent soft reweighting technique to improve the generalization of deep neural networks in the presence of noisy labels. This approach aims to address the common issue of memorization of corrupted labels, enhancing model robustness and reliability.",
+    "danishTitle": "Darwinian Training: A Novel Approach to Mitigate Label Noise in Deep Learning Models",
+    "danishSummary": "A new method called Darwinian Training, presented in an arXiv paper, proposes a history-dependent soft reweighting technique to improve the generalization of deep neural networks in the presence of noisy labels. This approach aims to address the common issue of memorization of corrupted labels, enhancing model robustness and reliability.",
+    "whyItMatters": "By providing a more effective solution to label noise, Darwinian Training could significantly improve the performance and reliability of deep learning models in real-world applications where data quality is often compromised.",
+    "enrichedAt": "2026-12-10T06:56:20.689Z",
+    "modelUsed": "qwen2.5:7b"
+  },
+  "arxiv-lg-oai:arXiv.org:2612.13762v1": {
+    "title": "Study Introduces Continuous Score for Interpretable Lumbar Disc Degeneration Quantification",
+    "summary": "Researchers have developed a continuous score for quantifying intervertebral disc degeneration using T2-weighted MRI, offering a more nuanced and interpretable alternative to the traditional Pfirrmann grading system. This method could enhance diagnostic accuracy and clinical decision-making in spinal health assessments.",
+    "danishTitle": "Study Introduces Continuous Score for Interpretable Lumbar Disc Degeneration Quantification",
+    "danishSummary": "Researchers have developed a continuous score for quantifying intervertebral disc degeneration using T2-weighted MRI, offering a more nuanced and interpretable alternative to the traditional Pfirrmann grading system. This method could enhance diagnostic accuracy and clinical decision-making in spinal health assessments.",
+    "whyItMatters": "By providing a more detailed and understandable metric, this continuous score could improve the precision of diagnosing disc degeneration, leading to better patient outcomes and more informed treatment strategies.",
+    "enrichedAt": "2026-12-10T06:56:32.495Z",
+    "modelUsed": "qwen2.5:7b"
+  },
+  "https://arxiv.org/abs/2612.13762": {
+    "title": "Study Introduces Continuous Score for Interpretable Lumbar Disc Degeneration Quantification",
+    "summary": "Researchers have developed a continuous score for quantifying intervertebral disc degeneration using T2-weighted MRI, offering a more nuanced and interpretable alternative to the traditional Pfirrmann grading system. This method could enhance diagnostic accuracy and clinical decision-making in spinal health assessments.",
+    "danishTitle": "Study Introduces Continuous Score for Interpretable Lumbar Disc Degeneration Quantification",
+    "danishSummary": "Researchers have developed a continuous score for quantifying intervertebral disc degeneration using T2-weighted MRI, offering a more nuanced and interpretable alternative to the traditional Pfirrmann grading system. This method could enhance diagnostic accuracy and clinical decision-making in spinal health assessments.",
+    "whyItMatters": "By providing a more detailed and understandable metric, this continuous score could improve the precision of diagnosing disc degeneration, leading to better patient outcomes and more informed treatment strategies.",
+    "enrichedAt": "2026-12-10T06:56:32.495Z",
+    "modelUsed": "qwen2.5:7b"
+  },
+  "arxiv-lg-oai:arXiv.org:2612.13763v1": {
+    "title": "AI Agents Can Repair Patient World Models Without Misleading Unrelated Information",
+    "summary": "A new study published on arXiv demonstrates that AI agents can edit a patient's world model to correct drug effects in response to specific questions without altering unrelated information. This technique, known as weight-space programming, enhances the precision and reliability of medical AI systems.",
+    "danishTitle": "AI Agents Can Repair Patient World Models Without Misleading Unrelated Information",
+    "danishSummary": "A new study published on arXiv demonstrates that AI agents can edit a patient's world model to correct drug effects in response to specific questions without altering unrelated information. This technique, known as weight-space programming, enhances the precision and reliability of medical AI systems.",
+    "whyItMatters": "This advancement could significantly improve the accuracy and trustworthiness of AI-driven medical applications, ensuring that treatments are based on accurate and relevant data without unnecessary complications.",
+    "enrichedAt": "2026-12-10T06:56:43.493Z",
+    "modelUsed": "qwen2.5:7b"
+  },
+  "https://arxiv.org/abs/2612.13763": {
+    "title": "AI Agents Can Repair Patient World Models Without Misleading Unrelated Information",
+    "summary": "A new study published on arXiv demonstrates that AI agents can edit a patient's world model to correct drug effects in response to specific questions without altering unrelated information. This technique, known as weight-space programming, enhances the precision and reliability of medical AI systems.",
+    "danishTitle": "AI Agents Can Repair Patient World Models Without Misleading Unrelated Information",
+    "danishSummary": "A new study published on arXiv demonstrates that AI agents can edit a patient's world model to correct drug effects in response to specific questions without altering unrelated information. This technique, known as weight-space programming, enhances the precision and reliability of medical AI systems.",
+    "whyItMatters": "This advancement could significantly improve the accuracy and trustworthiness of AI-driven medical applications, ensuring that treatments are based on accurate and relevant data without unnecessary complications.",
+    "enrichedAt": "2026-12-10T06:56:43.493Z",
+    "modelUsed": "qwen2.5:7b"
+  },
+  "arxiv-lg-oai:arXiv.org:2612.13771v1": {
+    "title": "Async Attention Introduced to Accelerate Long-Context LLM Decoding",
+    "summary": "A new asynchronous attention mechanism has been proposed to address the computational and memory challenges associated with long-context language model (LLM) decoding. This approach aims to improve the efficiency and speed of processing extensive input sequences, which are common in large language models.",
+    "danishTitle": "Async Attention Introduced to Accelerate Long-Context LLM Decoding",
+    "danishSummary": "A new asynchronous attention mechanism has been proposed to address the computational and memory challenges associated with long-context language model (LLM) decoding. This approach aims to improve the efficiency and speed of processing extensive input sequences, which are common in large language models.",
+    "whyItMatters": "By enhancing the performance of long-context LLMs, async attention could significantly boost the practicality and scalability of these models in various applications, from natural language understanding to complex text generation tasks.",
+    "enrichedAt": "2026-12-10T06:56:54.884Z",
+    "modelUsed": "qwen2.5:7b"
+  },
+  "https://arxiv.org/abs/2612.13771": {
+    "title": "Async Attention Introduced to Accelerate Long-Context LLM Decoding",
+    "summary": "A new asynchronous attention mechanism has been proposed to address the computational and memory challenges associated with long-context language model (LLM) decoding. This approach aims to improve the efficiency and speed of processing extensive input sequences, which are common in large language models.",
+    "danishTitle": "Async Attention Introduced to Accelerate Long-Context LLM Decoding",
+    "danishSummary": "A new asynchronous attention mechanism has been proposed to address the computational and memory challenges associated with long-context language model (LLM) decoding. This approach aims to improve the efficiency and speed of processing extensive input sequences, which are common in large language models.",
+    "whyItMatters": "By enhancing the performance of long-context LLMs, async attention could significantly boost the practicality and scalability of these models in various applications, from natural language understanding to complex text generation tasks.",
+    "enrichedAt": "2026-12-10T06:56:54.884Z",
+    "modelUsed": "qwen2.5:7b"
+  },
+  "arxiv-lg-oai:arXiv.org:2612.13786v1": {
+    "title": "SkewGuard: A New Tool for Detecting Silent Feature Inconsistencies in Forecasting Pipelines",
+    "summary": "SkewGuard, a novel method for identifying silent feature inconsistencies in forecasting pipelines, has been introduced. By ranking operators based on the overlap between their data distributions, SkewGuard aims to pinpoint incorrect feature transformations that can propagate errors without disrupting service.",
+    "danishTitle": "SkewGuard: A New Tool for Detecting Silent Feature Inconsistencies in Forecasting Pipelines",
+    "danishSummary": "SkewGuard, a novel method for identifying silent feature inconsistencies in forecasting pipelines, has been introduced. By ranking operators based on the overlap between their data distributions, SkewGuard aims to pinpoint incorrect feature transformations that can propagate errors without disrupting service.",
+    "whyItMatters": "This tool enhances the reliability and accuracy of forecasting models by enabling proactive identification of subtle errors, which is crucial for industries relying on robust predictive analytics.",
+    "enrichedAt": "2026-12-10T06:57:06.222Z",
+    "modelUsed": "qwen2.5:7b"
+  },
+  "https://arxiv.org/abs/2612.13786": {
+    "title": "SkewGuard: A New Tool for Detecting Silent Feature Inconsistencies in Forecasting Pipelines",
+    "summary": "SkewGuard, a novel method for identifying silent feature inconsistencies in forecasting pipelines, has been introduced. By ranking operators based on the overlap between their data distributions, SkewGuard aims to pinpoint incorrect feature transformations that can propagate errors without disrupting service.",
+    "danishTitle": "SkewGuard: A New Tool for Detecting Silent Feature Inconsistencies in Forecasting Pipelines",
+    "danishSummary": "SkewGuard, a novel method for identifying silent feature inconsistencies in forecasting pipelines, has been introduced. By ranking operators based on the overlap between their data distributions, SkewGuard aims to pinpoint incorrect feature transformations that can propagate errors without disrupting service.",
+    "whyItMatters": "This tool enhances the reliability and accuracy of forecasting models by enabling proactive identification of subtle errors, which is crucial for industries relying on robust predictive analytics.",
+    "enrichedAt": "2026-12-10T06:57:06.222Z",
+    "modelUsed": "qwen2.5:7b"
+  },
+  "arxiv-lg-oai:arXiv.org:2612.13788v1": {
+    "title": "PKET: A Photonic Transformer with Self-Attention for Enhanced Rotating Machinery Fault Diagnosis",
+    "summary": "The paper introduces PKET, a novel Transformer model that incorporates photonic kernel self-attention to improve fault diagnosis in rotating machinery. This approach addresses challenges such as interference, noise, and speed-dependent variability, offering more accurate and robust diagnostic capabilities.",
+    "danishTitle": "PKET: A Photonic Transformer with Self-Attention for Enhanced Rotating Machinery Fault Diagnosis",
+    "danishSummary": "The paper introduces PKET, a novel Transformer model that incorporates photonic kernel self-attention to improve fault diagnosis in rotating machinery. This approach addresses challenges such as interference, noise, and speed-dependent variability, offering more accurate and robust diagnostic capabilities.",
+    "whyItMatters": "By leveraging photonic technology, PKET promises to significantly enhance the accuracy and reliability of fault diagnosis in critical industrial machinery, potentially reducing maintenance costs and downtime in manufacturing and energy sectors.",
+    "enrichedAt": "2026-12-10T06:57:17.893Z",
+    "modelUsed": "qwen2.5:7b"
+  },
+  "https://arxiv.org/abs/2612.13788": {
+    "title": "PKET: A Photonic Transformer with Self-Attention for Enhanced Rotating Machinery Fault Diagnosis",
+    "summary": "The paper introduces PKET, a novel Transformer model that incorporates photonic kernel self-attention to improve fault diagnosis in rotating machinery. This approach addresses challenges such as interference, noise, and speed-dependent variability, offering more accurate and robust diagnostic capabilities.",
+    "danishTitle": "PKET: A Photonic Transformer with Self-Attention for Enhanced Rotating Machinery Fault Diagnosis",
+    "danishSummary": "The paper introduces PKET, a novel Transformer model that incorporates photonic kernel self-attention to improve fault diagnosis in rotating machinery. This approach addresses challenges such as interference, noise, and speed-dependent variability, offering more accurate and robust diagnostic capabilities.",
+    "whyItMatters": "By leveraging photonic technology, PKET promises to significantly enhance the accuracy and reliability of fault diagnosis in critical industrial machinery, potentially reducing maintenance costs and downtime in manufacturing and energy sectors.",
+    "enrichedAt": "2026-12-10T06:57:17.893Z",
+    "modelUsed": "qwen2.5:7b"
+  },
+  "arxiv-lg-oai:arXiv.org:2612.13879v1": {
+    "title": "DeFormer: New AI Model Accelerates Full-Vehicle Crash Simulation with Contact-Aware Corrections",
+    "summary": "DeFormer, a novel deformation transformer model, introduces contact-aware local corrections to enhance the accuracy and speed of full-vehicle crash simulations. This advancement is crucial for rapid design exploration in crashworthiness analysis, leveraging AI to expedite the development of safer vehicle designs.",
+    "danishTitle": "DeFormer: New AI Model Accelerates Full-Vehicle Crash Simulation with Contact-Aware Corrections",
+    "danishSummary": "DeFormer, a novel deformation transformer model, introduces contact-aware local corrections to enhance the accuracy and speed of full-vehicle crash simulations. This advancement is crucial for rapid design exploration in crashworthiness analysis, leveraging AI to expedite the development of safer vehicle designs.",
+    "whyItMatters": "By significantly improving the efficiency and precision of crash simulations, DeFormer enables faster iteration cycles in vehicle design, potentially leading to safer and more robust vehicle models in a shorter timeframe.",
+    "enrichedAt": "2026-12-10T06:57:31.145Z",
+    "modelUsed": "qwen2.5:7b"
+  },
+  "https://arxiv.org/abs/2612.13879": {
+    "title": "DeFormer: New AI Model Accelerates Full-Vehicle Crash Simulation with Contact-Aware Corrections",
+    "summary": "DeFormer, a novel deformation transformer model, introduces contact-aware local corrections to enhance the accuracy and speed of full-vehicle crash simulations. This advancement is crucial for rapid design exploration in crashworthiness analysis, leveraging AI to expedite the development of safer vehicle designs.",
+    "danishTitle": "DeFormer: New AI Model Accelerates Full-Vehicle Crash Simulation with Contact-Aware Corrections",
+    "danishSummary": "DeFormer, a novel deformation transformer model, introduces contact-aware local corrections to enhance the accuracy and speed of full-vehicle crash simulations. This advancement is crucial for rapid design exploration in crashworthiness analysis, leveraging AI to expedite the development of safer vehicle designs.",
+    "whyItMatters": "By significantly improving the efficiency and precision of crash simulations, DeFormer enables faster iteration cycles in vehicle design, potentially leading to safer and more robust vehicle models in a shorter timeframe.",
+    "enrichedAt": "2026-12-10T06:57:31.145Z",
+    "modelUsed": "qwen2.5:7b"
+  },
+  "arxiv-lg-oai:arXiv.org:2612.14007v1": {
+    "title": "New Deconfounded Memory Mechanism Enhances Self-Improvement in Machine Learning Agents",
+    "summary": "A recent study proposes a novel deconfounded memory mechanism for large language model (LLM)-based agents, enabling them to improve across episodes and automate end-to-end machine learning processes more effectively. This advancement could significantly boost the autonomy and efficiency of ML agent systems.",
+    "danishTitle": "New Deconfounded Memory Mechanism Enhances Self-Improvement in Machine Learning Agents",
+    "danishSummary": "A recent study proposes a novel deconfounded memory mechanism for large language model (LLM)-based agents, enabling them to improve across episodes and automate end-to-end machine learning processes more effectively. This advancement could significantly boost the autonomy and efficiency of ML agent systems.",
+    "whyItMatters": "By improving the self-improvement capabilities of ML agents, this mechanism could lead to more autonomous and efficient automation in the machine learning workflow, potentially transforming how complex ML tasks are handled in various industries.",
+    "enrichedAt": "2026-12-10T06:57:43.561Z",
+    "modelUsed": "qwen2.5:7b"
+  },
+  "https://arxiv.org/abs/2612.14007": {
+    "title": "New Deconfounded Memory Mechanism Enhances Self-Improvement in Machine Learning Agents",
+    "summary": "A recent study proposes a novel deconfounded memory mechanism for large language model (LLM)-based agents, enabling them to improve across episodes and automate end-to-end machine learning processes more effectively. This advancement could significantly boost the autonomy and efficiency of ML agent systems.",
+    "danishTitle": "New Deconfounded Memory Mechanism Enhances Self-Improvement in Machine Learning Agents",
+    "danishSummary": "A recent study proposes a novel deconfounded memory mechanism for large language model (LLM)-based agents, enabling them to improve across episodes and automate end-to-end machine learning processes more effectively. This advancement could significantly boost the autonomy and efficiency of ML agent systems.",
+    "whyItMatters": "By improving the self-improvement capabilities of ML agents, this mechanism could lead to more autonomous and efficient automation in the machine learning workflow, potentially transforming how complex ML tasks are handled in various industries.",
+    "enrichedAt": "2026-12-10T06:57:43.561Z",
+    "modelUsed": "qwen2.5:7b"
+  },
+  "arxiv-lg-oai:arXiv.org:2612.14014v1": {
+    "title": "BitExact LLM: Achieving Cross-Hardware Bit-Identical BF16 Inference with Cryptographic Execution Receipts",
+    "summary": "BitExact LLM, a new model, ensures consistent BF16 inference results across different hardware by addressing the non-associative nature of IEEE-754 floating-point addition. This is achieved through cryptographic execution receipts, making inference drift due to hardware or configuration changes negligible.",
+    "danishTitle": "BitExact LLM: Achieving Cross-Hardware Bit-Identical BF16 Inference with Cryptographic Execution Receipts",
+    "danishSummary": "BitExact LLM, a new model, ensures consistent BF16 inference results across different hardware by addressing the non-associative nature of IEEE-754 floating-point addition. This is achieved through cryptographic execution receipts, making inference drift due to hardware or configuration changes negligible.",
+    "whyItMatters": "This breakthrough could significantly enhance the reliability and consistency of LLMs across diverse hardware environments, crucial for widespread adoption in enterprise and cloud computing.",
+    "enrichedAt": "2026-12-10T06:57:54.824Z",
+    "modelUsed": "qwen2.5:7b"
+  },
+  "https://arxiv.org/abs/2612.14014": {
+    "title": "BitExact LLM: Achieving Cross-Hardware Bit-Identical BF16 Inference with Cryptographic Execution Receipts",
+    "summary": "BitExact LLM, a new model, ensures consistent BF16 inference results across different hardware by addressing the non-associative nature of IEEE-754 floating-point addition. This is achieved through cryptographic execution receipts, making inference drift due to hardware or configuration changes negligible.",
+    "danishTitle": "BitExact LLM: Achieving Cross-Hardware Bit-Identical BF16 Inference with Cryptographic Execution Receipts",
+    "danishSummary": "BitExact LLM, a new model, ensures consistent BF16 inference results across different hardware by addressing the non-associative nature of IEEE-754 floating-point addition. This is achieved through cryptographic execution receipts, making inference drift due to hardware or configuration changes negligible.",
+    "whyItMatters": "This breakthrough could significantly enhance the reliability and consistency of LLMs across diverse hardware environments, crucial for widespread adoption in enterprise and cloud computing.",
+    "enrichedAt": "2026-12-10T06:57:54.824Z",
+    "modelUsed": "qwen2.5:7b"
+  },
+  "arxiv-lg-oai:arXiv.org:2612.14017v1": {
+    "title": "Conditional Walk-Jump Sampling: A Novel Approach for Antibody Design in Discrete Sequence Spaces",
+    "summary": "A new algorithm called Conditional Walk-Jump Sampling has been introduced, addressing the challenge of controllable generation in discrete sequence spaces, especially in high-dimensional and sparse environments, for applications such as antibody design. This method aims to reduce computational overhead by avoiding the need for explicit predictors.",
+    "danishTitle": "Conditional Walk-Jump Sampling: A Novel Approach for Antibody Design in Discrete Sequence Spaces",
+    "danishSummary": "A new algorithm called Conditional Walk-Jump Sampling has been introduced, addressing the challenge of controllable generation in discrete sequence spaces, especially in high-dimensional and sparse environments, for applications such as antibody design. This method aims to reduce computational overhead by avoiding the need for explicit predictors.",
+    "whyItMatters": "By minimizing computational costs, this approach could significantly accelerate the development and optimization of complex biological sequences, potentially revolutionizing fields like biotechnology and drug discovery.",
+    "enrichedAt": "2026-12-10T06:58:05.581Z",
+    "modelUsed": "qwen2.5:7b"
+  },
+  "https://arxiv.org/abs/2612.14017": {
+    "title": "Conditional Walk-Jump Sampling: A Novel Approach for Antibody Design in Discrete Sequence Spaces",
+    "summary": "A new algorithm called Conditional Walk-Jump Sampling has been introduced, addressing the challenge of controllable generation in discrete sequence spaces, especially in high-dimensional and sparse environments, for applications such as antibody design. This method aims to reduce computational overhead by avoiding the need for explicit predictors.",
+    "danishTitle": "Conditional Walk-Jump Sampling: A Novel Approach for Antibody Design in Discrete Sequence Spaces",
+    "danishSummary": "A new algorithm called Conditional Walk-Jump Sampling has been introduced, addressing the challenge of controllable generation in discrete sequence spaces, especially in high-dimensional and sparse environments, for applications such as antibody design. This method aims to reduce computational overhead by avoiding the need for explicit predictors.",
+    "whyItMatters": "By minimizing computational costs, this approach could significantly accelerate the development and optimization of complex biological sequences, potentially revolutionizing fields like biotechnology and drug discovery.",
+    "enrichedAt": "2026-12-10T06:58:05.581Z",
+    "modelUsed": "qwen2.5:7b"
+  },
+  "arxiv-lg-oai:arXiv.org:2612.14019v1": {
+    "title": "KVBytePack: Addressing Byte-Level Issues in Prompt-Cache Management for AI Agents",
+    "summary": "A new research paper titled 'KVBytePack' introduces methods for diagnosing and compressing byte-level issues in prompt-caches used by multi-turn AI agents. The study highlights the impact of minor serialization changes, such as key reordering in JSONb, on system performance and efficiency.",
+    "danishTitle": "KVBytePack: Addressing Byte-Level Issues in Prompt-Cache Management for AI Agents",
+    "danishSummary": "A new research paper titled 'KVBytePack' introduces methods for diagnosing and compressing byte-level issues in prompt-caches used by multi-turn AI agents. The study highlights the impact of minor serialization changes, such as key reordering in JSONb, on system performance and efficiency.",
+    "whyItMatters": "By optimizing prompt-cache management, KVBytePack can significantly enhance the performance and reduce the overhead of multi-turn AI agents, making them more efficient and scalable in various applications.",
+    "enrichedAt": "2026-12-10T06:58:16.690Z",
+    "modelUsed": "qwen2.5:7b"
+  },
+  "https://arxiv.org/abs/2612.14019": {
+    "title": "KVBytePack: Addressing Byte-Level Issues in Prompt-Cache Management for AI Agents",
+    "summary": "A new research paper titled 'KVBytePack' introduces methods for diagnosing and compressing byte-level issues in prompt-caches used by multi-turn AI agents. The study highlights the impact of minor serialization changes, such as key reordering in JSONb, on system performance and efficiency.",
+    "danishTitle": "KVBytePack: Addressing Byte-Level Issues in Prompt-Cache Management for AI Agents",
+    "danishSummary": "A new research paper titled 'KVBytePack' introduces methods for diagnosing and compressing byte-level issues in prompt-caches used by multi-turn AI agents. The study highlights the impact of minor serialization changes, such as key reordering in JSONb, on system performance and efficiency.",
+    "whyItMatters": "By optimizing prompt-cache management, KVBytePack can significantly enhance the performance and reduce the overhead of multi-turn AI agents, making them more efficient and scalable in various applications.",
+    "enrichedAt": "2026-12-10T06:58:16.690Z",
+    "modelUsed": "qwen2.5:7b"
+  },
+  "nvidia-developer-yt:video:iFnWNQbQLCQ": {
+    "title": "NVFP4 and SGLang’s RadixAttention Enhance Cache Efficiency in AI Models",
+    "summary": "NVIDIA’s NVFP4 introduces smaller model weights, optimizing KV cache usage, while SGLang’s RadixAttention reuses shared context to reduce redundant processing. The focus is on improving cache efficiency and agent workflows, particularly in complex AI model operations.",
+    "danishTitle": "NVFP4 and SGLang’s RadixAttention Enhance Cache Efficiency in AI Models",
+    "danishSummary": "NVIDIA’s NVFP4 introduces smaller model weights, optimizing KV cache usage, while SGLang’s RadixAttention reuses shared context to reduce redundant processing. The focus is on improving cache efficiency and agent workflows, particularly in complex AI model operations.",
+    "whyItMatters": "These advancements in cache management and context reuse could significantly boost performance and reduce computational overhead in AI applications, making them more scalable and cost-effective.",
+    "enrichedAt": "2026-12-10T06:58:26.950Z",
+    "modelUsed": "qwen2.5:7b"
+  },
+  "yt:ifnwnqbqlcq": {
+    "title": "NVFP4 and SGLang’s RadixAttention Enhance Cache Efficiency in AI Models",
+    "summary": "NVIDIA’s NVFP4 introduces smaller model weights, optimizing KV cache usage, while SGLang’s RadixAttention reuses shared context to reduce redundant processing. The focus is on improving cache efficiency and agent workflows, particularly in complex AI model operations.",
+    "danishTitle": "NVFP4 and SGLang’s RadixAttention Enhance Cache Efficiency in AI Models",
+    "danishSummary": "NVIDIA’s NVFP4 introduces smaller model weights, optimizing KV cache usage, while SGLang’s RadixAttention reuses shared context to reduce redundant processing. The focus is on improving cache efficiency and agent workflows, particularly in complex AI model operations.",
+    "whyItMatters": "These advancements in cache management and context reuse could significantly boost performance and reduce computational overhead in AI applications, making them more scalable and cost-effective.",
+    "enrichedAt": "2026-12-10T06:58:26.950Z",
+    "modelUsed": "qwen2.5:7b"
+  },
+  "https://www.youtube.com/watch?v=iFnWNQbQLCQ": {
+    "title": "NVFP4 and SGLang’s RadixAttention Enhance Cache Efficiency in AI Models",
+    "summary": "NVIDIA’s NVFP4 introduces smaller model weights, optimizing KV cache usage, while SGLang’s RadixAttention reuses shared context to reduce redundant processing. The focus is on improving cache efficiency and agent workflows, particularly in complex AI model operations.",
+    "danishTitle": "NVFP4 and SGLang’s RadixAttention Enhance Cache Efficiency in AI Models",
+    "danishSummary": "NVIDIA’s NVFP4 introduces smaller model weights, optimizing KV cache usage, while SGLang’s RadixAttention reuses shared context to reduce redundant processing. The focus is on improving cache efficiency and agent workflows, particularly in complex AI model operations.",
+    "whyItMatters": "These advancements in cache management and context reuse could significantly boost performance and reduce computational overhead in AI applications, making them more scalable and cost-effective.",
+    "enrichedAt": "2026-12-10T06:58:26.950Z",
+    "modelUsed": "qwen2.5:7b"
+  },
+  "latent-space-urn:latent-space:post:post_584efce5-2eeb-41b8-a452-ec9c6748f95d": {
+    "title": "Muse Surpasses ChatGPT in Retention Rates, Claims 32% D14 Retention",
+    "summary": "Muse, a personal AI assistant, has reported a significant 32% 14-day user retention rate, outperforming ChatGPT. This milestone, according to an investor's claims, highlights Muse's superior user engagement and satisfaction, as evidenced by positive reviews.",
+    "danishTitle": "Muse Surpasses ChatGPT in Retention Rates, Claims 32% D14 Retention",
+    "danishSummary": "Muse, a personal AI assistant, has reported a significant 32% 14-day user retention rate, outperforming ChatGPT. This milestone, according to an investor's claims, highlights Muse's superior user engagement and satisfaction, as evidenced by positive reviews.",
+    "whyItMatters": "Muse's higher retention rates could indicate a more compelling user experience, potentially giving it a competitive edge over other AI assistants and solidifying its market position.",
+    "enrichedAt": "2026-12-10T06:58:38.331Z",
+    "modelUsed": "qwen2.5:7b"
+  },
+  "https://latent.space/p/ainews-the-race-for-the-personal-superintelligence-muse-30m-mau-32-d14-retention-beating-chatgpt-mus": {
+    "title": "Muse Surpasses ChatGPT in Retention Rates, Claims 32% D14 Retention",
+    "summary": "Muse, a personal AI assistant, has reported a significant 32% 14-day user retention rate, outperforming ChatGPT. This milestone, according to an investor's claims, highlights Muse's superior user engagement and satisfaction, as evidenced by positive reviews.",
+    "danishTitle": "Muse Surpasses ChatGPT in Retention Rates, Claims 32% D14 Retention",
+    "danishSummary": "Muse, a personal AI assistant, has reported a significant 32% 14-day user retention rate, outperforming ChatGPT. This milestone, according to an investor's claims, highlights Muse's superior user engagement and satisfaction, as evidenced by positive reviews.",
+    "whyItMatters": "Muse's higher retention rates could indicate a more compelling user experience, potentially giving it a competitive edge over other AI assistants and solidifying its market position.",
+    "enrichedAt": "2026-12-10T06:58:38.331Z",
+    "modelUsed": "qwen2.5:7b"
+  },
+  "https://latent.space/p/ainews-the-race-for-the-personal-superintelligence-muse-30m-mau-32-d14-retention-beating-chatgpt-mus/": {
+    "title": "Muse Surpasses ChatGPT in Retention Rates, Claims 32% D14 Retention",
+    "summary": "Muse, a personal AI assistant, has reported a significant 32% 14-day user retention rate, outperforming ChatGPT. This milestone, according to an investor's claims, highlights Muse's superior user engagement and satisfaction, as evidenced by positive reviews.",
+    "danishTitle": "Muse Surpasses ChatGPT in Retention Rates, Claims 32% D14 Retention",
+    "danishSummary": "Muse, a personal AI assistant, has reported a significant 32% 14-day user retention rate, outperforming ChatGPT. This milestone, according to an investor's claims, highlights Muse's superior user engagement and satisfaction, as evidenced by positive reviews.",
+    "whyItMatters": "Muse's higher retention rates could indicate a more compelling user experience, potentially giving it a competitive edge over other AI assistants and solidifying its market position.",
+    "enrichedAt": "2026-12-10T06:58:38.331Z",
+    "modelUsed": "qwen2.5:7b"
+  },
+  "version2-https://ing.dk/artikel/kommuner-bruger-flere-penge-paa-ai-end-de-sparer": {
+    "title": "Danish Municipalities Spending More on AI Than Saving",
+    "summary": "Despite the national government's efforts to save thousands of years of work through AI, Danish municipalities are not experiencing the expected benefits. According to a municipal IT chief, AI is not yet yielding savings for local governments, highlighting a gap between national and local AI implementation strategies.",
+    "danishTitle": "Danish Municipalities Spending More on AI Than Saving",
+    "danishSummary": "Despite the national government's efforts to save thousands of years of work through AI, Danish municipalities are not experiencing the expected benefits. According to a municipal IT chief, AI is not yet yielding savings for local governments, highlighting a gap between national and local AI implementation strategies.",
+    "whyItMatters": "This disparity underscores the need for better alignment between national AI policies and local implementation, ensuring that AI technologies can deliver cost savings and efficiency gains at all levels of governance.",
+    "enrichedAt": "2026-12-10T06:58:48.749Z",
+    "modelUsed": "qwen2.5:7b"
+  },
+  "https://ing.dk/artikel/kommuner-bruger-flere-penge-paa-ai-end-de-sparer": {
+    "title": "Danish Municipalities Spending More on AI Than Saving",
+    "summary": "Despite the national government's efforts to save thousands of years of work through AI, Danish municipalities are not experiencing the expected benefits. According to a municipal IT chief, AI is not yet yielding savings for local governments, highlighting a gap between national and local AI implementation strategies.",
+    "danishTitle": "Danish Municipalities Spending More on AI Than Saving",
+    "danishSummary": "Despite the national government's efforts to save thousands of years of work through AI, Danish municipalities are not experiencing the expected benefits. According to a municipal IT chief, AI is not yet yielding savings for local governments, highlighting a gap between national and local AI implementation strategies.",
+    "whyItMatters": "This disparity underscores the need for better alignment between national AI policies and local implementation, ensuring that AI technologies can deliver cost savings and efficiency gains at all levels of governance.",
+    "enrichedAt": "2026-12-10T06:58:48.749Z",
+    "modelUsed": "qwen2.5:7b"
+  },
+  "simon-willison-https://simonwillison.net/2026/Dec/10/donate/": {
+    "title": "Python Software Foundation Launches 2026 Fundraiser with Interactive Snake Game",
+    "summary": "The Python Software Foundation has launched its annual 2026 fundraiser, featuring an interactive snake game created by Cristián Maureira-Fredes and Georg. The game aims to engage the community and raise funds for the foundation's ongoing support of Python development and education.",
+    "danishTitle": "Python Software Foundation Launches 2026 Fundraiser with Interactive Snake Game",
+    "danishSummary": "The Python Software Foundation has launched its annual 2026 fundraiser, featuring an interactive snake game created by Cristián Maureira-Fredes and Georg. The game aims to engage the community and raise funds for the foundation's ongoing support of Python development and education.",
+    "whyItMatters": "Engaging interactive content like the snake game can increase community participation and donations, strengthening the foundation's ability to support Python's growth and maintenance.",
+    "enrichedAt": "2026-12-10T06:58:59.310Z",
+    "modelUsed": "qwen2.5:7b"
+  },
+  "https://simonwillison.net/2026/dec/10/donate": {
+    "title": "Python Software Foundation Launches 2026 Fundraiser with Interactive Snake Game",
+    "summary": "The Python Software Foundation has launched its annual 2026 fundraiser, featuring an interactive snake game created by Cristián Maureira-Fredes and Georg. The game aims to engage the community and raise funds for the foundation's ongoing support of Python development and education.",
+    "danishTitle": "Python Software Foundation Launches 2026 Fundraiser with Interactive Snake Game",
+    "danishSummary": "The Python Software Foundation has launched its annual 2026 fundraiser, featuring an interactive snake game created by Cristián Maureira-Fredes and Georg. The game aims to engage the community and raise funds for the foundation's ongoing support of Python development and education.",
+    "whyItMatters": "Engaging interactive content like the snake game can increase community participation and donations, strengthening the foundation's ability to support Python's growth and maintenance.",
+    "enrichedAt": "2026-12-10T06:58:59.310Z",
+    "modelUsed": "qwen2.5:7b"
+  },
+  "https://simonwillison.net/2026/Dec/10/donate/": {
+    "title": "Python Software Foundation Launches 2026 Fundraiser with Interactive Snake Game",
+    "summary": "The Python Software Foundation has launched its annual 2026 fundraiser, featuring an interactive snake game created by Cristián Maureira-Fredes and Georg. The game aims to engage the community and raise funds for the foundation's ongoing support of Python development and education.",
+    "danishTitle": "Python Software Foundation Launches 2026 Fundraiser with Interactive Snake Game",
+    "danishSummary": "The Python Software Foundation has launched its annual 2026 fundraiser, featuring an interactive snake game created by Cristián Maureira-Fredes and Georg. The game aims to engage the community and raise funds for the foundation's ongoing support of Python development and education.",
+    "whyItMatters": "Engaging interactive content like the snake game can increase community participation and donations, strengthening the foundation's ability to support Python's growth and maintenance.",
+    "enrichedAt": "2026-12-10T06:58:59.310Z",
+    "modelUsed": "qwen2.5:7b"
   }
 }

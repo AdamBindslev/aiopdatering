@@ -1,8 +1,8 @@
 {
-  "headline": "Open-Source AI Models Reshape Industry Landscape",
-  "summary": "A surge in open-source AI models is challenging proprietary systems, driving local deployment and reducing costs. This shift is opening up advanced AI capabilities to a broader audience and reshaping the competitive landscape.",
-  "whyItMatters": "It democratizes access to powerful AI tools, fostering innovation and reducing barriers to entry for developers and businesses.",
-  "synthesizedAt": "2026-12-10T03:50:05.744Z",
+  "headline": "NVIDIA Celebrates Year of Open Source AI with Technical Demo",
+  "summary": "NVIDIA is hosting a celebration for the open-source AI community, showcasing advancements and improvements in open models. The event highlights the growing momentum behind open-source AI initiatives and their impact on the industry.",
+  "whyItMatters": "It underscores NVIDIA's commitment to open-source AI and its strategic importance in fostering innovation and reducing barriers to entry for developers.",
+  "synthesizedAt": "2026-12-10T06:59:36.003Z",
   "modelUsed": "qwen2.5:7b",
   "primaryArticle": {
     "id": "nvidia-developer-yt:video:qMktwtU6QeQ",
@@ -12,9 +12,19 @@
     "sourceId": "nvidia-developer",
     "pubDate": "2026-12-10T00:57:38.000Z",
     "badgeColor": "green",
-    "angle": "Official Release"
+    "angle": "Technical Demo"
   },
   "supportingStories": [
+    {
+      "id": "techcrunch-ai-https://techcrunch.com/?p=3197455",
+      "title": "Nvidia Issues Warnings on Export Compliance, China Sales, and Neocloud Challenges",
+      "link": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
+      "sourceName": "TechCrunch – AI",
+      "sourceId": "techcrunch-ai",
+      "pubDate": "2026-12-10T00:38:14.000Z",
+      "badgeColor": "emerald",
+      "angle": "Policy Impact"
+    },
     {
       "id": "simon-willison-https://simonwillison.net/2026/Dec/9/running-local-llms/",
       "title": "New Datasette Plugin Enables Local LLM Integration for Enhanced Data Analysis and Custom App Development",
@@ -23,26 +33,26 @@
       "sourceId": "simon-willison",
       "pubDate": "2026-12-09T23:56:27.000Z",
       "badgeColor": "green",
-      "angle": "Technical Deep Dive"
+      "angle": "Local Integration"
     },
     {
-      "id": "simon-willison-https://simonwillison.net/2026/Dec/9/datasette-llama-server/",
-      "title": "datasette-llama-server 0.1a0 Enables Seamless Integration of GGUF Models with OpenAI API",
-      "link": "https://simonwillison.net/2026/Dec/9/datasette-llama-server/",
+      "id": "epoch-ai-CBMic0FVX3lxTE1OcUZ2cmlieFJ0NUtMc0FDVmRsRFJEQ1JJRk01X3dDY21iTzFFT3FvZlJIcE1VaWpnbC1QNnRBTThkczgwRXl2T2JHRVBWaGhzOGJDLURkcWFiQUFFU3lqTXZ4TE1VY05ENWJnV0FPV2pTcVE",
+      "title": "2026 Ranking of Largest AI Data Centers by Power Capacity Revealed",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1OcUZ2cmlieFJ0NUtMc0FDVmRsRFJEQ1JJRk01X3dDY21iTzFFT3FvZlJIcE1VaWpnbC1QNnRBTThkczgwRXl2T2JHRVBWaGhzOGJDLURkcWFiQUFFU3lqTXZ4TE1VY05ENWJnV0FPV2pTcVE?oc=5",
+      "sourceName": "Epoch AI",
+      "sourceId": "epoch-ai",
+      "pubDate": "2026-12-09T23:38:28.000Z",
+      "badgeColor": "violet",
+      "angle": "Data Center Trends"
+    },
+    {
+      "id": "simon-willison-https://simonwillison.net/2026/Dec/9/datasette-llama-server-mac/",
+      "title": "Simon Willison Releases 'datasette-llama-server-mac' 1.1.1a0: A Mac-Specific Plugin for Llama-Server Integration",
+      "link": "https://simonwillison.net/2026/Dec/9/datasette-llama-server-mac/",
       "sourceName": "Simon Willison",
       "sourceId": "simon-willison",
-      "pubDate": "2026-12-09T22:49:53.000Z",
-      "badgeColor": "green",
-      "angle": "Technical Deep Dive"
-    },
-    {
-      "id": "openai-channel-yt:video:8Goad9DKtM0",
-      "title": "OpenAI Unveils Decisions API for Streamlined Decision Workflows",
-      "link": "https://www.youtube.com/watch?v=8Goad9DKtM0",
-      "sourceName": "OpenAI (YouTube)",
-      "sourceId": "openai-channel",
-      "pubDate": "2026-12-09T21:33:10.000Z",
-      "badgeColor": "emerald"
+      "pubDate": "2026-12-09T22:58:54.000Z",
+      "badgeColor": "green"
     }
   ]
 }
