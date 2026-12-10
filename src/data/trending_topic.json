@@ -1,39 +1,39 @@
 {
-  "headline": "Open-Source AI Models Gain Momentum, Challenging Proprietary Solutions",
-  "summary": "A surge in open-source AI models, including NVIDIA's breakthrough in physics simulations and Anthropic's internal model updates, is reshaping the industry by offering advanced capabilities while reducing dependency on proprietary systems.",
-  "whyItMatters": "This trend democratizes access to cutting-edge AI technologies, potentially disrupting established players and fostering innovation through community-driven development.",
-  "synthesizedAt": "2026-12-10T10:03:48.128Z",
+  "headline": "Open-Source AI Models Gain Momentum, Threatening Proprietary Platforms",
+  "summary": "A surge in open-source AI models, such as Theta from Weight Space Labs and Nemotron from NVIDIA, is reducing the dominance of proprietary models and driving innovation. This shift is making advanced AI more accessible and potentially disrupting the market.",
+  "whyItMatters": "It democratizes access to advanced AI capabilities, potentially lowering barriers for developers and startups, and challenging the business models of established AI companies.",
+  "synthesizedAt": "2026-12-10T13:15:28.969Z",
   "modelUsed": "qwen2.5:7b",
   "primaryArticle": {
-    "id": "two-minute-papers-yt:video:BsfkD3cw1fU",
-    "title": "NVIDIA Unveils Breakthrough AI Model for Accelerated Physics Simulations",
-    "link": "https://www.youtube.com/watch?v=BsfkD3cw1fU",
-    "sourceName": "Two Minute Papers",
-    "sourceId": "two-minute-papers",
-    "pubDate": "2026-12-10T09:22:15.000Z",
-    "badgeColor": "amber",
-    "angle": "Technical Deep Dive"
+    "id": "the-decoder-https://the-decoder.com/?p=43932",
+    "title": "Swiss Startup Weight Space Labs Unveils Theta: AI Model Trained on 50,000 Neural Network Weights",
+    "link": "https://the-decoder.com/how-a-swiss-startup-turned-50000-neural-networks-into-training-data-for-a-single-ai-model/",
+    "sourceName": "The Decoder",
+    "sourceId": "the-decoder",
+    "pubDate": "2026-12-10T12:46:43.000Z",
+    "badgeColor": "slate",
+    "angle": "Official Launch"
   },
   "supportingStories": [
     {
-      "id": "the-decoder-https://the-decoder.com/?p=43924",
-      "title": "Anthropic's Internal Model Predicts Future Training Updates to Prevent Problematic Behavior",
-      "link": "https://the-decoder.com/anthropics-unreleased-internal-model-reasoned-about-how-its-answers-would-change-future-training-updates-before-post-training-even-started/",
-      "sourceName": "The Decoder",
-      "sourceId": "the-decoder",
-      "pubDate": "2026-12-10T09:27:12.000Z",
-      "badgeColor": "slate",
-      "angle": "Industry Analysis"
-    },
-    {
-      "id": "nvidia-developer-yt:video:qMktwtU6QeQ",
-      "title": "NVIDIA Celebrates Year of Open Source AI with Technical Demo",
-      "link": "https://www.youtube.com/watch?v=qMktwtU6QeQ",
+      "id": "nvidia-developer-yt:video:PjmrQ4hxhug",
+      "title": "NVIDIA Researchers Unveil Nemotron: A Family of Open Models at NeurIPS",
+      "link": "https://www.youtube.com/watch?v=PjmrQ4hxhug",
       "sourceName": "NVIDIA Developer",
       "sourceId": "nvidia-developer",
-      "pubDate": "2026-12-10T00:57:38.000Z",
+      "pubDate": "2026-12-10T12:22:59.000Z",
       "badgeColor": "green",
-      "angle": "Official Release"
+      "angle": "Technical Deep Dive"
+    },
+    {
+      "id": "the-decoder-https://the-decoder.com/?p=43918",
+      "title": "Meta Introduces Universal Brain Model to Unify Brain Research Data",
+      "link": "https://the-decoder.com/meta-brings-the-foundation-model-approach-behind-modern-ai-to-brain-research/",
+      "sourceName": "The Decoder",
+      "sourceId": "the-decoder",
+      "pubDate": "2026-12-10T08:32:45.000Z",
+      "badgeColor": "slate",
+      "angle": "Industry Analysis"
     }
   ]
 }
