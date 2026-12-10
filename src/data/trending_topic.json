@@ -1,58 +1,48 @@
 {
-  "headline": "AI Agents Expand into New Domains, Driving Industry Transformation",
-  "summary": "A surge in AI agent integrations and expansions into various sectors, including web development, commerce, and policy, is reshaping how businesses operate and interact with users. This trend is driven by the democratization of AI tools and the increasing demand for automation and personalization.",
-  "whyItMatters": "It underscores the growing importance of AI agents in everyday applications, enhancing user experience and operational efficiency across multiple industries.",
-  "synthesizedAt": "2026-12-10T00:43:19.525Z",
+  "headline": "Open-Source AI Models Reshape Industry Landscape",
+  "summary": "A surge in open-source AI models is challenging proprietary systems, driving local deployment and reducing costs. This shift is opening up advanced AI capabilities to a broader audience and reshaping the competitive landscape.",
+  "whyItMatters": "It democratizes access to powerful AI tools, fostering innovation and reducing barriers to entry for developers and businesses.",
+  "synthesizedAt": "2026-12-10T03:50:05.744Z",
   "modelUsed": "qwen2.5:7b",
   "primaryArticle": {
-    "id": "techcrunch-ai-https://techcrunch.com/?p=3197414",
-    "title": "Nvidia Cuts CEO Jensen Huang’s Salary to $1 for Fiscal Year",
-    "link": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/",
-    "sourceName": "TechCrunch – AI",
-    "sourceId": "techcrunch-ai",
-    "pubDate": "2026-12-09T21:48:56.000Z",
-    "badgeColor": "emerald",
-    "angle": "Official Announcement"
+    "id": "nvidia-developer-yt:video:qMktwtU6QeQ",
+    "title": "NVIDIA Celebrates Year of Open Source AI with Technical Demo",
+    "link": "https://www.youtube.com/watch?v=qMktwtU6QeQ",
+    "sourceName": "NVIDIA Developer",
+    "sourceId": "nvidia-developer",
+    "pubDate": "2026-12-10T00:57:38.000Z",
+    "badgeColor": "green",
+    "angle": "Official Release"
   },
   "supportingStories": [
     {
-      "id": "google-ai-https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
-      "title": "Google AI Ultra Plan Now Compatible with Multiple Coding Agents",
-      "link": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
-      "sourceName": "Google News AI",
-      "sourceId": "google-ai",
-      "pubDate": "2026-12-09T22:30:00.000Z",
-      "badgeColor": "cyan"
-    },
-    {
-      "id": "cognitive-revolution-yt:video:VNUYN7UkHaQ",
-      "title": "AI:AM Video Highlights Advancements in AI Agent Automation, Monitoring, and Reliability",
-      "link": "https://www.youtube.com/watch?v=VNUYN7UkHaQ",
-      "sourceName": "The Cognitive Revolution",
-      "sourceId": "cognitive-revolution",
-      "pubDate": "2026-12-09T20:01:59.000Z",
-      "badgeColor": "teal",
+      "id": "simon-willison-https://simonwillison.net/2026/Dec/9/running-local-llms/",
+      "title": "New Datasette Plugin Enables Local LLM Integration for Enhanced Data Analysis and Custom App Development",
+      "link": "https://simonwillison.net/2026/Dec/9/running-local-llms/",
+      "sourceName": "Simon Willison",
+      "sourceId": "simon-willison",
+      "pubDate": "2026-12-09T23:56:27.000Z",
+      "badgeColor": "green",
       "angle": "Technical Deep Dive"
     },
     {
-      "id": "techcrunch-ai-https://techcrunch.com/?p=3197251",
-      "title": "Anthropic Launches Curated Explore Page for Public AI Artifacts",
-      "link": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/",
-      "sourceName": "TechCrunch – AI",
-      "sourceId": "techcrunch-ai",
-      "pubDate": "2026-12-09T19:00:00.000Z",
-      "badgeColor": "emerald",
-      "angle": "Industry Analysis"
+      "id": "simon-willison-https://simonwillison.net/2026/Dec/9/datasette-llama-server/",
+      "title": "datasette-llama-server 0.1a0 Enables Seamless Integration of GGUF Models with OpenAI API",
+      "link": "https://simonwillison.net/2026/Dec/9/datasette-llama-server/",
+      "sourceName": "Simon Willison",
+      "sourceId": "simon-willison",
+      "pubDate": "2026-12-09T22:49:53.000Z",
+      "badgeColor": "green",
+      "angle": "Technical Deep Dive"
     },
     {
-      "id": "the-decoder-https://the-decoder.com/?p=43894",
-      "title": "Google Integrates Rival AI Models into Gemini Agent and Launches 'Minis' as AI Teammates",
-      "link": "https://the-decoder.com/google-brings-rival-ai-models-into-its-gemini-business-agent-while-launching-minis-as-ai-teammates/",
-      "sourceName": "The Decoder",
-      "sourceId": "the-decoder",
-      "pubDate": "2026-12-09T17:59:47.000Z",
-      "badgeColor": "slate",
-      "angle": "Competitive Landscape"
+      "id": "openai-channel-yt:video:8Goad9DKtM0",
+      "title": "OpenAI Unveils Decisions API for Streamlined Decision Workflows",
+      "link": "https://www.youtube.com/watch?v=8Goad9DKtM0",
+      "sourceName": "OpenAI (YouTube)",
+      "sourceId": "openai-channel",
+      "pubDate": "2026-12-09T21:33:10.000Z",
+      "badgeColor": "emerald"
     }
   ]
 }
