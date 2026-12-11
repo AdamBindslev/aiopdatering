@@ -1,39 +1,48 @@
 {
-  "headline": "AI Agent Instinct Launches Standalone App Amidst WhatsApp Removal",
-  "summary": "AI agent Instinct is launching its own app, following similar moves by other AI startups like Twin, as WhatsApp plans to remove similar features. This trend highlights the growing competition in the AI messaging space and the strategic importance of standalone apps for AI services.",
-  "whyItMatters": "It underscores the necessity for AI companies to diversify their offerings and maintain user engagement in the face of platform restrictions.",
-  "synthesizedAt": "2026-12-11T14:05:08.215Z",
+  "headline": "Anthropic's Model 7 Sparks AI Safety Concerns and Uncertainty",
+  "summary": "Anthropic has escalated the risk level of its AI research following the advanced capabilities demonstrated by its internal Model 7, raising significant safety concerns and uncertainty in the industry.",
+  "whyItMatters": "This development highlights the rapid advancements in AI capabilities and the urgent need for robust safety measures and oversight.",
+  "synthesizedAt": "2026-12-11T17:15:47.486Z",
   "modelUsed": "qwen2.5:7b",
   "primaryArticle": {
-    "id": "techcrunch-ai-https://techcrunch.com/?p=3197921",
-    "title": "AI Agent Instinct Launches Standalone App Amidst WhatsApp Removal",
-    "link": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
-    "sourceName": "TechCrunch – AI",
-    "sourceId": "techcrunch-ai",
-    "pubDate": "2026-12-11T07:41:20.000Z",
-    "badgeColor": "emerald",
-    "angle": "Industry Analysis"
+    "id": "the-decoder-https://the-decoder.com/?p=43982",
+    "title": "Anthropic Warns of Uncertain AI Research Risks as Internal Model 7 Exceeds Warning Threshold",
+    "link": "https://the-decoder.com/anthropic-raises-automated-ai-research-risk-to-uncertain-after-internal-model-7-crosses-warning-threshold/",
+    "sourceName": "The Decoder",
+    "sourceId": "the-decoder",
+    "pubDate": "2026-12-11T12:29:30.000Z",
+    "badgeColor": "slate",
+    "angle": "Critical Debate"
   },
   "supportingStories": [
     {
-      "id": "nvidia-developer-yt:video:IvNCYllEBZw",
-      "title": "NVIDIA and Roboflow Unveil Video Reasoning Techniques for Enhanced Assembly Verification",
-      "link": "https://www.youtube.com/watch?v=IvNCYllEBZw",
-      "sourceName": "NVIDIA Developer",
-      "sourceId": "nvidia-developer",
-      "pubDate": "2026-12-11T05:52:24.000Z",
-      "badgeColor": "green",
-      "angle": "Technical Deep Dive"
+      "id": "dwarkesh-podcast-yt:video:zuZvZBu6YiA",
+      "title": "Podcast Discusses Ethical Implications of AI Replacing Human Jobs",
+      "link": "https://www.youtube.com/shorts/zuZvZBu6YiA",
+      "sourceName": "Dwarkesh Podcast",
+      "sourceId": "dwarkesh-podcast",
+      "pubDate": "2026-12-11T16:30:35.000Z",
+      "badgeColor": "indigo"
     },
     {
-      "id": "arxiv-cl-oai:arXiv.org:2612.15506v1",
-      "title": "Study Challenges Benchmark Validity for Moroccan Darija in Large Language Models",
-      "link": "https://arxiv.org/abs/2612.15506",
-      "sourceName": "arXiv cs.CL (Sprog & LLM)",
-      "sourceId": "arxiv-cl",
-      "pubDate": "2026-12-11T05:00:00.000Z",
-      "badgeColor": "zinc",
-      "angle": "Critical Debate"
+      "id": "techcrunch-ai-https://techcrunch.com/?p=3197956",
+      "title": "U.S. Considers Soft Nationalization of AI, Facing Challenges in Security Clearances",
+      "link": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
+      "sourceName": "TechCrunch – AI",
+      "sourceId": "techcrunch-ai",
+      "pubDate": "2026-12-11T16:05:06.000Z",
+      "badgeColor": "emerald",
+      "angle": "Policy Impact"
+    },
+    {
+      "id": "tech-policy-press-https://techpolicy.press/when-it-comes-to-ai-congress-should-show-its-work",
+      "title": "Congress Urged to Increase Transparency in AI Oversight",
+      "link": "https://techpolicy.press/when-it-comes-to-ai-congress-should-show-its-work",
+      "sourceName": "Tech Policy Press",
+      "sourceId": "tech-policy-press",
+      "pubDate": "2026-12-11T13:11:00.000Z",
+      "badgeColor": "slate",
+      "angle": "Industry Analysis"
     }
   ]
 }
