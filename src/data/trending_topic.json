@@ -1,49 +1,49 @@
 {
-  "headline": "Open-Weight Models Spark AI Industry Shift",
-  "summary": "A series of new open-weight AI models are demonstrating advanced capabilities, challenging proprietary systems and accelerating local AI deployment. This trend is reshaping the AI landscape and reducing dependence on closed platforms.",
-  "whyItMatters": "It broadens access to advanced AI capabilities and could significantly lower barriers to entry for developers and organizations.",
-  "synthesizedAt": "2026-12-11T04:43:38.287Z",
+  "headline": "AI Agent Ecosystem Grows Amid WhatsApp Changes",
+  "summary": "Following WhatsApp's plans to remove AI agents, several startups are launching their own standalone apps. This trend highlights the growing importance of AI agents in communication and underscores the industry's response to platform changes.",
+  "whyItMatters": "It showcases the increasing reliance on AI agents and the competitive landscape as companies vie for user attention and market share.",
+  "synthesizedAt": "2026-12-11T07:53:01.262Z",
   "modelUsed": "qwen2.5:7b",
   "primaryArticle": {
-    "id": "version2-https://ing.dk/artikel/efter-maaneders-uvished-saa-mange-patienters-data-blev-delt-med-ulovlig-amerikansk-ai",
-    "title": "Ulawful Sharing of Patient Data with American AI Raises Concerns",
-    "link": "https://ing.dk/artikel/efter-maaneders-uvished-saa-mange-patienters-data-blev-delt-med-ulovlig-amerikansk-ai",
-    "sourceName": "Version2 (Ingeniøren)",
-    "sourceId": "version2",
-    "pubDate": "2026-12-11T04:00:00.000Z",
-    "badgeColor": "red",
-    "angle": "Industry Analysis"
+    "id": "techcrunch-ai-https://techcrunch.com/?p=3197921",
+    "title": "AI Agent Instinct Launches Standalone App Amidst WhatsApp Removal",
+    "link": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
+    "sourceName": "TechCrunch – AI",
+    "sourceId": "techcrunch-ai",
+    "pubDate": "2026-12-11T07:41:20.000Z",
+    "badgeColor": "emerald",
+    "angle": "Industry Reaction"
   },
   "supportingStories": [
     {
-      "id": "anthropic-CBMiX0FVX3lxTFBOdEdsZW1BSXl4bmx1UDQzN3NLUzJMNDN0TElXdkIxUXRIczFSM1daSmhKOGw5U2JxZEZJNW0tM2Vxb2xNd0hPbXAxWTdZLUYzS0VON1p3aUpVUWRHWE0w",
-      "title": "Anthropic Updates Alignment and AI R&D Risk Assessments",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBOdEdsZW1BSXl4bmx1UDQzN3NLUzJMNDN0TElXdkIxUXRIczFSM1daSmhKOGw5U2JxZEZJNW0tM2Vxb2xNd0hPbXAxWTdZLUYzS0VON1p3aUpVUWRHWE0w?oc=5",
-      "sourceName": "Anthropic",
-      "sourceId": "anthropic",
-      "pubDate": "2026-12-11T00:35:13.000Z",
-      "badgeColor": "amber",
-      "angle": "Technical Deep Dive"
+      "id": "arxiv-ai-oai:arXiv.org:2612.15820v1",
+      "title": "AI100 Releases Third Report on Long-Term AI Assessment",
+      "link": "https://arxiv.org/abs/2612.15820",
+      "sourceName": "arXiv cs.AI (Kunstig Intelligens)",
+      "sourceId": "arxiv-ai",
+      "pubDate": "2026-12-11T05:00:00.000Z",
+      "badgeColor": "zinc",
+      "angle": "Long-Term AI Assessment"
     },
     {
-      "id": "cognitive-revolution-yt:video:11fgc9bbytM",
-      "title": "AI:AM: Exploring the Risks and Benefits of Frontier AI Systems",
-      "link": "https://www.youtube.com/watch?v=11fgc9bbytM",
-      "sourceName": "The Cognitive Revolution",
-      "sourceId": "cognitive-revolution",
-      "pubDate": "2026-12-10T22:05:19.000Z",
-      "badgeColor": "teal",
-      "angle": "Official Release"
+      "id": "arxiv-ai-oai:arXiv.org:2612.15861v1",
+      "title": "Personal AI Agents with Verification Mechanisms Introduced",
+      "link": "https://arxiv.org/abs/2612.15861",
+      "sourceName": "arXiv cs.AI (Kunstig Intelligens)",
+      "sourceId": "arxiv-ai",
+      "pubDate": "2026-12-11T05:00:00.000Z",
+      "badgeColor": "zinc",
+      "angle": "Personal AI Agents"
     },
     {
-      "id": "huggingface-https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
-      "title": "Hugging Face Unveils Open Data for Nemotron Models, Boosting Research Transparency",
-      "link": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
-      "sourceName": "Hugging Face Blog",
-      "sourceId": "huggingface",
-      "pubDate": "2026-12-10T19:15:09.000Z",
-      "badgeColor": "yellow",
-      "angle": "Industry Analysis"
+      "id": "version2-https://ing.dk/artikel/efter-maaneders-uvished-saa-mange-patienters-data-blev-delt-med-ulovlig-amerikansk-ai",
+      "title": "Ulawful Sharing of Patient Data with American AI Raises Concerns",
+      "link": "https://ing.dk/artikel/efter-maaneders-uvished-saa-mange-patienters-data-blev-delt-med-ulovlig-amerikansk-ai",
+      "sourceName": "Version2 (Ingeniøren)",
+      "sourceId": "version2",
+      "pubDate": "2026-12-11T04:00:00.000Z",
+      "badgeColor": "red",
+      "angle": "Data Privacy Concerns"
     }
   ]
 }
