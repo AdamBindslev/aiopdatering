@@ -1,18 +1,18 @@
 {
-  "headline": "Open-Source AI Models Erode Proprietary Monopolies",
-  "summary": "A surge in open-source AI models is challenging the dominance of proprietary systems, driving local AI deployment and reducing costs for developers. This trend is reshaping the AI landscape and accelerating innovation.",
-  "whyItMatters": "It democratizes access to advanced AI capabilities, fostering competition and innovation while putting pressure on closed-source providers to open up their platforms.",
-  "synthesizedAt": "2026-12-11T01:37:45.716Z",
+  "headline": "Open-Weight Models Spark AI Industry Shift",
+  "summary": "A series of new open-weight AI models are demonstrating advanced capabilities, challenging proprietary systems and accelerating local AI deployment. This trend is reshaping the AI landscape and reducing dependence on closed platforms.",
+  "whyItMatters": "It broadens access to advanced AI capabilities and could significantly lower barriers to entry for developers and organizations.",
+  "synthesizedAt": "2026-12-11T04:43:38.287Z",
   "modelUsed": "qwen2.5:7b",
   "primaryArticle": {
-    "id": "cognitive-revolution-yt:video:11fgc9bbytM",
-    "title": "AI:AM: Exploring the Risks and Benefits of Frontier AI Systems",
-    "link": "https://www.youtube.com/watch?v=11fgc9bbytM",
-    "sourceName": "The Cognitive Revolution",
-    "sourceId": "cognitive-revolution",
-    "pubDate": "2026-12-10T22:05:19.000Z",
-    "badgeColor": "teal",
-    "angle": "Official Release"
+    "id": "version2-https://ing.dk/artikel/efter-maaneders-uvished-saa-mange-patienters-data-blev-delt-med-ulovlig-amerikansk-ai",
+    "title": "Ulawful Sharing of Patient Data with American AI Raises Concerns",
+    "link": "https://ing.dk/artikel/efter-maaneders-uvished-saa-mange-patienters-data-blev-delt-med-ulovlig-amerikansk-ai",
+    "sourceName": "Version2 (Ingeniøren)",
+    "sourceId": "version2",
+    "pubDate": "2026-12-11T04:00:00.000Z",
+    "badgeColor": "red",
+    "angle": "Industry Analysis"
   },
   "supportingStories": [
     {
@@ -22,26 +22,27 @@
       "sourceName": "Anthropic",
       "sourceId": "anthropic",
       "pubDate": "2026-12-11T00:35:13.000Z",
-      "badgeColor": "amber"
+      "badgeColor": "amber",
+      "angle": "Technical Deep Dive"
     },
     {
-      "id": "latent-space-urn:latent-space:post:pod_ep_01a26192-840d-7894-b643-ea17fb4598a3",
-      "title": "Lovable Unveils Advanced Coding Agents with High Compilation Success Rates",
-      "link": "https://latent.space/p/lovable/",
-      "sourceName": "Latent Space (Swyx & Alessio)",
-      "sourceId": "latent-space",
-      "pubDate": "2026-12-10T21:51:50.000Z",
-      "badgeColor": "pink",
-      "angle": "Hands-on Benchmark"
+      "id": "cognitive-revolution-yt:video:11fgc9bbytM",
+      "title": "AI:AM: Exploring the Risks and Benefits of Frontier AI Systems",
+      "link": "https://www.youtube.com/watch?v=11fgc9bbytM",
+      "sourceName": "The Cognitive Revolution",
+      "sourceId": "cognitive-revolution",
+      "pubDate": "2026-12-10T22:05:19.000Z",
+      "badgeColor": "teal",
+      "angle": "Official Release"
     },
     {
-      "id": "the-decoder-https://the-decoder.com/?p=43970",
-      "title": "Anthropic Unveils Claude Duet Globally, Eliminating Waitlist",
-      "link": "https://the-decoder.com/anthropic-officially-launches-claude-duet-in-more-than-150-countries-without-a-waitlist/",
-      "sourceName": "The Decoder",
-      "sourceId": "the-decoder",
-      "pubDate": "2026-12-10T20:20:21.000Z",
-      "badgeColor": "slate",
+      "id": "huggingface-https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+      "title": "Hugging Face Unveils Open Data for Nemotron Models, Boosting Research Transparency",
+      "link": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+      "sourceName": "Hugging Face Blog",
+      "sourceId": "huggingface",
+      "pubDate": "2026-12-10T19:15:09.000Z",
+      "badgeColor": "yellow",
       "angle": "Industry Analysis"
     }
   ]
