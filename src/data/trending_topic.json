@@ -1,48 +1,39 @@
 {
-  "headline": "Anthropic's Model 7 Sparks AI Safety Concerns and Uncertainty",
-  "summary": "Anthropic has escalated the risk level of its AI research following the advanced capabilities demonstrated by its internal Model 7, raising significant safety concerns and uncertainty in the industry.",
-  "whyItMatters": "This development highlights the rapid advancements in AI capabilities and the urgent need for robust safety measures and oversight.",
-  "synthesizedAt": "2026-12-11T17:15:47.486Z",
+  "headline": "Open-Weight Models Reshape AI Landscape, Boosting Local Deployments",
+  "summary": "A surge in open-weight models is driving local AI deployments and challenging proprietary systems, as demonstrated by LlamaIndex's CEO at Fully Connected 2026. This trend is lowering barriers to entry and fostering innovation.",
+  "whyItMatters": "It democratizes advanced AI capabilities, reducing reliance on expensive, closed platforms and accelerating the adoption of AI in various industries.",
+  "synthesizedAt": "2026-12-11T20:19:14.301Z",
   "modelUsed": "qwen2.5:7b",
   "primaryArticle": {
-    "id": "the-decoder-https://the-decoder.com/?p=43982",
-    "title": "Anthropic Warns of Uncertain AI Research Risks as Internal Model 7 Exceeds Warning Threshold",
-    "link": "https://the-decoder.com/anthropic-raises-automated-ai-research-risk-to-uncertain-after-internal-model-7-crosses-warning-threshold/",
-    "sourceName": "The Decoder",
-    "sourceId": "the-decoder",
-    "pubDate": "2026-12-11T12:29:30.000Z",
-    "badgeColor": "slate",
-    "angle": "Critical Debate"
+    "id": "weights-and-biases-yt:video:xdSHjGeOCW4",
+    "title": "LlamaIndex CEO Jerry Liu Discusses Adoption of Post-Training Open Models for Cost and Accuracy Optimization",
+    "link": "https://www.youtube.com/shorts/xdSHjGeOCW4",
+    "sourceName": "Weights & Biases",
+    "sourceId": "weights-and-biases",
+    "pubDate": "2026-12-11T20:00:24.000Z",
+    "badgeColor": "yellow",
+    "angle": "Industry Analysis"
   },
   "supportingStories": [
     {
-      "id": "dwarkesh-podcast-yt:video:zuZvZBu6YiA",
-      "title": "Podcast Discusses Ethical Implications of AI Replacing Human Jobs",
-      "link": "https://www.youtube.com/shorts/zuZvZBu6YiA",
-      "sourceName": "Dwarkesh Podcast",
-      "sourceId": "dwarkesh-podcast",
-      "pubDate": "2026-12-11T16:30:35.000Z",
-      "badgeColor": "indigo"
-    },
-    {
-      "id": "techcrunch-ai-https://techcrunch.com/?p=3197956",
-      "title": "U.S. Considers Soft Nationalization of AI, Facing Challenges in Security Clearances",
-      "link": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
-      "sourceName": "TechCrunch – AI",
-      "sourceId": "techcrunch-ai",
-      "pubDate": "2026-12-11T16:05:06.000Z",
-      "badgeColor": "emerald",
-      "angle": "Policy Impact"
-    },
-    {
-      "id": "tech-policy-press-https://techpolicy.press/when-it-comes-to-ai-congress-should-show-its-work",
-      "title": "Congress Urged to Increase Transparency in AI Oversight",
-      "link": "https://techpolicy.press/when-it-comes-to-ai-congress-should-show-its-work",
-      "sourceName": "Tech Policy Press",
-      "sourceId": "tech-policy-press",
-      "pubDate": "2026-12-11T13:11:00.000Z",
+      "id": "the-decoder-https://the-decoder.com/?p=44019",
+      "title": "Anthropic's Economic Model Predicts AI Dominance by 2029 in Most Scenarios",
+      "link": "https://the-decoder.com/nearly-every-scenario-in-anthropics-new-paper-ends-in-an-ai-explosion-by-2029/",
+      "sourceName": "The Decoder",
+      "sourceId": "the-decoder",
+      "pubDate": "2026-12-11T19:28:21.000Z",
       "badgeColor": "slate",
-      "angle": "Industry Analysis"
+      "angle": "Technical Deep Dive"
+    },
+    {
+      "id": "openai-https://openai.com/index/introducing-gpt-6-3-astra",
+      "title": "OpenAI Unveils GPT-6.3 Astra: Flagship Model for Complex Workflows",
+      "link": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "sourceName": "OpenAI News",
+      "sourceId": "openai",
+      "pubDate": "2026-12-11T19:00:00.000Z",
+      "badgeColor": "emerald",
+      "angle": "Official Release"
     }
   ]
 }
