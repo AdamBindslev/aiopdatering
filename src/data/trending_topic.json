@@ -1,8 +1,8 @@
 {
-  "headline": "AI Agent Ecosystem Grows Amid WhatsApp Changes",
-  "summary": "Following WhatsApp's plans to remove AI agents, several startups are launching their own standalone apps. This trend highlights the growing importance of AI agents in communication and underscores the industry's response to platform changes.",
-  "whyItMatters": "It showcases the increasing reliance on AI agents and the competitive landscape as companies vie for user attention and market share.",
-  "synthesizedAt": "2026-12-11T07:53:01.262Z",
+  "headline": "AI Agent Instinct Launches Standalone App Amidst WhatsApp Removal",
+  "summary": "AI agent Instinct is launching its own app, following similar moves by other AI startups, as WhatsApp plans to remove third-party apps from its platform. This trend highlights the growing competition for user engagement and the strategic importance of direct app distribution in the AI space.",
+  "whyItMatters": "It underscores the shift towards direct user engagement and the strategic importance of app distribution in the AI industry, potentially reshaping the competitive landscape.",
+  "synthesizedAt": "2026-12-11T10:59:52.232Z",
   "modelUsed": "qwen2.5:7b",
   "primaryArticle": {
     "id": "techcrunch-ai-https://techcrunch.com/?p=3197921",
@@ -12,38 +12,38 @@
     "sourceId": "techcrunch-ai",
     "pubDate": "2026-12-11T07:41:20.000Z",
     "badgeColor": "emerald",
-    "angle": "Industry Reaction"
+    "angle": "Official Launch"
   },
   "supportingStories": [
     {
-      "id": "arxiv-ai-oai:arXiv.org:2612.15820v1",
-      "title": "AI100 Releases Third Report on Long-Term AI Assessment",
-      "link": "https://arxiv.org/abs/2612.15820",
-      "sourceName": "arXiv cs.AI (Kunstig Intelligens)",
-      "sourceId": "arxiv-ai",
-      "pubDate": "2026-12-11T05:00:00.000Z",
-      "badgeColor": "zinc",
-      "angle": "Long-Term AI Assessment"
+      "id": "simon-willison-https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/",
+      "title": "Critical Vulnerabilities Persist in orjson Python/C JSON Parsing Library",
+      "link": "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/",
+      "sourceName": "Simon Willison",
+      "sourceId": "simon-willison",
+      "pubDate": "2026-12-11T08:30:19.000Z",
+      "badgeColor": "green",
+      "angle": "Security Vulnerabilities"
     },
     {
-      "id": "arxiv-ai-oai:arXiv.org:2612.15861v1",
-      "title": "Personal AI Agents with Verification Mechanisms Introduced",
-      "link": "https://arxiv.org/abs/2612.15861",
-      "sourceName": "arXiv cs.AI (Kunstig Intelligens)",
-      "sourceId": "arxiv-ai",
-      "pubDate": "2026-12-11T05:00:00.000Z",
-      "badgeColor": "zinc",
-      "angle": "Personal AI Agents"
+      "id": "epoch-ai-CBMic0FVX3lxTE1OcUZ2cmlieFJ0NUtMc0FDVmRsRFJEQ1JJRk01X3dDY21iTzFFT3FvZlJIcE1VaWpnbC1QNnRBTThkczgwRXl2T2JHRVBWaGhzOGJDLURkcWFiQUFFU3lqTXZ4TE1VY05ENWJnV0FPV2pTcVE",
+      "title": "2026 Ranking of Largest AI Data Centers by Power Capacity Revealed",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1OcUZ2cmlieFJ0NUtMc0FDVmRsRFJEQ1JJRk01X3dDY21iTzFFT3FvZlJIcE1VaWpnbC1QNnRBTThkczgwRXl2T2JHRVBWaGhzOGJDLURkcWFiQUFFU3lqTXZ4TE1VY05ENWJnV0FPV2pTcVE?oc=5",
+      "sourceName": "Epoch AI",
+      "sourceId": "epoch-ai",
+      "pubDate": "2026-12-11T05:34:53.000Z",
+      "badgeColor": "violet",
+      "angle": "Industry Analysis"
     },
     {
-      "id": "version2-https://ing.dk/artikel/efter-maaneders-uvished-saa-mange-patienters-data-blev-delt-med-ulovlig-amerikansk-ai",
-      "title": "Ulawful Sharing of Patient Data with American AI Raises Concerns",
-      "link": "https://ing.dk/artikel/efter-maaneders-uvished-saa-mange-patienters-data-blev-delt-med-ulovlig-amerikansk-ai",
-      "sourceName": "Version2 (Ingeniøren)",
-      "sourceId": "version2",
-      "pubDate": "2026-12-11T04:00:00.000Z",
-      "badgeColor": "red",
-      "angle": "Data Privacy Concerns"
+      "id": "arxiv-cl-oai:arXiv.org:2612.15506v1",
+      "title": "Study Challenges Benchmark Validity for Moroccan Darija in Large Language Models",
+      "link": "https://arxiv.org/abs/2612.15506",
+      "sourceName": "arXiv cs.CL (Sprog & LLM)",
+      "sourceId": "arxiv-cl",
+      "pubDate": "2026-12-11T05:00:00.000Z",
+      "badgeColor": "zinc",
+      "angle": "Technical Deep Dive"
     }
   ]
 }
