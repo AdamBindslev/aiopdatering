@@ -1,8 +1,8 @@
 {
   "headline": "AI Agent Instinct Launches Standalone App Amidst WhatsApp Removal",
-  "summary": "AI agent Instinct is launching its own app, following similar moves by other AI startups, as WhatsApp plans to remove third-party apps from its platform. This trend highlights the growing competition for user engagement and the strategic importance of direct app distribution in the AI space.",
-  "whyItMatters": "It underscores the shift towards direct user engagement and the strategic importance of app distribution in the AI industry, potentially reshaping the competitive landscape.",
-  "synthesizedAt": "2026-12-11T10:59:52.232Z",
+  "summary": "AI agent Instinct is launching its own app, following similar moves by other AI startups like Twin, as WhatsApp plans to remove similar features. This trend highlights the growing competition in the AI messaging space and the strategic importance of standalone apps for AI services.",
+  "whyItMatters": "It underscores the necessity for AI companies to diversify their offerings and maintain user engagement in the face of platform restrictions.",
+  "synthesizedAt": "2026-12-11T14:05:08.215Z",
   "modelUsed": "qwen2.5:7b",
   "primaryArticle": {
     "id": "techcrunch-ai-https://techcrunch.com/?p=3197921",
@@ -12,28 +12,18 @@
     "sourceId": "techcrunch-ai",
     "pubDate": "2026-12-11T07:41:20.000Z",
     "badgeColor": "emerald",
-    "angle": "Official Launch"
+    "angle": "Industry Analysis"
   },
   "supportingStories": [
     {
-      "id": "simon-willison-https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/",
-      "title": "Critical Vulnerabilities Persist in orjson Python/C JSON Parsing Library",
-      "link": "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/",
-      "sourceName": "Simon Willison",
-      "sourceId": "simon-willison",
-      "pubDate": "2026-12-11T08:30:19.000Z",
+      "id": "nvidia-developer-yt:video:IvNCYllEBZw",
+      "title": "NVIDIA and Roboflow Unveil Video Reasoning Techniques for Enhanced Assembly Verification",
+      "link": "https://www.youtube.com/watch?v=IvNCYllEBZw",
+      "sourceName": "NVIDIA Developer",
+      "sourceId": "nvidia-developer",
+      "pubDate": "2026-12-11T05:52:24.000Z",
       "badgeColor": "green",
-      "angle": "Security Vulnerabilities"
-    },
-    {
-      "id": "epoch-ai-CBMic0FVX3lxTE1OcUZ2cmlieFJ0NUtMc0FDVmRsRFJEQ1JJRk01X3dDY21iTzFFT3FvZlJIcE1VaWpnbC1QNnRBTThkczgwRXl2T2JHRVBWaGhzOGJDLURkcWFiQUFFU3lqTXZ4TE1VY05ENWJnV0FPV2pTcVE",
-      "title": "2026 Ranking of Largest AI Data Centers by Power Capacity Revealed",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1OcUZ2cmlieFJ0NUtMc0FDVmRsRFJEQ1JJRk01X3dDY21iTzFFT3FvZlJIcE1VaWpnbC1QNnRBTThkczgwRXl2T2JHRVBWaGhzOGJDLURkcWFiQUFFU3lqTXZ4TE1VY05ENWJnV0FPV2pTcVE?oc=5",
-      "sourceName": "Epoch AI",
-      "sourceId": "epoch-ai",
-      "pubDate": "2026-12-11T05:34:53.000Z",
-      "badgeColor": "violet",
-      "angle": "Industry Analysis"
+      "angle": "Technical Deep Dive"
     },
     {
       "id": "arxiv-cl-oai:arXiv.org:2612.15506v1",
@@ -43,7 +33,7 @@
       "sourceId": "arxiv-cl",
       "pubDate": "2026-12-11T05:00:00.000Z",
       "badgeColor": "zinc",
-      "angle": "Technical Deep Dive"
+      "angle": "Critical Debate"
     }
   ]
 }
