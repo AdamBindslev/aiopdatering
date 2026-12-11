@@ -1,39 +1,38 @@
 {
   "headline": "Open-Source AI Models Erode Proprietary Monopolies",
-  "summary": "A surge in open-source AI models, particularly those from research institutions and tech giants, is challenging the dominance of proprietary systems, driving down costs and increasing accessibility for developers and organizations.",
-  "whyItMatters": "This trend democratizes advanced AI capabilities, fostering innovation and reducing barriers to entry for smaller players in the AI ecosystem.",
-  "synthesizedAt": "2026-12-10T22:33:20.521Z",
+  "summary": "A surge in open-source AI models is challenging the dominance of proprietary systems, driving local AI deployment and reducing costs for developers. This trend is reshaping the AI landscape and accelerating innovation.",
+  "whyItMatters": "It democratizes access to advanced AI capabilities, fostering competition and innovation while putting pressure on closed-source providers to open up their platforms.",
+  "synthesizedAt": "2026-12-11T01:37:45.716Z",
   "modelUsed": "qwen2.5:7b",
   "primaryArticle": {
-    "id": "the-decoder-https://the-decoder.com/?p=43975",
-    "title": "Google Unveils Gemini Transcribe 1 and Live 1: Enhanced Speech Recognition with Lower Costs",
-    "link": "https://the-decoder.com/google-releases-gemini-transcribe-1-and-gemini-transcribe-live-1-with-lower-prices-and-fewer-errors/",
-    "sourceName": "The Decoder",
-    "sourceId": "the-decoder",
-    "pubDate": "2026-12-10T20:55:33.000Z",
-    "badgeColor": "slate",
+    "id": "cognitive-revolution-yt:video:11fgc9bbytM",
+    "title": "AI:AM: Exploring the Risks and Benefits of Frontier AI Systems",
+    "link": "https://www.youtube.com/watch?v=11fgc9bbytM",
+    "sourceName": "The Cognitive Revolution",
+    "sourceId": "cognitive-revolution",
+    "pubDate": "2026-12-10T22:05:19.000Z",
+    "badgeColor": "teal",
     "angle": "Official Release"
   },
   "supportingStories": [
     {
-      "id": "lesswrong-ai-7SxFBD5jrQMsC7bk7",
-      "title": "Distributed AI Training Lessens Concerns and Leverages Existing Infrastructure",
-      "link": "https://www.lesswrong.com/posts/7SxFBD5jrQMsC7bk7/distributed-ai-training-is-less-scary-than-i-thought",
-      "sourceName": "LessWrong (Curated AI)",
-      "sourceId": "lesswrong-ai",
-      "pubDate": "2026-12-10T22:22:28.000Z",
-      "badgeColor": "emerald",
-      "angle": "Industry Analysis"
+      "id": "anthropic-CBMiX0FVX3lxTFBOdEdsZW1BSXl4bmx1UDQzN3NLUzJMNDN0TElXdkIxUXRIczFSM1daSmhKOGw5U2JxZEZJNW0tM2Vxb2xNd0hPbXAxWTdZLUYzS0VON1p3aUpVUWRHWE0w",
+      "title": "Anthropic Updates Alignment and AI R&D Risk Assessments",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBOdEdsZW1BSXl4bmx1UDQzN3NLUzJMNDN0TElXdkIxUXRIczFSM1daSmhKOGw5U2JxZEZJNW0tM2Vxb2xNd0hPbXAxWTdZLUYzS0VON1p3aUpVUWRHWE0w?oc=5",
+      "sourceName": "Anthropic",
+      "sourceId": "anthropic",
+      "pubDate": "2026-12-11T00:35:13.000Z",
+      "badgeColor": "amber"
     },
     {
-      "id": "cognitive-revolution-yt:video:11fgc9bbytM",
-      "title": "AI:AM: Exploring the Risks and Benefits of Frontier AI Systems",
-      "link": "https://www.youtube.com/watch?v=11fgc9bbytM",
-      "sourceName": "The Cognitive Revolution",
-      "sourceId": "cognitive-revolution",
-      "pubDate": "2026-12-10T22:05:19.000Z",
-      "badgeColor": "teal",
-      "angle": "Technical Deep Dive"
+      "id": "latent-space-urn:latent-space:post:pod_ep_01a26192-840d-7894-b643-ea17fb4598a3",
+      "title": "Lovable Unveils Advanced Coding Agents with High Compilation Success Rates",
+      "link": "https://latent.space/p/lovable/",
+      "sourceName": "Latent Space (Swyx & Alessio)",
+      "sourceId": "latent-space",
+      "pubDate": "2026-12-10T21:51:50.000Z",
+      "badgeColor": "pink",
+      "angle": "Hands-on Benchmark"
     },
     {
       "id": "the-decoder-https://the-decoder.com/?p=43970",
@@ -43,16 +42,7 @@
       "sourceId": "the-decoder",
       "pubDate": "2026-12-10T20:20:21.000Z",
       "badgeColor": "slate",
-      "angle": "Market Impact"
-    },
-    {
-      "id": "huggingface-https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
-      "title": "Hugging Face Unveils Open Data for Nemotron Models, Boosting Research Transparency",
-      "link": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
-      "sourceName": "Hugging Face Blog",
-      "sourceId": "huggingface",
-      "pubDate": "2026-12-10T19:15:09.000Z",
-      "badgeColor": "yellow"
+      "angle": "Industry Analysis"
     }
   ]
 }
