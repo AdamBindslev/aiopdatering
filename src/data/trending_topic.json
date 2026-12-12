@@ -1,20 +1,40 @@
 {
-  "headline": "OpenAI Unveils GPT-6.3 Astra: Revolutionizing AI Capabilities",
-  "summary": "OpenAI has released GPT-6.3 Astra, a highly advanced model with enhanced multimodal and persistent capabilities, setting new benchmarks in AI performance and automation. This model is generating significant industry attention due to its potential to revolutionize complex task automation and reduce costs.",
-  "whyItMatters": "It marks a major advancement in AI technology, potentially transforming various industries by offering more efficient and cost-effective solutions.",
-  "synthesizedAt": "2026-12-12T08:45:02.297Z",
+  "headline": "OpenAI's GPT-6.3 Astra Dominates AI Landscape with Enhanced Capabilities",
+  "summary": "OpenAI has unveiled GPT-6.3 Astra, a highly advanced model with enhanced audio-video processing and persistent mode, setting new benchmarks in AI performance. This model is rapidly gaining industry attention due to its superior capabilities and cost-effectiveness.",
+  "whyItMatters": "It underscores OpenAI's continued innovation and sets a new standard for AI models, potentially influencing the broader AI industry's direction and competition.",
+  "synthesizedAt": "2026-12-12T11:51:25.252Z",
   "modelUsed": "qwen2.5:7b",
   "primaryArticle": {
-    "id": "latent-space-urn:latent-space:post:post_a31d579b-d44b-4d9c-bc4e-493469d27fff",
-    "title": "OpenAI Unveils GPT-6.3 Astra: Smarter, Cheaper, and Multimodal Model",
-    "link": "https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07/",
-    "sourceName": "Latent Space (Swyx & Alessio)",
-    "sourceId": "latent-space",
-    "pubDate": "2026-12-12T04:30:34.000Z",
-    "badgeColor": "pink",
+    "id": "the-decoder-https://the-decoder.com/?p=44029",
+    "title": "OpenAI Unveils GPT-6.3 Astra with Enhanced Audio-Video Processing and Persistent Mode",
+    "link": "https://the-decoder.com/openai-launches-gpt-6-3-astra-with-direct-audio-video-processing-and-a-day-long-persistent-mode/",
+    "sourceName": "The Decoder",
+    "sourceId": "the-decoder",
+    "pubDate": "2026-12-11T20:45:53.000Z",
+    "badgeColor": "slate",
     "angle": "Official Release"
   },
   "supportingStories": [
+    {
+      "id": "latent-space-urn:latent-space:post:post_a31d579b-d44b-4d9c-bc4e-493469d27fff",
+      "title": "OpenAI Unveils GPT-6.3 Astra: Smarter, Cheaper, and Multimodal Model",
+      "link": "https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07/",
+      "sourceName": "Latent Space (Swyx & Alessio)",
+      "sourceId": "latent-space",
+      "pubDate": "2026-12-12T04:30:34.000Z",
+      "badgeColor": "pink",
+      "angle": "Technical Deep Dive"
+    },
+    {
+      "id": "wes-roth-yt:video:KuKJjWeTKxw",
+      "title": "OpenAI Unveils PERSISTENT Model: A New Benchmark for AI Performance",
+      "link": "https://www.youtube.com/watch?v=KuKJjWeTKxw",
+      "sourceName": "Wes Roth",
+      "sourceId": "wes-roth",
+      "pubDate": "2026-12-12T00:49:58.000Z",
+      "badgeColor": "emerald",
+      "angle": "Industry Analysis"
+    },
     {
       "id": "openai-channel-yt:video:jgPRijtENYI",
       "title": "OpenAI Unveils GPT-6.3 Astra: Revolutionizing Complex Task Automation",
@@ -22,8 +42,7 @@
       "sourceName": "OpenAI (YouTube)",
       "sourceId": "openai-channel",
       "pubDate": "2026-12-11T22:21:53.000Z",
-      "badgeColor": "emerald",
-      "angle": "Technical Deep Dive"
+      "badgeColor": "emerald"
     },
     {
       "id": "openai-channel-yt:video:DGDYHz6j2-8",
@@ -33,16 +52,7 @@
       "sourceId": "openai-channel",
       "pubDate": "2026-12-11T21:07:55.000Z",
       "badgeColor": "emerald",
-      "angle": "Industry Analysis"
-    },
-    {
-      "id": "openai-https://openai.com/index/introducing-gpt-6-3-astra",
-      "title": "OpenAI Unveils GPT-6.3 Astra: Flagship Model for Complex Workflows",
-      "link": "https://openai.com/index/introducing-gpt-6-3-astra",
-      "sourceName": "OpenAI News",
-      "sourceId": "openai",
-      "pubDate": "2026-12-11T19:00:00.000Z",
-      "badgeColor": "emerald"
+      "angle": "Technical Deep Dive"
     }
   ]
 }
