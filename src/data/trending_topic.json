@@ -1,18 +1,18 @@
 {
   "headline": "OpenAI's GPT-6.3 Astra Dominates AI Landscape with Enhanced Capabilities",
-  "summary": "OpenAI has unveiled GPT-6.3 Astra, a highly advanced model with enhanced audio-video processing and persistent mode, setting new benchmarks in AI performance. This model is rapidly gaining industry attention due to its superior capabilities and cost-effectiveness.",
-  "whyItMatters": "It underscores OpenAI's continued innovation and sets a new standard for AI models, potentially influencing the broader AI industry's direction and competition.",
-  "synthesizedAt": "2026-12-12T11:51:25.252Z",
+  "summary": "OpenAI has released GPT-6.3 Astra, a highly advanced model with enhanced audio and video processing, and persistent mode, setting new benchmarks in AI performance. This model is gaining significant attention for its superior capabilities and cost-effectiveness.",
+  "whyItMatters": "It underscores the ongoing innovation in AI models and the increasing importance of multimodal processing in AI applications, potentially reshaping the competitive landscape.",
+  "synthesizedAt": "2026-12-12T14:58:38.097Z",
   "modelUsed": "qwen2.5:7b",
   "primaryArticle": {
-    "id": "the-decoder-https://the-decoder.com/?p=44029",
-    "title": "OpenAI Unveils GPT-6.3 Astra with Enhanced Audio-Video Processing and Persistent Mode",
-    "link": "https://the-decoder.com/openai-launches-gpt-6-3-astra-with-direct-audio-video-processing-and-a-day-long-persistent-mode/",
-    "sourceName": "The Decoder",
-    "sourceId": "the-decoder",
-    "pubDate": "2026-12-11T20:45:53.000Z",
-    "badgeColor": "slate",
-    "angle": "Official Release"
+    "id": "openai-channel-yt:video:jgPRijtENYI",
+    "title": "OpenAI Unveils GPT-6.3 Astra: Revolutionizing Complex Task Automation",
+    "link": "https://www.youtube.com/watch?v=jgPRijtENYI",
+    "sourceName": "OpenAI (YouTube)",
+    "sourceId": "openai-channel",
+    "pubDate": "2026-12-11T22:21:53.000Z",
+    "badgeColor": "emerald",
+    "angle": "Primary Source"
   },
   "supportingStories": [
     {
@@ -26,23 +26,14 @@
       "angle": "Technical Deep Dive"
     },
     {
-      "id": "wes-roth-yt:video:KuKJjWeTKxw",
-      "title": "OpenAI Unveils PERSISTENT Model: A New Benchmark for AI Performance",
-      "link": "https://www.youtube.com/watch?v=KuKJjWeTKxw",
-      "sourceName": "Wes Roth",
-      "sourceId": "wes-roth",
-      "pubDate": "2026-12-12T00:49:58.000Z",
-      "badgeColor": "emerald",
+      "id": "simon-willison-https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
+      "title": "GPT-6.3 Astra: OpenAI's Final Flagship Model of 2026 Sets New Benchmarks",
+      "link": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
+      "sourceName": "Simon Willison",
+      "sourceId": "simon-willison",
+      "pubDate": "2026-12-11T22:30:41.000Z",
+      "badgeColor": "green",
       "angle": "Industry Analysis"
-    },
-    {
-      "id": "openai-channel-yt:video:jgPRijtENYI",
-      "title": "OpenAI Unveils GPT-6.3 Astra: Revolutionizing Complex Task Automation",
-      "link": "https://www.youtube.com/watch?v=jgPRijtENYI",
-      "sourceName": "OpenAI (YouTube)",
-      "sourceId": "openai-channel",
-      "pubDate": "2026-12-11T22:21:53.000Z",
-      "badgeColor": "emerald"
     },
     {
       "id": "openai-channel-yt:video:DGDYHz6j2-8",
@@ -52,7 +43,16 @@
       "sourceId": "openai-channel",
       "pubDate": "2026-12-11T21:07:55.000Z",
       "badgeColor": "emerald",
-      "angle": "Technical Deep Dive"
+      "angle": "Hands-on Benchmark"
+    },
+    {
+      "id": "the-decoder-https://the-decoder.com/?p=44029",
+      "title": "OpenAI Unveils GPT-6.3 Astra with Enhanced Audio-Video Processing and Persistent Mode",
+      "link": "https://the-decoder.com/openai-launches-gpt-6-3-astra-with-direct-audio-video-processing-and-a-day-long-persistent-mode/",
+      "sourceName": "The Decoder",
+      "sourceId": "the-decoder",
+      "pubDate": "2026-12-11T20:45:53.000Z",
+      "badgeColor": "slate"
     }
   ]
 }
