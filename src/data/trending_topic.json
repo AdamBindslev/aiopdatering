@@ -1,8 +1,8 @@
 {
-  "headline": "OpenAI's GPT-6.3 Astra Dominates AI Innovation with Enhanced Capabilities",
-  "summary": "OpenAI has released GPT-6.3 Astra, a highly advanced model with new features like audio and video understanding, demonstrating significant advancements in AI capabilities. This model is driving industry innovation and setting new standards for complex task automation.",
-  "whyItMatters": "It showcases the ongoing evolution of AI models and their increasing ability to handle complex tasks, which could lead to widespread adoption and transformation across various industries.",
-  "synthesizedAt": "2026-12-11T23:25:08.984Z",
+  "headline": "OpenAI Unveils GPT-6.3 Astra: Revolutionizing AI Capabilities",
+  "summary": "OpenAI has launched GPT-6.3 Astra, a highly advanced model with enhanced audio, video, and motion perception capabilities, setting new benchmarks in AI performance and automation. This release is commanding significant industry attention due to its broad-ranging improvements and potential impact on various applications.",
+  "whyItMatters": "The model's advanced features could significantly expand the use cases for AI in creative, professional, and complex workflow scenarios, driving innovation and competition in the AI market.",
+  "synthesizedAt": "2026-12-12T02:31:51.589Z",
   "modelUsed": "qwen2.5:7b",
   "primaryArticle": {
     "id": "openai-channel-yt:video:jgPRijtENYI",
@@ -12,48 +12,47 @@
     "sourceId": "openai-channel",
     "pubDate": "2026-12-11T22:21:53.000Z",
     "badgeColor": "emerald",
-    "angle": "Official Launch"
+    "angle": "Official Release"
   },
   "supportingStories": [
     {
-      "id": "openai-channel-yt:video:w8gtRpm40QA",
-      "title": "Anton Biryukov at Ramp Demonstrates GPT-6.3 Astra's Advanced Problem-Solving Capabilities",
-      "link": "https://www.youtube.com/watch?v=w8gtRpm40QA",
+      "id": "simon-willison-https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
+      "title": "GPT-6.3 Astra: OpenAI's Final Flagship Model of 2026 Sets New Benchmarks",
+      "link": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
+      "sourceName": "Simon Willison",
+      "sourceId": "simon-willison",
+      "pubDate": "2026-12-11T22:30:41.000Z",
+      "badgeColor": "green"
+    },
+    {
+      "id": "openai-channel-yt:video:DGDYHz6j2-8",
+      "title": "OpenAI Unveils GPT-6.3 Astra: Adding Audio and Video Understanding to AI APIs",
+      "link": "https://www.youtube.com/watch?v=DGDYHz6j2-8",
       "sourceName": "OpenAI (YouTube)",
       "sourceId": "openai-channel",
-      "pubDate": "2026-12-11T21:26:27.000Z",
+      "pubDate": "2026-12-11T21:07:55.000Z",
       "badgeColor": "emerald",
       "angle": "Technical Deep Dive"
     },
     {
-      "id": "the-decoder-https://the-decoder.com/?p=44029",
-      "title": "OpenAI Unveils GPT-6.3 Astra with Enhanced Audio-Video Processing and Persistent Mode",
-      "link": "https://the-decoder.com/openai-launches-gpt-6-3-astra-with-direct-audio-video-processing-and-a-day-long-persistent-mode/",
-      "sourceName": "The Decoder",
-      "sourceId": "the-decoder",
-      "pubDate": "2026-12-11T20:45:53.000Z",
-      "badgeColor": "slate",
-      "angle": "Technical Deep Dive"
+      "id": "openai-https://openai.com/index/introducing-gpt-6-3-astra",
+      "title": "OpenAI Unveils GPT-6.3 Astra: Flagship Model for Complex Workflows",
+      "link": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "sourceName": "OpenAI News",
+      "sourceId": "openai",
+      "pubDate": "2026-12-11T19:00:00.000Z",
+      "badgeColor": "emerald",
+      "angle": "Industry Analysis"
     },
     {
-      "id": "openai-channel-yt:video:i-dwTuumiPA",
-      "title": "GPT-6.3 Astra Demonstrates Enhanced Capabilities in Creative and Professional Work",
-      "link": "https://www.youtube.com/watch?v=i-dwTuumiPA",
+      "id": "openai-channel-yt:video:DqJv5m-Tr6s",
+      "title": "OpenAI Unveils GPT-6.3 Astra: A Versatile AI Model for End-to-End Projects",
+      "link": "https://www.youtube.com/watch?v=DqJv5m-Tr6s",
       "sourceName": "OpenAI (YouTube)",
       "sourceId": "openai-channel",
-      "pubDate": "2026-12-11T19:26:15.000Z",
+      "pubDate": "2026-12-11T18:59:32.000Z",
       "badgeColor": "emerald",
-      "angle": "Hands-on Benchmark"
-    },
-    {
-      "id": "openai-channel-yt:video:0WppbTW8nb4",
-      "title": "OpenAI Unveils GPT-6.3 Astra: Astra Can Perceive Motion and Sound Directly",
-      "link": "https://www.youtube.com/watch?v=0WppbTW8nb4",
-      "sourceName": "OpenAI (YouTube)",
-      "sourceId": "openai-channel",
-      "pubDate": "2026-12-11T19:22:27.000Z",
-      "badgeColor": "emerald",
-      "angle": "Technical Deep Dive"
+      "angle": "Official Release"
     }
   ]
 }
