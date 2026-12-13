@@ -1,37 +1,37 @@
 {
-  "headline": "OpenAI's GPT-6.3 Astra Paves Way for Smarter, Cheaper AI Models",
-  "summary": "OpenAI has released GPT-6.3 Astra, a more cost-effective and multimodal model that offers significant advancements in AI performance. This new release is driving discussions around the future of AI deployment and cost-efficiency.",
-  "whyItMatters": "It sets a new benchmark for cost-effective AI models, potentially reshaping the landscape of AI adoption and driving innovation in the industry.",
-  "synthesizedAt": "2026-12-13T09:38:04.219Z",
+  "headline": "OpenAI's Persistent Mode Paves Way for Multistep AI Projects",
+  "summary": "OpenAI has introduced Persistent Mode for Codex, allowing GPT-6.3 Astra to handle complex, multistep tasks without repeated prompts. This innovation is driving industry interest in more seamless and efficient AI project management.",
+  "whyItMatters": "It enhances the practicality and efficiency of AI in real-world applications, potentially reducing development time and costs.",
+  "synthesizedAt": "2026-12-13T12:45:26.979Z",
   "modelUsed": "qwen2.5:7b",
   "primaryArticle": {
-    "id": "latent-space-urn:latent-space:post:post_a31d579b-d44b-4d9c-bc4e-493469d27fff",
-    "title": "OpenAI Unveils GPT-6.3 Astra: Smarter, Cheaper, and Multimodal Model",
-    "link": "https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07/",
-    "sourceName": "Latent Space (Swyx & Alessio)",
-    "sourceId": "latent-space",
-    "pubDate": "2026-12-12T04:30:34.000Z",
-    "badgeColor": "pink",
+    "id": "the-decoder-https://the-decoder.com/?p=44069",
+    "title": "OpenAI Introduces Persistent Mode for Codex, Streamlining Multistep AI Projects",
+    "link": "https://the-decoder.com/openai-details-codexs-persistent-mode-for-keeping-gpt-6-3-astra-working-without-repeated-prompts/",
+    "sourceName": "The Decoder",
+    "sourceId": "the-decoder",
+    "pubDate": "2026-12-12T18:41:18.000Z",
+    "badgeColor": "slate",
     "angle": "Official Release"
   },
   "supportingStories": [
     {
-      "id": "the-decoder-https://the-decoder.com/?p=44069",
-      "title": "OpenAI Introduces Persistent Mode for Codex, Streamlining Multistep AI Projects",
-      "link": "https://the-decoder.com/openai-details-codexs-persistent-mode-for-keeping-gpt-6-3-astra-working-without-repeated-prompts/",
-      "sourceName": "The Decoder",
-      "sourceId": "the-decoder",
-      "pubDate": "2026-12-12T18:41:18.000Z",
-      "badgeColor": "slate"
+      "id": "ml-street-talk-yt:video:YhjEZ2zoChE",
+      "title": "Exploring Epiplexity: Epistemic Complexity in Data Analysis",
+      "link": "https://www.youtube.com/shorts/YhjEZ2zoChE",
+      "sourceName": "Machine Learning Street Talk",
+      "sourceId": "ml-street-talk",
+      "pubDate": "2026-12-13T12:25:34.000Z",
+      "badgeColor": "violet"
     },
     {
-      "id": "wes-roth-yt:video:KuKJjWeTKxw",
-      "title": "OpenAI Unveils PERSISTENT Model: A New Benchmark for AI Performance",
-      "link": "https://www.youtube.com/watch?v=KuKJjWeTKxw",
-      "sourceName": "Wes Roth",
-      "sourceId": "wes-roth",
-      "pubDate": "2026-12-12T00:49:58.000Z",
-      "badgeColor": "emerald",
+      "id": "latent-space-urn:latent-space:post:post_a31d579b-d44b-4d9c-bc4e-493469d27fff",
+      "title": "OpenAI Unveils GPT-6.3 Astra: Smarter, Cheaper, and Multimodal Model",
+      "link": "https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07/",
+      "sourceName": "Latent Space (Swyx & Alessio)",
+      "sourceId": "latent-space",
+      "pubDate": "2026-12-12T04:30:34.000Z",
+      "badgeColor": "pink",
       "angle": "Technical Deep Dive"
     }
   ]
