@@ -170044,5 +170044,32 @@
     "whyItMatters": "By enabling more flexible and secure authentication methods, this plugin enhances the usability and security of Datasette, making it a more robust tool for managing data access in collaborative environments.",
     "enrichedAt": "2026-12-13T00:17:35.583Z",
     "modelUsed": "qwen2.5:7b"
+  },
+  "simon-willison-https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/": {
+    "title": "New Authentication Plugin for Datasette Enables Bluesky and AT Protocol Sign-In",
+    "summary": "Simon Willison has released datasette-auth-atproto 0.1, a new authentication plugin for the Datasette web framework. This plugin allows users to authenticate with Bluesky accounts or other compatible AT Protocol identifiers, enhancing the security and flexibility of Datasette instances.",
+    "danishTitle": "New Authentication Plugin for Datasette Enables Bluesky and AT Protocol Sign-In",
+    "danishSummary": "Simon Willison has released datasette-auth-atproto 0.1, a new authentication plugin for the Datasette web framework. This plugin allows users to authenticate with Bluesky accounts or other compatible AT Protocol identifiers, enhancing the security and flexibility of Datasette instances.",
+    "whyItMatters": "By integrating with Bluesky and AT Protocol, this plugin expands the authentication options for Datasette, making it a more versatile tool for developers and organizations looking to enhance user authentication processes.",
+    "enrichedAt": "2026-12-13T03:24:14.045Z",
+    "modelUsed": "qwen2.5:7b"
+  },
+  "https://simonwillison.net/2026/dec/12/datasette-auth-atproto": {
+    "title": "New Authentication Plugin for Datasette Enables Bluesky and AT Protocol Sign-In",
+    "summary": "Simon Willison has released datasette-auth-atproto 0.1, a new authentication plugin for the Datasette web framework. This plugin allows users to authenticate with Bluesky accounts or other compatible AT Protocol identifiers, enhancing the security and flexibility of Datasette instances.",
+    "danishTitle": "New Authentication Plugin for Datasette Enables Bluesky and AT Protocol Sign-In",
+    "danishSummary": "Simon Willison has released datasette-auth-atproto 0.1, a new authentication plugin for the Datasette web framework. This plugin allows users to authenticate with Bluesky accounts or other compatible AT Protocol identifiers, enhancing the security and flexibility of Datasette instances.",
+    "whyItMatters": "By integrating with Bluesky and AT Protocol, this plugin expands the authentication options for Datasette, making it a more versatile tool for developers and organizations looking to enhance user authentication processes.",
+    "enrichedAt": "2026-12-13T03:24:14.045Z",
+    "modelUsed": "qwen2.5:7b"
+  },
+  "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/": {
+    "title": "New Authentication Plugin for Datasette Enables Bluesky and AT Protocol Sign-In",
+    "summary": "Simon Willison has released datasette-auth-atproto 0.1, a new authentication plugin for the Datasette web framework. This plugin allows users to authenticate with Bluesky accounts or other compatible AT Protocol identifiers, enhancing the security and flexibility of Datasette instances.",
+    "danishTitle": "New Authentication Plugin for Datasette Enables Bluesky and AT Protocol Sign-In",
+    "danishSummary": "Simon Willison has released datasette-auth-atproto 0.1, a new authentication plugin for the Datasette web framework. This plugin allows users to authenticate with Bluesky accounts or other compatible AT Protocol identifiers, enhancing the security and flexibility of Datasette instances.",
+    "whyItMatters": "By integrating with Bluesky and AT Protocol, this plugin expands the authentication options for Datasette, making it a more versatile tool for developers and organizations looking to enhance user authentication processes.",
+    "enrichedAt": "2026-12-13T03:24:14.045Z",
+    "modelUsed": "qwen2.5:7b"
   }
 }
