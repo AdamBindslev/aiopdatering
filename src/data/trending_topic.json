@@ -1,38 +1,29 @@
 {
-  "headline": "Open-Source AI Models Challenge Proprietary Systems, Driving Industry Shift",
-  "summary": "A growing number of open-source AI models, such as GPT-6.3 Astra, are demonstrating advanced capabilities, prompting a shift towards more accessible and flexible AI development. This trend is challenging proprietary systems and fostering broader industry adoption.",
-  "whyItMatters": "This shift is democratizing AI development, reducing costs, and accelerating innovation by providing more researchers and developers with advanced AI tools.",
-  "synthesizedAt": "2026-12-13T18:58:42.385Z",
+  "headline": "AI Safety and User Concerns Drive Regulatory and Technological Debates",
+  "summary": "A series of recent surveys and studies highlight widespread user concerns over AI safety and dependence, prompting regulatory bodies and tech companies to address these issues. This trend is driving discussions on AI governance and technological advancements aimed at mitigating risks.",
+  "whyItMatters": "These debates and surveys underscore the need for robust AI regulation and safety measures, impacting the development and deployment of AI technologies.",
+  "synthesizedAt": "2026-12-13T22:05:54.453Z",
   "modelUsed": "qwen2.5:7b",
   "primaryArticle": {
-    "id": "the-decoder-https://the-decoder.com/?p=44085",
-    "title": "GPT-6.3 Astra Demonstrates Rapid Automation in Historical Data Management",
-    "link": "https://the-decoder.com/gpt-6-3-astra-learned-to-run-a-robotic-microfilm-scanner-in-20-minutes/",
-    "sourceName": "The Decoder",
-    "sourceId": "the-decoder",
-    "pubDate": "2026-12-13T14:35:39.000Z",
-    "badgeColor": "slate",
-    "angle": "Official Release"
+    "id": "techcrunch-ai-https://techcrunch.com/?p=3198302",
+    "title": "Claude Users Prioritize AI Safety in Comprehensive User Survey",
+    "link": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+    "sourceName": "TechCrunch – AI",
+    "sourceId": "techcrunch-ai",
+    "pubDate": "2026-12-13T19:33:17.000Z",
+    "badgeColor": "emerald",
+    "angle": "User Survey"
   },
   "supportingStories": [
     {
-      "id": "tech-policy-press-https://techpolicy.press/turf-wars-await-senate-democrats-proposed-joint-committee-on-ai",
-      "title": "Senate Democrats Propose Joint Committee on AI Amidst Expected Political Battles",
-      "link": "https://techpolicy.press/turf-wars-await-senate-democrats-proposed-joint-committee-on-ai",
-      "sourceName": "Tech Policy Press",
-      "sourceId": "tech-policy-press",
-      "pubDate": "2026-12-13T16:46:41.000Z",
-      "badgeColor": "slate"
-    },
-    {
-      "id": "the-decoder-https://the-decoder.com/?p=44097",
-      "title": "Nvidia's Nanolize Utilizes AI Agents to Minimize Codebase Size",
-      "link": "https://the-decoder.com/nvidias-nanolize-uses-ai-agents-to-rebuild-bloated-codebases-from-scratch/",
+      "id": "the-decoder-https://the-decoder.com/?p=44113",
+      "title": "Anthropic Survey Reveals Widespread Concerns Over AI Dependence",
+      "link": "https://the-decoder.com/people-worry-theyll-forget-how-to-think-for-themselves-anthropic-survey-finds/",
       "sourceName": "The Decoder",
       "sourceId": "the-decoder",
-      "pubDate": "2026-12-13T15:08:42.000Z",
+      "pubDate": "2026-12-13T19:15:52.000Z",
       "badgeColor": "slate",
-      "angle": "Technical Deep Dive"
+      "angle": "Public Sentiment"
     },
     {
       "id": "the-zvi-https://thezvi.substack.com/p/risk-rises-for-anthropics-model-7",
@@ -42,17 +33,16 @@
       "sourceId": "the-zvi",
       "pubDate": "2026-12-13T13:31:37.000Z",
       "badgeColor": "emerald",
-      "angle": "Industry Analysis"
+      "angle": "Expert Warning"
     },
     {
-      "id": "the-decoder-https://the-decoder.com/?p=44069",
-      "title": "OpenAI Introduces Persistent Mode for Codex, Streamlining Multistep AI Projects",
-      "link": "https://the-decoder.com/openai-details-codexs-persistent-mode-for-keeping-gpt-6-3-astra-working-without-repeated-prompts/",
-      "sourceName": "The Decoder",
-      "sourceId": "the-decoder",
-      "pubDate": "2026-12-12T18:41:18.000Z",
-      "badgeColor": "slate",
-      "angle": "Hands-on Benchmark"
+      "id": "techcrunch-ai-https://techcrunch.com/?p=3198240",
+      "title": "Former AI Safety Experts Urge Lawmakers to Regulate Frontiers in AI Development",
+      "link": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+      "sourceName": "TechCrunch – AI",
+      "sourceId": "techcrunch-ai",
+      "pubDate": "2026-12-12T18:00:00.000Z",
+      "badgeColor": "emerald"
     }
   ]
 }
