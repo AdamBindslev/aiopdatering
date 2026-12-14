@@ -1,48 +1,39 @@
 {
-  "headline": "AI Safety and User Concerns Drive Regulatory and Technological Debates",
-  "summary": "A series of recent surveys and studies highlight widespread user concerns over AI safety and dependence, prompting regulatory bodies and tech companies to address these issues. This trend is driving discussions on AI governance and technological advancements aimed at mitigating risks.",
-  "whyItMatters": "These debates and surveys underscore the need for robust AI regulation and safety measures, impacting the development and deployment of AI technologies.",
-  "synthesizedAt": "2026-12-13T22:05:54.453Z",
+  "headline": "OpenAI's GPT-6.3 Astra Dominates AI Animation and Modeling",
+  "summary": "GPT-6.3 Astra, OpenAI's latest model, has shown exceptional capabilities in 2D and 3D animation and modeling, outperforming commercial systems. This advancement is driving industry interest and potentially reshaping the landscape for content creation tools.",
+  "whyItMatters": "It highlights the rapid progress in AI-driven creative tools, which could significantly impact content creation industries and democratize access to high-quality animation and modeling capabilities.",
+  "synthesizedAt": "2026-12-14T01:12:19.633Z",
   "modelUsed": "qwen2.5:7b",
   "primaryArticle": {
-    "id": "techcrunch-ai-https://techcrunch.com/?p=3198302",
-    "title": "Claude Users Prioritize AI Safety in Comprehensive User Survey",
-    "link": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
-    "sourceName": "TechCrunch – AI",
-    "sourceId": "techcrunch-ai",
-    "pubDate": "2026-12-13T19:33:17.000Z",
-    "badgeColor": "emerald",
-    "angle": "User Survey"
+    "id": "simon-willison-https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+    "title": "GPT-6.3 Astra Dominates 2D and 3D Animation and Modeling",
+    "link": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+    "sourceName": "Simon Willison",
+    "sourceId": "simon-willison",
+    "pubDate": "2026-12-13T22:16:51.000Z",
+    "badgeColor": "green",
+    "angle": "Official Release"
   },
   "supportingStories": [
     {
-      "id": "the-decoder-https://the-decoder.com/?p=44113",
-      "title": "Anthropic Survey Reveals Widespread Concerns Over AI Dependence",
-      "link": "https://the-decoder.com/people-worry-theyll-forget-how-to-think-for-themselves-anthropic-survey-finds/",
+      "id": "the-decoder-https://the-decoder.com/?p=44085",
+      "title": "GPT-6.3 Astra Demonstrates Rapid Automation in Historical Data Management",
+      "link": "https://the-decoder.com/gpt-6-3-astra-learned-to-run-a-robotic-microfilm-scanner-in-20-minutes/",
       "sourceName": "The Decoder",
       "sourceId": "the-decoder",
-      "pubDate": "2026-12-13T19:15:52.000Z",
+      "pubDate": "2026-12-13T14:35:39.000Z",
       "badgeColor": "slate",
-      "angle": "Public Sentiment"
+      "angle": "Technical Deep Dive"
     },
     {
-      "id": "the-zvi-https://thezvi.substack.com/p/risk-rises-for-anthropics-model-7",
-      "title": "Risk Looms for Anthropic’s Model 7 in High-Stakes AI Misalignment",
-      "link": "https://thezvi.substack.com/p/risk-rises-for-anthropics-model-7",
-      "sourceName": "Don't Worry About the Vase (Zvi)",
-      "sourceId": "the-zvi",
-      "pubDate": "2026-12-13T13:31:37.000Z",
-      "badgeColor": "emerald",
-      "angle": "Expert Warning"
-    },
-    {
-      "id": "techcrunch-ai-https://techcrunch.com/?p=3198240",
-      "title": "Former AI Safety Experts Urge Lawmakers to Regulate Frontiers in AI Development",
-      "link": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
-      "sourceName": "TechCrunch – AI",
-      "sourceId": "techcrunch-ai",
-      "pubDate": "2026-12-12T18:00:00.000Z",
-      "badgeColor": "emerald"
+      "id": "the-decoder-https://the-decoder.com/?p=44069",
+      "title": "OpenAI Introduces Persistent Mode for Codex, Streamlining Multistep AI Projects",
+      "link": "https://the-decoder.com/openai-details-codexs-persistent-mode-for-keeping-gpt-6-3-astra-working-without-repeated-prompts/",
+      "sourceName": "The Decoder",
+      "sourceId": "the-decoder",
+      "pubDate": "2026-12-12T18:41:18.000Z",
+      "badgeColor": "slate",
+      "angle": "Industry Analysis"
     }
   ]
 }
