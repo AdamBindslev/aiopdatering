@@ -1,38 +1,39 @@
 {
-  "headline": "New AI Framework Enables Formal Proof of Statistical Inference",
-  "summary": "A recent paper published on arXiv details a new framework that integrates formal verification techniques with statistical inference, allowing for mechanized proof of statistical models. This advancement could significantly enhance the reliability and transparency of AI-driven decision-making processes.",
-  "whyItMatters": "It addresses a critical gap in AI's ability to provide rigorous proofs, thereby boosting trust and regulatory compliance in AI applications.",
-  "synthesizedAt": "2026-12-14T13:39:23.366Z",
+  "headline": "Open-Source AI Models Drive Industry Innovation and Competition",
+  "summary": "A surge in open-source AI models, such as Kimi K3.1 Pro and Inkling-Small, is driving innovation and competition in the AI industry. These models are being integrated into various applications, from cybersecurity to luxury goods, highlighting the shift towards more accessible and versatile AI technologies.",
+  "whyItMatters": "This trend democratizes AI development and deployment, potentially reducing costs and increasing accessibility for a broader range of businesses and developers.",
+  "synthesizedAt": "2026-12-14T16:47:07.786Z",
   "modelUsed": "qwen2.5:7b",
   "primaryArticle": {
-    "id": "arxiv-ai-oai:arXiv.org:2612.17446v1",
-    "title": "New AI Framework Enables Formal Proof of Statistical Inference",
-    "link": "https://arxiv.org/abs/2612.17446",
-    "sourceName": "arXiv cs.AI (Kunstig Intelligens)",
-    "sourceId": "arxiv-ai",
-    "pubDate": "2026-12-14T05:00:00.000Z",
-    "badgeColor": "zinc",
-    "angle": "Technical Deep Dive"
+    "id": "interconnects-https://www.interconnects.ai/p/latest-open-artifacts-26-new-deepseek",
+    "title": "New AI Models Release Sparks Frontier Advancements",
+    "link": "https://www.interconnects.ai/p/latest-open-artifacts-26-new-deepseek",
+    "sourceName": "Interconnects (Nathan Lambert)",
+    "sourceId": "interconnects",
+    "pubDate": "2026-12-14T13:46:03.000Z",
+    "badgeColor": "indigo",
+    "angle": "Industry Analysis"
   },
   "supportingStories": [
     {
-      "id": "the-decoder-https://the-decoder.com/?p=44122",
-      "title": "Video Game Traps Can Temporarily Hinder Autonomous AI Hackers, but Newer Models Find Ways Around Them",
-      "link": "https://the-decoder.com/video-game-traps-can-delay-autonomous-ai-hackers-though-newer-models-are-already-finding-ways-around-them/",
+      "id": "the-decoder-https://the-decoder.com/?p=44136",
+      "title": "DeepSeek V4.1-Flash-1214 Update Boosts Agent Performance with Parallel Tool Calls",
+      "link": "https://the-decoder.com/deepseeks-v4-1-flash-1214-update-speeds-up-agents-with-parallel-tool-calls-and-expanded-computer-control/",
       "sourceName": "The Decoder",
       "sourceId": "the-decoder",
-      "pubDate": "2026-12-14T11:25:38.000Z",
-      "badgeColor": "slate"
+      "pubDate": "2026-12-14T16:07:19.000Z",
+      "badgeColor": "slate",
+      "angle": "Official Release"
     },
     {
-      "id": "two-minute-papers-yt:video:pcAHBLaR3jY",
-      "title": "DeepMind's AI Breakthrough Advances AI Capabilities Beyond Current Boundaries",
-      "link": "https://www.youtube.com/watch?v=pcAHBLaR3jY",
-      "sourceName": "Two Minute Papers",
-      "sourceId": "two-minute-papers",
-      "pubDate": "2026-12-14T08:23:10.000Z",
-      "badgeColor": "amber",
-      "angle": "Industry Analysis"
+      "id": "the-decoder-https://the-decoder.com/?p=44119",
+      "title": "China's AI Industry Faces Political Constraints as Shanghai's Growth Sparks Scrutiny",
+      "link": "https://the-decoder.com/what-happened-when-shanghais-ai-industry-grew-too-fast-for-the-party-to-keep-up/",
+      "sourceName": "The Decoder",
+      "sourceId": "the-decoder",
+      "pubDate": "2026-12-14T10:25:27.000Z",
+      "badgeColor": "slate",
+      "angle": "Policy Impact"
     }
   ]
 }
