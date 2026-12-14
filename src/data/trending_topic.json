@@ -1,39 +1,48 @@
 {
-  "headline": "Open-Source AI Models Drive Industry Innovation and Competition",
-  "summary": "A surge in open-source AI models, such as Kimi K3.1 Pro and Inkling-Small, is driving innovation and competition in the AI industry. These models are being integrated into various applications, from cybersecurity to luxury goods, highlighting the shift towards more accessible and versatile AI technologies.",
-  "whyItMatters": "This trend democratizes AI development and deployment, potentially reducing costs and increasing accessibility for a broader range of businesses and developers.",
-  "synthesizedAt": "2026-12-14T16:47:07.786Z",
+  "headline": "OpenAI's Skydive Feature Puts Real-Time Code Execution in ChatGPT",
+  "summary": "OpenAI has launched Skydive, a new feature for ChatGPT that allows real-time code execution within the chat interface. This update significantly enhances the platform's capabilities, making it a more versatile tool for developers and users alike.",
+  "whyItMatters": "Skydive broadens the functionality of ChatGPT, making it a more powerful and flexible tool for developers and potentially challenging other AI platforms in the market.",
+  "synthesizedAt": "2026-12-14T19:55:41.310Z",
   "modelUsed": "qwen2.5:7b",
   "primaryArticle": {
-    "id": "interconnects-https://www.interconnects.ai/p/latest-open-artifacts-26-new-deepseek",
-    "title": "New AI Models Release Sparks Frontier Advancements",
-    "link": "https://www.interconnects.ai/p/latest-open-artifacts-26-new-deepseek",
-    "sourceName": "Interconnects (Nathan Lambert)",
-    "sourceId": "interconnects",
-    "pubDate": "2026-12-14T13:46:03.000Z",
-    "badgeColor": "indigo",
-    "angle": "Industry Analysis"
+    "id": "openai-channel-yt:video:suIHOhNhgao",
+    "title": "OpenAI Unveils Skydive: Enhancing ChatGPT with Real-Time Code Execution",
+    "link": "https://www.youtube.com/watch?v=suIHOhNhgao",
+    "sourceName": "OpenAI (YouTube)",
+    "sourceId": "openai-channel",
+    "pubDate": "2026-12-14T19:31:56.000Z",
+    "badgeColor": "emerald",
+    "angle": "Official Release"
   },
   "supportingStories": [
     {
-      "id": "the-decoder-https://the-decoder.com/?p=44136",
-      "title": "DeepSeek V4.1-Flash-1214 Update Boosts Agent Performance with Parallel Tool Calls",
-      "link": "https://the-decoder.com/deepseeks-v4-1-flash-1214-update-speeds-up-agents-with-parallel-tool-calls-and-expanded-computer-control/",
-      "sourceName": "The Decoder",
-      "sourceId": "the-decoder",
-      "pubDate": "2026-12-14T16:07:19.000Z",
-      "badgeColor": "slate",
-      "angle": "Official Release"
+      "id": "openai-https://openai.com/index/norad-tracks-santa-2026",
+      "title": "OpenAI and NORAD Collaborate on Interactive Holiday Activities for Families",
+      "link": "https://openai.com/index/norad-tracks-santa-2026",
+      "sourceName": "OpenAI News",
+      "sourceId": "openai",
+      "pubDate": "2026-12-14T20:00:00.000Z",
+      "badgeColor": "emerald"
     },
     {
-      "id": "the-decoder-https://the-decoder.com/?p=44119",
-      "title": "China's AI Industry Faces Political Constraints as Shanghai's Growth Sparks Scrutiny",
-      "link": "https://the-decoder.com/what-happened-when-shanghais-ai-industry-grew-too-fast-for-the-party-to-keep-up/",
-      "sourceName": "The Decoder",
-      "sourceId": "the-decoder",
-      "pubDate": "2026-12-14T10:25:27.000Z",
-      "badgeColor": "slate",
-      "angle": "Policy Impact"
+      "id": "openai-https://openai.com/index/meet-skydive",
+      "title": "OpenAI Unveils Skydive: Real-Time Interaction Between ChatGPT and Mac",
+      "link": "https://openai.com/index/meet-skydive",
+      "sourceName": "OpenAI News",
+      "sourceId": "openai",
+      "pubDate": "2026-12-14T18:00:00.000Z",
+      "badgeColor": "emerald",
+      "angle": "Technical Deep Dive"
+    },
+    {
+      "id": "the-zvi-https://thezvi.substack.com/p/astra-63-the-system-card",
+      "title": "OpenAI Unveils Astra 6.3: Latest System Card in Its Suite of AI Tools",
+      "link": "https://thezvi.substack.com/p/astra-63-the-system-card",
+      "sourceName": "Don't Worry About the Vase (Zvi)",
+      "sourceId": "the-zvi",
+      "pubDate": "2026-12-14T17:39:31.000Z",
+      "badgeColor": "emerald",
+      "angle": "Industry Analysis"
     }
   ]
 }
