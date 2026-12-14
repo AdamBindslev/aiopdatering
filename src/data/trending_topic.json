@@ -1,28 +1,49 @@
 {
-  "headline": "OpenAI's Skydive Feature Puts Real-Time Code Execution in ChatGPT",
-  "summary": "OpenAI has launched Skydive, a new feature for ChatGPT that allows real-time code execution within the chat interface. This update significantly enhances the platform's capabilities, making it a more versatile tool for developers and users alike.",
-  "whyItMatters": "Skydive broadens the functionality of ChatGPT, making it a more powerful and flexible tool for developers and potentially challenging other AI platforms in the market.",
-  "synthesizedAt": "2026-12-14T19:55:41.310Z",
+  "headline": "OpenAI Skydive Feature Pioneers Real-Time Interaction and Voice Control",
+  "summary": "OpenAI has introduced Skydive, a groundbreaking feature that enables real-time interaction between ChatGPT and Mac devices through voice and text commands, marking a significant advancement in AI integration and user experience.",
+  "whyItMatters": "This feature enhances the usability and accessibility of AI assistants, potentially setting a new standard for how AI interacts with users and devices.",
+  "synthesizedAt": "2026-12-14T23:00:33.811Z",
   "modelUsed": "qwen2.5:7b",
   "primaryArticle": {
-    "id": "openai-channel-yt:video:suIHOhNhgao",
-    "title": "OpenAI Unveils Skydive: Enhancing ChatGPT with Real-Time Code Execution",
-    "link": "https://www.youtube.com/watch?v=suIHOhNhgao",
+    "id": "openai-channel-yt:video:PTuBIC_1tmc",
+    "title": "OpenAI Unveils Skydive in ChatGPT: Voice and Text Integration for Enhanced AI Interaction",
+    "link": "https://www.youtube.com/watch?v=PTuBIC_1tmc",
     "sourceName": "OpenAI (YouTube)",
     "sourceId": "openai-channel",
-    "pubDate": "2026-12-14T19:31:56.000Z",
+    "pubDate": "2026-12-14T19:52:50.000Z",
     "badgeColor": "emerald",
     "angle": "Official Release"
   },
   "supportingStories": [
     {
-      "id": "openai-https://openai.com/index/norad-tracks-santa-2026",
-      "title": "OpenAI and NORAD Collaborate on Interactive Holiday Activities for Families",
-      "link": "https://openai.com/index/norad-tracks-santa-2026",
-      "sourceName": "OpenAI News",
-      "sourceId": "openai",
-      "pubDate": "2026-12-14T20:00:00.000Z",
-      "badgeColor": "emerald"
+      "id": "huggingface-https://huggingface.co/blog/ibm-research/programmatic-inference",
+      "title": "Hugging Face Unveils Programmatic Inference: A New Approach to Compiling Requests into Self-Verifying Programs",
+      "link": "https://huggingface.co/blog/ibm-research/programmatic-inference",
+      "sourceName": "Hugging Face Blog",
+      "sourceId": "huggingface",
+      "pubDate": "2026-12-14T21:49:44.000Z",
+      "badgeColor": "yellow",
+      "angle": "Technical Deep Dive"
+    },
+    {
+      "id": "techcrunch-ai-https://techcrunch.com/?p=3198446",
+      "title": "OpenAI Launches Skydive for High-Speed Voice-Controlled Computing",
+      "link": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+      "sourceName": "TechCrunch – AI",
+      "sourceId": "techcrunch-ai",
+      "pubDate": "2026-12-14T19:38:11.000Z",
+      "badgeColor": "emerald",
+      "angle": "Industry Analysis"
+    },
+    {
+      "id": "openai-channel-yt:video:suIHOhNhgao",
+      "title": "OpenAI Unveils Skydive: Enhancing ChatGPT with Real-Time Code Execution",
+      "link": "https://www.youtube.com/watch?v=suIHOhNhgao",
+      "sourceName": "OpenAI (YouTube)",
+      "sourceId": "openai-channel",
+      "pubDate": "2026-12-14T19:31:56.000Z",
+      "badgeColor": "emerald",
+      "angle": "Hands-on Benchmark"
     },
     {
       "id": "openai-https://openai.com/index/meet-skydive",
@@ -31,18 +52,7 @@
       "sourceName": "OpenAI News",
       "sourceId": "openai",
       "pubDate": "2026-12-14T18:00:00.000Z",
-      "badgeColor": "emerald",
-      "angle": "Technical Deep Dive"
-    },
-    {
-      "id": "the-zvi-https://thezvi.substack.com/p/astra-63-the-system-card",
-      "title": "OpenAI Unveils Astra 6.3: Latest System Card in Its Suite of AI Tools",
-      "link": "https://thezvi.substack.com/p/astra-63-the-system-card",
-      "sourceName": "Don't Worry About the Vase (Zvi)",
-      "sourceId": "the-zvi",
-      "pubDate": "2026-12-14T17:39:31.000Z",
-      "badgeColor": "emerald",
-      "angle": "Industry Analysis"
+      "badgeColor": "emerald"
     }
   ]
 }
