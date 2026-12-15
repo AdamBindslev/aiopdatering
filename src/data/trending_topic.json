@@ -1,49 +1,48 @@
 {
-  "headline": "OpenAI's Skydive Feature Puts Real-Time Interaction at the Forefront",
-  "summary": "OpenAI has launched Skydive, a new feature that allows real-time interaction between AI models and users through voice and text commands, enhancing the capabilities of AI assistants and chatbots. This development is commanding attention as it represents a significant step forward in user engagement and interaction.",
-  "whyItMatters": "Skydive's real-time interaction capabilities could revolutionize how users interact with AI, making it more intuitive and integrated into daily workflows.",
-  "synthesizedAt": "2026-12-15T11:24:08.158Z",
+  "headline": "UK CMA Mandates WhatsApp to Permit Competing AI Agents",
+  "summary": "The UK’s Competition and Markets Authority has mandated that Meta’s WhatsApp platform allow access to competing AI agents, signaling a significant shift towards open AI ecosystems and potentially disrupting the dominance of proprietary platforms.",
+  "whyItMatters": "This ruling could pave the way for greater competition and innovation in AI, potentially reducing barriers to entry for smaller developers and enhancing user choice.",
+  "synthesizedAt": "2026-12-15T14:35:58.377Z",
   "modelUsed": "qwen2.5:7b",
   "primaryArticle": {
-    "id": "openai-channel-yt:video:kqCv05HrLrU",
-    "title": "OpenAI Releases Full Performance of GPT-6.3 Astra Demo: Rachmaninoff’s Andante",
-    "link": "https://www.youtube.com/watch?v=kqCv05HrLrU",
-    "sourceName": "OpenAI (YouTube)",
-    "sourceId": "openai-channel",
-    "pubDate": "2026-12-15T00:13:44.000Z",
+    "id": "techcrunch-ai-https://techcrunch.com/?p=3198726",
+    "title": "UK Competition and Markets Authority Orders WhatsApp to Permit Competing AI Agents",
+    "link": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
+    "sourceName": "TechCrunch – AI",
+    "sourceId": "techcrunch-ai",
+    "pubDate": "2026-12-15T12:41:58.000Z",
     "badgeColor": "emerald",
-    "angle": "Official Release"
+    "angle": "Regulatory Impact"
   },
   "supportingStories": [
     {
-      "id": "the-decoder-https://the-decoder.com/?p=44172",
-      "title": "OpenAI Introduces Skydive for Real-Time Screen Control in ChatGPT",
-      "link": "https://the-decoder.com/openai-launches-skydive-to-let-chatgpt-control-computers-via-live-video/",
-      "sourceName": "The Decoder",
-      "sourceId": "the-decoder",
-      "pubDate": "2026-12-14T20:08:32.000Z",
+      "id": "tech-policy-press-https://techpolicy.press/should-governments-use-ai-to-listen-more-and-engage-people-less",
+      "title": "Tech Policy Press Debates AI Surveillance vs. Citizen Engagement",
+      "link": "https://techpolicy.press/should-governments-use-ai-to-listen-more-and-engage-people-less",
+      "sourceName": "Tech Policy Press",
+      "sourceId": "tech-policy-press",
+      "pubDate": "2026-12-15T12:08:48.000Z",
       "badgeColor": "slate",
-      "angle": "Technical Deep Dive"
-    },
-    {
-      "id": "openai-channel-yt:video:PTuBIC_1tmc",
-      "title": "OpenAI Unveils Skydive in ChatGPT: Voice and Text Integration for Enhanced AI Interaction",
-      "link": "https://www.youtube.com/watch?v=PTuBIC_1tmc",
-      "sourceName": "OpenAI (YouTube)",
-      "sourceId": "openai-channel",
-      "pubDate": "2026-12-14T19:52:50.000Z",
-      "badgeColor": "emerald",
       "angle": "Industry Analysis"
     },
     {
-      "id": "openai-https://openai.com/index/meet-skydive",
-      "title": "OpenAI Unveils Skydive: Real-Time Interaction Between ChatGPT and Mac",
-      "link": "https://openai.com/index/meet-skydive",
-      "sourceName": "OpenAI News",
-      "sourceId": "openai",
-      "pubDate": "2026-12-14T18:00:00.000Z",
-      "badgeColor": "emerald",
-      "angle": "Official Release"
+      "id": "interconnects-https://www.interconnects.ai/p/can-you-trust-hugging-face-downloads",
+      "title": "Local Model Adoption Surges, Sparking Debate on Hugging Face Metrics",
+      "link": "https://www.interconnects.ai/p/can-you-trust-hugging-face-downloads",
+      "sourceName": "Interconnects (Nathan Lambert)",
+      "sourceId": "interconnects",
+      "pubDate": "2026-12-15T12:02:51.000Z",
+      "badgeColor": "indigo",
+      "angle": "Local Model Adoption"
+    },
+    {
+      "id": "the-decoder-https://the-decoder.com/?p=44181",
+      "title": "Developer Receives College Diploma Using AI Agent to Handle Coursework",
+      "link": "https://the-decoder.com/this-developer-got-a-real-college-diploma-while-an-ai-agent-handled-his-coursework-and-exams/",
+      "sourceName": "The Decoder",
+      "sourceId": "the-decoder",
+      "pubDate": "2026-12-15T11:37:14.000Z",
+      "badgeColor": "slate"
     }
   ]
 }
