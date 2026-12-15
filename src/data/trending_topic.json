@@ -1,48 +1,48 @@
 {
-  "headline": "UK CMA Mandates WhatsApp to Permit Competing AI Agents",
-  "summary": "The UK’s Competition and Markets Authority has mandated that Meta’s WhatsApp platform allow access to competing AI agents, signaling a significant shift towards open AI ecosystems and potentially disrupting the dominance of proprietary platforms.",
-  "whyItMatters": "This ruling could pave the way for greater competition and innovation in AI, potentially reducing barriers to entry for smaller developers and enhancing user choice.",
-  "synthesizedAt": "2026-12-15T14:35:58.377Z",
+  "headline": "OpenAI's Astra 6.3 Model Receives Overwhelming Approval, Marking a Strong Return",
+  "summary": "OpenAI's latest Astra 6.3 model has garnered widespread approval, signaling a significant rebound for the company. This model introduces enhanced control mechanisms, addressing concerns over system unpredictability and boosting developer confidence.",
+  "whyItMatters": "This approval underscores the importance of control and predictability in AI models, potentially influencing future development and adoption trends.",
+  "synthesizedAt": "2026-12-15T17:41:35.986Z",
   "modelUsed": "qwen2.5:7b",
   "primaryArticle": {
-    "id": "techcrunch-ai-https://techcrunch.com/?p=3198726",
-    "title": "UK Competition and Markets Authority Orders WhatsApp to Permit Competing AI Agents",
-    "link": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
-    "sourceName": "TechCrunch – AI",
-    "sourceId": "techcrunch-ai",
-    "pubDate": "2026-12-15T12:41:58.000Z",
+    "id": "the-zvi-https://thezvi.substack.com/p/almost-everybody-likes-astra-63",
+    "title": "OpenAI's Astra 6.3 Receives Overwhelming Approval, Marking a Strong Return",
+    "link": "https://thezvi.substack.com/p/almost-everybody-likes-astra-63",
+    "sourceName": "Don't Worry About the Vase (Zvi)",
+    "sourceId": "the-zvi",
+    "pubDate": "2026-12-15T13:54:39.000Z",
     "badgeColor": "emerald",
-    "angle": "Regulatory Impact"
+    "angle": "Official Release"
   },
   "supportingStories": [
     {
-      "id": "tech-policy-press-https://techpolicy.press/should-governments-use-ai-to-listen-more-and-engage-people-less",
-      "title": "Tech Policy Press Debates AI Surveillance vs. Citizen Engagement",
-      "link": "https://techpolicy.press/should-governments-use-ai-to-listen-more-and-engage-people-less",
-      "sourceName": "Tech Policy Press",
-      "sourceId": "tech-policy-press",
-      "pubDate": "2026-12-15T12:08:48.000Z",
-      "badgeColor": "slate",
-      "angle": "Industry Analysis"
+      "id": "techcrunch-ai-https://techcrunch.com/?p=3198486",
+      "title": "Freebuff Secures $15M to Fund Free AI Tools via Ad Revenue",
+      "link": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
+      "sourceName": "TechCrunch – AI",
+      "sourceId": "techcrunch-ai",
+      "pubDate": "2026-12-15T14:00:00.000Z",
+      "badgeColor": "emerald"
     },
     {
-      "id": "interconnects-https://www.interconnects.ai/p/can-you-trust-hugging-face-downloads",
-      "title": "Local Model Adoption Surges, Sparking Debate on Hugging Face Metrics",
-      "link": "https://www.interconnects.ai/p/can-you-trust-hugging-face-downloads",
-      "sourceName": "Interconnects (Nathan Lambert)",
-      "sourceId": "interconnects",
-      "pubDate": "2026-12-15T12:02:51.000Z",
-      "badgeColor": "indigo",
-      "angle": "Local Model Adoption"
-    },
-    {
-      "id": "the-decoder-https://the-decoder.com/?p=44181",
-      "title": "Developer Receives College Diploma Using AI Agent to Handle Coursework",
-      "link": "https://the-decoder.com/this-developer-got-a-real-college-diploma-while-an-ai-agent-handled-his-coursework-and-exams/",
+      "id": "the-decoder-https://the-decoder.com/?p=44205",
+      "title": "Claude Enterprise Introduces Automated Model Router for Chat Handling",
+      "link": "https://the-decoder.com/claude-enterprise-gets-an-automatic-model-router-that-picks-between-haiku-sonnet-and-opus/",
       "sourceName": "The Decoder",
       "sourceId": "the-decoder",
-      "pubDate": "2026-12-15T11:37:14.000Z",
-      "badgeColor": "slate"
+      "pubDate": "2026-12-15T13:13:57.000Z",
+      "badgeColor": "slate",
+      "angle": "Feature Highlight"
+    },
+    {
+      "id": "two-minute-papers-yt:video:OvlxQGTuwow",
+      "title": "OpenAI Releases GPT 6.3 Astra, Introduces Enhanced Control Mechanisms",
+      "link": "https://www.youtube.com/watch?v=OvlxQGTuwow",
+      "sourceName": "Two Minute Papers",
+      "sourceId": "two-minute-papers",
+      "pubDate": "2026-12-15T12:39:27.000Z",
+      "badgeColor": "amber",
+      "angle": "Technical Deep Dive"
     }
   ]
 }
