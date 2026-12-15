@@ -1,28 +1,38 @@
 {
-  "headline": "OpenAI Skydive Feature Pioneers Real-Time Interaction and Voice Control",
-  "summary": "OpenAI has introduced Skydive, a groundbreaking feature that enables real-time interaction between ChatGPT and Mac devices through voice and text commands, marking a significant advancement in AI integration and user experience.",
-  "whyItMatters": "This feature enhances the usability and accessibility of AI assistants, potentially setting a new standard for how AI interacts with users and devices.",
-  "synthesizedAt": "2026-12-14T23:00:33.811Z",
+  "headline": "OpenAI's Skydive Feature Puts Real-Time Code Execution in ChatGPT",
+  "summary": "OpenAI has launched Skydive, a new feature that integrates real-time code execution into ChatGPT, allowing users to interact with the AI through voice and text commands. This update marks a significant step in enhancing the conversational AI experience and opens new possibilities for interactive development.",
+  "whyItMatters": "Skydive expands the capabilities of ChatGPT, enabling more dynamic and interactive user experiences, which could drive broader adoption and innovation in AI-driven applications.",
+  "synthesizedAt": "2026-12-15T02:05:07.917Z",
   "modelUsed": "qwen2.5:7b",
   "primaryArticle": {
-    "id": "openai-channel-yt:video:PTuBIC_1tmc",
-    "title": "OpenAI Unveils Skydive in ChatGPT: Voice and Text Integration for Enhanced AI Interaction",
-    "link": "https://www.youtube.com/watch?v=PTuBIC_1tmc",
+    "id": "openai-channel-yt:video:suIHOhNhgao",
+    "title": "OpenAI Unveils Skydive: Enhancing ChatGPT with Real-Time Code Execution",
+    "link": "https://www.youtube.com/watch?v=suIHOhNhgao",
     "sourceName": "OpenAI (YouTube)",
     "sourceId": "openai-channel",
-    "pubDate": "2026-12-14T19:52:50.000Z",
+    "pubDate": "2026-12-14T19:31:56.000Z",
     "badgeColor": "emerald",
     "angle": "Official Release"
   },
   "supportingStories": [
     {
-      "id": "huggingface-https://huggingface.co/blog/ibm-research/programmatic-inference",
-      "title": "Hugging Face Unveils Programmatic Inference: A New Approach to Compiling Requests into Self-Verifying Programs",
-      "link": "https://huggingface.co/blog/ibm-research/programmatic-inference",
-      "sourceName": "Hugging Face Blog",
-      "sourceId": "huggingface",
-      "pubDate": "2026-12-14T21:49:44.000Z",
-      "badgeColor": "yellow",
+      "id": "the-decoder-https://the-decoder.com/?p=44172",
+      "title": "OpenAI Introduces Skydive for Real-Time Screen Control in ChatGPT",
+      "link": "https://the-decoder.com/openai-launches-skydive-to-let-chatgpt-control-computers-via-live-video/",
+      "sourceName": "The Decoder",
+      "sourceId": "the-decoder",
+      "pubDate": "2026-12-14T20:08:32.000Z",
+      "badgeColor": "slate",
+      "angle": "Technical Deep Dive"
+    },
+    {
+      "id": "openai-channel-yt:video:PTuBIC_1tmc",
+      "title": "OpenAI Unveils Skydive in ChatGPT: Voice and Text Integration for Enhanced AI Interaction",
+      "link": "https://www.youtube.com/watch?v=PTuBIC_1tmc",
+      "sourceName": "OpenAI (YouTube)",
+      "sourceId": "openai-channel",
+      "pubDate": "2026-12-14T19:52:50.000Z",
+      "badgeColor": "emerald",
       "angle": "Technical Deep Dive"
     },
     {
@@ -32,18 +42,7 @@
       "sourceName": "TechCrunch – AI",
       "sourceId": "techcrunch-ai",
       "pubDate": "2026-12-14T19:38:11.000Z",
-      "badgeColor": "emerald",
-      "angle": "Industry Analysis"
-    },
-    {
-      "id": "openai-channel-yt:video:suIHOhNhgao",
-      "title": "OpenAI Unveils Skydive: Enhancing ChatGPT with Real-Time Code Execution",
-      "link": "https://www.youtube.com/watch?v=suIHOhNhgao",
-      "sourceName": "OpenAI (YouTube)",
-      "sourceId": "openai-channel",
-      "pubDate": "2026-12-14T19:31:56.000Z",
-      "badgeColor": "emerald",
-      "angle": "Hands-on Benchmark"
+      "badgeColor": "emerald"
     },
     {
       "id": "openai-https://openai.com/index/meet-skydive",
@@ -52,7 +51,8 @@
       "sourceName": "OpenAI News",
       "sourceId": "openai",
       "pubDate": "2026-12-14T18:00:00.000Z",
-      "badgeColor": "emerald"
+      "badgeColor": "emerald",
+      "angle": "Industry Analysis"
     }
   ]
 }
