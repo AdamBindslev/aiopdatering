@@ -1,48 +1,58 @@
 {
-  "headline": "OpenAI's Astra 6.3 Model Receives Overwhelming Approval, Marking a Strong Return",
-  "summary": "OpenAI's latest Astra 6.3 model has garnered widespread approval, signaling a significant rebound for the company. This model introduces enhanced control mechanisms, addressing concerns over system unpredictability and boosting developer confidence.",
-  "whyItMatters": "This approval underscores the importance of control and predictability in AI models, potentially influencing future development and adoption trends.",
-  "synthesizedAt": "2026-12-15T17:41:35.986Z",
+  "headline": "OpenAI's ChatGPT Dominates Enterprise Collaboration and Automation",
+  "summary": "OpenAI's ChatGPT continues to expand its capabilities, integrating seamlessly into various enterprise workflows and enhancing team collaboration through automation. This trend is driving significant industry attention as companies seek to streamline productivity and efficiency.",
+  "whyItMatters": "It underscores the growing importance of AI in enterprise environments and highlights OpenAI's leadership in developing versatile, user-friendly AI tools.",
+  "synthesizedAt": "2026-12-15T20:49:24.686Z",
   "modelUsed": "qwen2.5:7b",
   "primaryArticle": {
-    "id": "the-zvi-https://thezvi.substack.com/p/almost-everybody-likes-astra-63",
-    "title": "OpenAI's Astra 6.3 Receives Overwhelming Approval, Marking a Strong Return",
-    "link": "https://thezvi.substack.com/p/almost-everybody-likes-astra-63",
-    "sourceName": "Don't Worry About the Vase (Zvi)",
-    "sourceId": "the-zvi",
-    "pubDate": "2026-12-15T13:54:39.000Z",
+    "id": "openai-channel-yt:video:F0Dq9X8X9TY",
+    "title": "OpenAI Launches Personalization Feature for ChatGPT to Mimic User Writing Style",
+    "link": "https://www.youtube.com/watch?v=F0Dq9X8X9TY",
+    "sourceName": "OpenAI (YouTube)",
+    "sourceId": "openai-channel",
+    "pubDate": "2026-12-15T18:00:41.000Z",
     "badgeColor": "emerald",
-    "angle": "Official Release"
+    "angle": "Personalization Feature"
   },
   "supportingStories": [
     {
-      "id": "techcrunch-ai-https://techcrunch.com/?p=3198486",
-      "title": "Freebuff Secures $15M to Fund Free AI Tools via Ad Revenue",
-      "link": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
-      "sourceName": "TechCrunch – AI",
-      "sourceId": "techcrunch-ai",
-      "pubDate": "2026-12-15T14:00:00.000Z",
+      "id": "openai-channel-yt:video:K2RBo4Sety4",
+      "title": "ChatGPT Enhances Team Collaboration with Integrated Workflows",
+      "link": "https://www.youtube.com/watch?v=K2RBo4Sety4",
+      "sourceName": "OpenAI (YouTube)",
+      "sourceId": "openai-channel",
+      "pubDate": "2026-12-15T18:00:41.000Z",
+      "badgeColor": "emerald",
+      "angle": "Collaboration Feature"
+    },
+    {
+      "id": "openai-channel-yt:video:UyZe41IiQzU",
+      "title": "OpenAI Launches ChatGPT Integration for Routine Task Automation",
+      "link": "https://www.youtube.com/watch?v=UyZe41IiQzU",
+      "sourceName": "OpenAI (YouTube)",
+      "sourceId": "openai-channel",
+      "pubDate": "2026-12-15T18:00:41.000Z",
+      "badgeColor": "emerald",
+      "angle": "Routine Task Automation"
+    },
+    {
+      "id": "openai-channel-yt:video:liKb8Gef6F0",
+      "title": "OpenAI Demonstrates Enhanced ChatGPT Integration for Streamlined Workflows",
+      "link": "https://www.youtube.com/watch?v=liKb8Gef6F0",
+      "sourceName": "OpenAI (YouTube)",
+      "sourceId": "openai-channel",
+      "pubDate": "2026-12-15T18:00:41.000Z",
+      "badgeColor": "emerald",
+      "angle": "Enhanced Integration"
+    },
+    {
+      "id": "openai-channel-yt:video:o4oo7AF8Jzc",
+      "title": "OpenAI Unveils Team Collaboration Feature for ChatGPT",
+      "link": "https://www.youtube.com/watch?v=o4oo7AF8Jzc",
+      "sourceName": "OpenAI (YouTube)",
+      "sourceId": "openai-channel",
+      "pubDate": "2026-12-15T18:00:41.000Z",
       "badgeColor": "emerald"
-    },
-    {
-      "id": "the-decoder-https://the-decoder.com/?p=44205",
-      "title": "Claude Enterprise Introduces Automated Model Router for Chat Handling",
-      "link": "https://the-decoder.com/claude-enterprise-gets-an-automatic-model-router-that-picks-between-haiku-sonnet-and-opus/",
-      "sourceName": "The Decoder",
-      "sourceId": "the-decoder",
-      "pubDate": "2026-12-15T13:13:57.000Z",
-      "badgeColor": "slate",
-      "angle": "Feature Highlight"
-    },
-    {
-      "id": "two-minute-papers-yt:video:OvlxQGTuwow",
-      "title": "OpenAI Releases GPT 6.3 Astra, Introduces Enhanced Control Mechanisms",
-      "link": "https://www.youtube.com/watch?v=OvlxQGTuwow",
-      "sourceName": "Two Minute Papers",
-      "sourceId": "two-minute-papers",
-      "pubDate": "2026-12-15T12:39:27.000Z",
-      "badgeColor": "amber",
-      "angle": "Technical Deep Dive"
     }
   ]
 }
