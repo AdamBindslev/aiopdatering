@@ -1,58 +1,48 @@
 {
-  "headline": "OpenAI's ChatGPT Dominates Enterprise Collaboration and Automation",
-  "summary": "OpenAI's ChatGPT continues to expand its capabilities, integrating seamlessly into various enterprise workflows and enhancing team collaboration through automation. This trend is driving significant industry attention as companies seek to streamline productivity and efficiency.",
-  "whyItMatters": "It underscores the growing importance of AI in enterprise environments and highlights OpenAI's leadership in developing versatile, user-friendly AI tools.",
-  "synthesizedAt": "2026-12-15T20:49:24.686Z",
+  "headline": "Nvidia's Open-Weight Decision Model Challenges Proprietary AI Ecosystem",
+  "summary": "Nvidia has released its first open-weight decision model, entering the AI model market and potentially disrupting the closed-API ecosystem. This move is seen as a significant shift towards greater openness and competition in AI model deployment.",
+  "whyItMatters": "It broadens access to advanced AI models and could reduce the dominance of proprietary platforms, fostering a more competitive and open AI market.",
+  "synthesizedAt": "2026-12-15T23:52:32.487Z",
   "modelUsed": "qwen2.5:7b",
   "primaryArticle": {
-    "id": "openai-channel-yt:video:F0Dq9X8X9TY",
-    "title": "OpenAI Launches Personalization Feature for ChatGPT to Mimic User Writing Style",
-    "link": "https://www.youtube.com/watch?v=F0Dq9X8X9TY",
-    "sourceName": "OpenAI (YouTube)",
-    "sourceId": "openai-channel",
-    "pubDate": "2026-12-15T18:00:41.000Z",
+    "id": "techcrunch-ai-https://techcrunch.com/?p=3199070",
+    "title": "Nvidia Unveils First Open-Weight Decision Model, Enters AI Model Market",
+    "link": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
+    "sourceName": "TechCrunch – AI",
+    "sourceId": "techcrunch-ai",
+    "pubDate": "2026-12-15T21:34:10.000Z",
     "badgeColor": "emerald",
-    "angle": "Personalization Feature"
+    "angle": "Official Release"
   },
   "supportingStories": [
     {
-      "id": "openai-channel-yt:video:K2RBo4Sety4",
-      "title": "ChatGPT Enhances Team Collaboration with Integrated Workflows",
-      "link": "https://www.youtube.com/watch?v=K2RBo4Sety4",
-      "sourceName": "OpenAI (YouTube)",
-      "sourceId": "openai-channel",
-      "pubDate": "2026-12-15T18:00:41.000Z",
+      "id": "techcrunch-ai-https://techcrunch.com/?p=3199338",
+      "title": "Allstate Acknowledges AI-Driven Cyberattack Behind Major Tech Outage",
+      "link": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
+      "sourceName": "TechCrunch – AI",
+      "sourceId": "techcrunch-ai",
+      "pubDate": "2026-12-15T23:48:41.000Z",
       "badgeColor": "emerald",
-      "angle": "Collaboration Feature"
+      "angle": "Industry Analysis"
     },
     {
-      "id": "openai-channel-yt:video:UyZe41IiQzU",
-      "title": "OpenAI Launches ChatGPT Integration for Routine Task Automation",
-      "link": "https://www.youtube.com/watch?v=UyZe41IiQzU",
-      "sourceName": "OpenAI (YouTube)",
-      "sourceId": "openai-channel",
-      "pubDate": "2026-12-15T18:00:41.000Z",
-      "badgeColor": "emerald",
-      "angle": "Routine Task Automation"
+      "id": "dwarkesh-podcast-yt:video:07CPHWmm988",
+      "title": "AI Labs Announce Policy to Withhold Best Models, Impacting Innovation and Accessibility",
+      "link": "https://www.youtube.com/shorts/07CPHWmm988",
+      "sourceName": "Dwarkesh Podcast",
+      "sourceId": "dwarkesh-podcast",
+      "pubDate": "2026-12-15T20:15:11.000Z",
+      "badgeColor": "indigo",
+      "angle": "Policy Impact"
     },
     {
-      "id": "openai-channel-yt:video:liKb8Gef6F0",
-      "title": "OpenAI Demonstrates Enhanced ChatGPT Integration for Streamlined Workflows",
-      "link": "https://www.youtube.com/watch?v=liKb8Gef6F0",
-      "sourceName": "OpenAI (YouTube)",
-      "sourceId": "openai-channel",
-      "pubDate": "2026-12-15T18:00:41.000Z",
-      "badgeColor": "emerald",
-      "angle": "Enhanced Integration"
-    },
-    {
-      "id": "openai-channel-yt:video:o4oo7AF8Jzc",
-      "title": "OpenAI Unveils Team Collaboration Feature for ChatGPT",
-      "link": "https://www.youtube.com/watch?v=o4oo7AF8Jzc",
-      "sourceName": "OpenAI (YouTube)",
-      "sourceId": "openai-channel",
-      "pubDate": "2026-12-15T18:00:41.000Z",
-      "badgeColor": "emerald"
+      "id": "weights-and-biases-yt:video:69tnQQHcfHo",
+      "title": "Fully Connected 2026 Emphasizes Openness and Continuous Improvement in AI Ecosystem",
+      "link": "https://www.youtube.com/shorts/69tnQQHcfHo",
+      "sourceName": "Weights & Biases",
+      "sourceId": "weights-and-biases",
+      "pubDate": "2026-12-15T20:00:39.000Z",
+      "badgeColor": "yellow"
     }
   ]
 }
