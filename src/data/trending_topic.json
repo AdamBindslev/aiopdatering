@@ -1,8 +1,8 @@
 {
-  "headline": "Nvidia's Open-Weight Decision Model Challenges Closed-Proprietary Ecosystems",
-  "summary": "Nvidia has entered the decision model market with its first open-weight model, GPT-6.3, signaling a shift towards more accessible and flexible AI tools. This move is challenging the dominance of closed-platform models and could accelerate the adoption of AI in various industries.",
-  "whyItMatters": "It broadens access to advanced AI models and reduces developer dependence on proprietary platforms, fostering innovation and competition.",
-  "synthesizedAt": "2026-12-16T06:05:38.066Z",
+  "headline": "NVIDIA's Open-Weight Decision Model Challenges Proprietary AI Ecosystems",
+  "summary": "NVIDIA has entered the decision model market with its first open-weight model, signaling a shift towards more accessible and competitive AI solutions. This move is gaining significant traction and prompting discussions about the future of proprietary AI platforms.",
+  "whyItMatters": "It opens up the decision model market to a broader audience, potentially reducing the dominance of closed systems and fostering more innovation and competition.",
+  "synthesizedAt": "2026-12-16T09:11:54.252Z",
   "modelUsed": "qwen2.5:7b",
   "primaryArticle": {
     "id": "techcrunch-ai-https://techcrunch.com/?p=3199070",
@@ -12,37 +12,27 @@
     "sourceId": "techcrunch-ai",
     "pubDate": "2026-12-15T21:34:10.000Z",
     "badgeColor": "emerald",
-    "angle": "Official Launch"
+    "angle": "Official Release"
   },
   "supportingStories": [
     {
-      "id": "epoch-ai-CBMiTkFVX3lxTE13VEdKV3JXWkROdkM2dS1aZWhfcEFaTm1LdGtKUDluLVJHTG9EM3NrRjVSQTFyX3BXRUlsR2t4Nmg4RU1ITDRPYm8tc0J3Zw",
-      "title": "Epoch AI Unveils GPT-6.3 Astra: Next-Generation Language Model",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE13VEdKV3JXWkROdkM2dS1aZWhfcEFaTm1LdGtKUDluLVJHTG9EM3NrRjVSQTFyX3BXRUlsR2t4Nmg4RU1ITDRPYm8tc0J3Zw?oc=5",
-      "sourceName": "Epoch AI",
-      "sourceId": "epoch-ai",
-      "pubDate": "2026-12-15T22:10:00.000Z",
-      "badgeColor": "violet",
+      "id": "nvidia-developer-yt:video:qMktwtU6QeQ",
+      "title": "NVIDIA Celebrates Year of Open Source AI with Technical Demo",
+      "link": "https://www.youtube.com/watch?v=qMktwtU6QeQ",
+      "sourceName": "NVIDIA Developer",
+      "sourceId": "nvidia-developer",
+      "pubDate": "2026-12-16T07:07:45.000Z",
+      "badgeColor": "green"
+    },
+    {
+      "id": "weights-and-biases-yt:video:69tnQQHcfHo",
+      "title": "Fully Connected 2026 Emphasizes Openness and Continuous Improvement in AI Ecosystem",
+      "link": "https://www.youtube.com/shorts/69tnQQHcfHo",
+      "sourceName": "Weights & Biases",
+      "sourceId": "weights-and-biases",
+      "pubDate": "2026-12-15T20:00:39.000Z",
+      "badgeColor": "yellow",
       "angle": "Industry Analysis"
-    },
-    {
-      "id": "latent-space-urn:latent-space:post:post_f58d054c-a12a-475e-bd66-05e99bd712af",
-      "title": "GPT-6.3 Demonstrates Breakthrough Speed and Efficiency in Document Processing",
-      "link": "https://latent.space/p/ainews-template-substack-style-bd107cc9b44bc123/",
-      "sourceName": "Latent Space (Swyx & Alessio)",
-      "sourceId": "latent-space",
-      "pubDate": "2026-12-16T05:10:37.000Z",
-      "badgeColor": "pink"
-    },
-    {
-      "id": "techcrunch-ai-https://techcrunch.com/?p=3199281",
-      "title": "Goodfire, OpenAI’s Safety Auditor, Raises $200M at $2.1B Valuation",
-      "link": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
-      "sourceName": "TechCrunch – AI",
-      "sourceId": "techcrunch-ai",
-      "pubDate": "2026-12-15T23:35:00.000Z",
-      "badgeColor": "emerald",
-      "angle": "Market Impact"
     }
   ]
 }
