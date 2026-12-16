@@ -1,49 +1,58 @@
 {
-  "headline": "Deutsche Telekom Integrates OpenAI Models for Real-Time Translation in Telecommunications Network",
-  "summary": "Deutsche Telekom is deploying OpenAI's language models to facilitate real-time translation during phone calls, breaking down language barriers and enhancing global communication. This initiative is gaining significant attention as it showcases the practical applications of AI in everyday communication.",
-  "whyItMatters": "It highlights the increasing integration of AI in telecommunications, potentially revolutionizing how people communicate across languages and driving innovation in real-time translation technologies.",
-  "synthesizedAt": "2026-12-16T15:27:41.945Z",
+  "headline": "Open-Source AI Models Challenge Proprietary Systems, Driving Industry Shift",
+  "summary": "A surge in open-source AI models is demonstrating competitive reasoning capabilities, prompting major tech companies to adapt their strategies. This shift is opening up advanced AI technologies to a broader developer base and potentially disrupting the market dynamics of closed APIs.",
+  "whyItMatters": "It democratizes access to advanced AI capabilities, fostering innovation and competition, while putting pressure on proprietary systems to become more open and accessible.",
+  "synthesizedAt": "2026-12-16T18:35:19.818Z",
   "modelUsed": "qwen2.5:7b",
   "primaryArticle": {
-    "id": "openai-channel-yt:video:dh-zHx-YEYU",
-    "title": "Deutsche Telekom Utilizes OpenAI Models to Facilitate Cross-Language Communication",
-    "link": "https://www.youtube.com/watch?v=dh-zHx-YEYU",
-    "sourceName": "OpenAI (YouTube)",
-    "sourceId": "openai-channel",
-    "pubDate": "2026-12-16T09:30:28.000Z",
+    "id": "techcrunch-ai-https://techcrunch.com/?p=3199710",
+    "title": "Cognition Acquires Zellic, Expands Cybersecurity Portfolio with Second Deal in Months",
+    "link": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
+    "sourceName": "TechCrunch – AI",
+    "sourceId": "techcrunch-ai",
+    "pubDate": "2026-12-16T18:00:00.000Z",
     "badgeColor": "emerald",
-    "angle": "Real-World Application"
+    "angle": "Industry Analysis"
   },
   "supportingStories": [
     {
-      "id": "openai-channel-yt:video:8wvDmeVVdVY",
-      "title": "Deutsche Telekom and OpenAI Partner to Enhance Real-Time Translation for Natural Conversations",
-      "link": "https://www.youtube.com/watch?v=8wvDmeVVdVY",
-      "sourceName": "OpenAI (YouTube)",
-      "sourceId": "openai-channel",
-      "pubDate": "2026-12-16T09:30:27.000Z",
+      "id": "nvidia-https://developer.nvidia.com/blog/?p=126603",
+      "title": "NVIDIA Enhances Security of Agentic Artifact Distribution with Verifiable OCI-Packaged Skills",
+      "link": "https://developer.nvidia.com/blog/making-agentic-artifact-distribution-more-secure-with-verifiable-oci-packaged-skills/",
+      "sourceName": "NVIDIA Technical Blog",
+      "sourceId": "nvidia",
+      "pubDate": "2026-12-16T17:00:00.000Z",
       "badgeColor": "emerald",
-      "angle": "Collaborative Partnership"
+      "angle": "Technical Deep Dive"
     },
     {
-      "id": "openai-channel-yt:video:AcJdHN6pkE8",
-      "title": "Deutsche Telekom Integrates OpenAI Models for Real-Time Translation in Phone Calls",
-      "link": "https://www.youtube.com/watch?v=AcJdHN6pkE8",
-      "sourceName": "OpenAI (YouTube)",
-      "sourceId": "openai-channel",
-      "pubDate": "2026-12-16T09:30:25.000Z",
-      "badgeColor": "emerald",
-      "angle": "Cross-Language Communication"
+      "id": "nvidia-developer-yt:video:EHSLMCwBDks",
+      "title": "NVIDIA's Nebius Offers Practical Tokenomics Solutions for Model Quality and Inference Costs",
+      "link": "https://www.youtube.com/watch?v=EHSLMCwBDks",
+      "sourceName": "NVIDIA Developer",
+      "sourceId": "nvidia-developer",
+      "pubDate": "2026-12-16T16:08:53.000Z",
+      "badgeColor": "green",
+      "angle": "Official Release"
     },
     {
-      "id": "openai-channel-yt:video:M3dDhUOHmF4",
-      "title": "Deutsche Telekom Integrates OpenAI Models for Real-Time Translation in Telecommunications Network",
-      "link": "https://www.youtube.com/watch?v=M3dDhUOHmF4",
-      "sourceName": "OpenAI (YouTube)",
-      "sourceId": "openai-channel",
-      "pubDate": "2026-12-16T09:30:11.000Z",
-      "badgeColor": "emerald",
-      "angle": "Telecommunications Network"
+      "id": "deepmind-https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+      "title": "Google DeepMind Unveils Gemini Titanium for Enhanced Cyber Defense",
+      "link": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+      "sourceName": "Google DeepMind",
+      "sourceId": "deepmind",
+      "pubDate": "2026-12-16T16:00:35.000Z",
+      "badgeColor": "cyan",
+      "angle": "Official Release"
+    },
+    {
+      "id": "google-ai-https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "title": "Google Unveils Gemini Titanium for Advanced Cyber Defense",
+      "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "sourceName": "Google News AI",
+      "sourceId": "google-ai",
+      "pubDate": "2026-12-16T16:00:00.000Z",
+      "badgeColor": "cyan"
     }
   ]
 }
