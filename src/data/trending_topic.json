@@ -1,8 +1,8 @@
 {
-  "headline": "Nvidia's Open-Weight Decision Model Challenges Proprietary AI Ecosystem",
-  "summary": "Nvidia has released its first open-weight decision model, entering the AI model market and potentially disrupting the closed-API ecosystem. This move is seen as a significant shift towards greater openness and competition in AI model deployment.",
-  "whyItMatters": "It broadens access to advanced AI models and could reduce the dominance of proprietary platforms, fostering a more competitive and open AI market.",
-  "synthesizedAt": "2026-12-15T23:52:32.487Z",
+  "headline": "Nvidia Enters Open-Weight Decision Model Market, Shaking Up AI Model Ecosystem",
+  "summary": "Nvidia has released its first open-weight decision model, entering a market previously dominated by proprietary models. This move is challenging existing closed-API pricing models and potentially broadening access to advanced AI capabilities.",
+  "whyItMatters": "It signals a shift towards more open and accessible AI models, reducing developer dependence on proprietary platforms and potentially lowering barriers to entry for new players.",
+  "synthesizedAt": "2026-12-16T03:01:19.284Z",
   "modelUsed": "qwen2.5:7b",
   "primaryArticle": {
     "id": "techcrunch-ai-https://techcrunch.com/?p=3199070",
@@ -12,37 +12,28 @@
     "sourceId": "techcrunch-ai",
     "pubDate": "2026-12-15T21:34:10.000Z",
     "badgeColor": "emerald",
-    "angle": "Official Release"
+    "angle": "Official Launch"
   },
   "supportingStories": [
     {
-      "id": "techcrunch-ai-https://techcrunch.com/?p=3199338",
-      "title": "Allstate Acknowledges AI-Driven Cyberattack Behind Major Tech Outage",
-      "link": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
-      "sourceName": "TechCrunch – AI",
-      "sourceId": "techcrunch-ai",
-      "pubDate": "2026-12-15T23:48:41.000Z",
-      "badgeColor": "emerald",
+      "id": "epoch-ai-CBMiTkFVX3lxTE13VEdKV3JXWkROdkM2dS1aZWhfcEFaTm1LdGtKUDluLVJHTG9EM3NrRjVSQTFyX3BXRUlsR2t4Nmg4RU1ITDRPYm8tc0J3Zw",
+      "title": "Epoch AI Unveils GPT-6.3 Astra: Next-Generation Language Model",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE13VEdKV3JXWkROdkM2dS1aZWhfcEFaTm1LdGtKUDluLVJHTG9EM3NrRjVSQTFyX3BXRUlsR2t4Nmg4RU1ITDRPYm8tc0J3Zw?oc=5",
+      "sourceName": "Epoch AI",
+      "sourceId": "epoch-ai",
+      "pubDate": "2026-12-15T22:10:00.000Z",
+      "badgeColor": "violet",
+      "angle": "Technical Deep Dive"
+    },
+    {
+      "id": "the-decoder-https://the-decoder.com/?p=44242",
+      "title": "Anthropic Rebuffs UK Parliament's Request for Unredacted AI Safety Report",
+      "link": "https://the-decoder.com/anthropic-rejects-uk-parliaments-second-request-for-unredacted-ai-safety-report/",
+      "sourceName": "The Decoder",
+      "sourceId": "the-decoder",
+      "pubDate": "2026-12-15T19:56:35.000Z",
+      "badgeColor": "slate",
       "angle": "Industry Analysis"
-    },
-    {
-      "id": "dwarkesh-podcast-yt:video:07CPHWmm988",
-      "title": "AI Labs Announce Policy to Withhold Best Models, Impacting Innovation and Accessibility",
-      "link": "https://www.youtube.com/shorts/07CPHWmm988",
-      "sourceName": "Dwarkesh Podcast",
-      "sourceId": "dwarkesh-podcast",
-      "pubDate": "2026-12-15T20:15:11.000Z",
-      "badgeColor": "indigo",
-      "angle": "Policy Impact"
-    },
-    {
-      "id": "weights-and-biases-yt:video:69tnQQHcfHo",
-      "title": "Fully Connected 2026 Emphasizes Openness and Continuous Improvement in AI Ecosystem",
-      "link": "https://www.youtube.com/shorts/69tnQQHcfHo",
-      "sourceName": "Weights & Biases",
-      "sourceId": "weights-and-biases",
-      "pubDate": "2026-12-15T20:00:39.000Z",
-      "badgeColor": "yellow"
     }
   ]
 }
