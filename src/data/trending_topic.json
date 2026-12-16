@@ -1,8 +1,8 @@
 {
-  "headline": "Nvidia Enters Open-Weight Decision Model Market, Shaking Up AI Model Ecosystem",
-  "summary": "Nvidia has released its first open-weight decision model, entering a market previously dominated by proprietary models. This move is challenging existing closed-API pricing models and potentially broadening access to advanced AI capabilities.",
-  "whyItMatters": "It signals a shift towards more open and accessible AI models, reducing developer dependence on proprietary platforms and potentially lowering barriers to entry for new players.",
-  "synthesizedAt": "2026-12-16T03:01:19.284Z",
+  "headline": "Nvidia's Open-Weight Decision Model Challenges Closed-Proprietary Ecosystems",
+  "summary": "Nvidia has entered the decision model market with its first open-weight model, GPT-6.3, signaling a shift towards more accessible and flexible AI tools. This move is challenging the dominance of closed-platform models and could accelerate the adoption of AI in various industries.",
+  "whyItMatters": "It broadens access to advanced AI models and reduces developer dependence on proprietary platforms, fostering innovation and competition.",
+  "synthesizedAt": "2026-12-16T06:05:38.066Z",
   "modelUsed": "qwen2.5:7b",
   "primaryArticle": {
     "id": "techcrunch-ai-https://techcrunch.com/?p=3199070",
@@ -23,17 +23,26 @@
       "sourceId": "epoch-ai",
       "pubDate": "2026-12-15T22:10:00.000Z",
       "badgeColor": "violet",
-      "angle": "Technical Deep Dive"
+      "angle": "Industry Analysis"
     },
     {
-      "id": "the-decoder-https://the-decoder.com/?p=44242",
-      "title": "Anthropic Rebuffs UK Parliament's Request for Unredacted AI Safety Report",
-      "link": "https://the-decoder.com/anthropic-rejects-uk-parliaments-second-request-for-unredacted-ai-safety-report/",
-      "sourceName": "The Decoder",
-      "sourceId": "the-decoder",
-      "pubDate": "2026-12-15T19:56:35.000Z",
-      "badgeColor": "slate",
-      "angle": "Industry Analysis"
+      "id": "latent-space-urn:latent-space:post:post_f58d054c-a12a-475e-bd66-05e99bd712af",
+      "title": "GPT-6.3 Demonstrates Breakthrough Speed and Efficiency in Document Processing",
+      "link": "https://latent.space/p/ainews-template-substack-style-bd107cc9b44bc123/",
+      "sourceName": "Latent Space (Swyx & Alessio)",
+      "sourceId": "latent-space",
+      "pubDate": "2026-12-16T05:10:37.000Z",
+      "badgeColor": "pink"
+    },
+    {
+      "id": "techcrunch-ai-https://techcrunch.com/?p=3199281",
+      "title": "Goodfire, OpenAI’s Safety Auditor, Raises $200M at $2.1B Valuation",
+      "link": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+      "sourceName": "TechCrunch – AI",
+      "sourceId": "techcrunch-ai",
+      "pubDate": "2026-12-15T23:35:00.000Z",
+      "badgeColor": "emerald",
+      "angle": "Market Impact"
     }
   ]
 }
