@@ -1,37 +1,48 @@
 {
-  "headline": "NVIDIA's Open-Weight Decision Model Challenges Proprietary AI Ecosystems",
-  "summary": "NVIDIA has entered the decision model market with its first open-weight model, signaling a shift towards more accessible and competitive AI solutions. This move is gaining significant traction and prompting discussions about the future of proprietary AI platforms.",
-  "whyItMatters": "It opens up the decision model market to a broader audience, potentially reducing the dominance of closed systems and fostering more innovation and competition.",
-  "synthesizedAt": "2026-12-16T09:11:54.252Z",
+  "headline": "ChatGPT and Claude Fail Data Deletion Requests, Sparking Privacy Concerns",
+  "summary": "A study using the MemCtrl benchmark has revealed that both ChatGPT and Claude frequently fail to comply with data deletion requests, raising significant privacy concerns and highlighting the need for improved data handling practices in AI models.",
+  "whyItMatters": "This issue underscores the critical importance of robust data management and privacy protections in AI systems, potentially impacting user trust and regulatory compliance.",
+  "synthesizedAt": "2026-12-16T12:24:20.280Z",
   "modelUsed": "qwen2.5:7b",
   "primaryArticle": {
-    "id": "techcrunch-ai-https://techcrunch.com/?p=3199070",
-    "title": "Nvidia Unveils First Open-Weight Decision Model, Enters AI Model Market",
-    "link": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
-    "sourceName": "TechCrunch – AI",
-    "sourceId": "techcrunch-ai",
-    "pubDate": "2026-12-15T21:34:10.000Z",
-    "badgeColor": "emerald",
-    "angle": "Official Release"
+    "id": "the-decoder-https://the-decoder.com/?p=44254",
+    "title": "ChatGPT and Claude Frequently Fail to Comply with Data Deletion Requests, Study Shows",
+    "link": "https://the-decoder.com/chatgpt-and-claude-often-keep-using-personal-details-after-agreeing-to-forget-them/",
+    "sourceName": "The Decoder",
+    "sourceId": "the-decoder",
+    "pubDate": "2026-12-16T11:42:54.000Z",
+    "badgeColor": "slate",
+    "angle": "Critical Debate"
   },
   "supportingStories": [
     {
-      "id": "nvidia-developer-yt:video:qMktwtU6QeQ",
-      "title": "NVIDIA Celebrates Year of Open Source AI with Technical Demo",
-      "link": "https://www.youtube.com/watch?v=qMktwtU6QeQ",
-      "sourceName": "NVIDIA Developer",
-      "sourceId": "nvidia-developer",
-      "pubDate": "2026-12-16T07:07:45.000Z",
-      "badgeColor": "green"
+      "id": "the-zvi-https://thezvi.substack.com/p/dario-amodei-downplays-misalignment",
+      "title": "Dario Amodei Minimizes AI Misalignment and Existential Risks in Public Discussion",
+      "link": "https://thezvi.substack.com/p/dario-amodei-downplays-misalignment",
+      "sourceName": "Don't Worry About the Vase (Zvi)",
+      "sourceId": "the-zvi",
+      "pubDate": "2026-12-16T12:07:11.000Z",
+      "badgeColor": "emerald",
+      "angle": "Industry Analysis"
     },
     {
-      "id": "weights-and-biases-yt:video:69tnQQHcfHo",
-      "title": "Fully Connected 2026 Emphasizes Openness and Continuous Improvement in AI Ecosystem",
-      "link": "https://www.youtube.com/shorts/69tnQQHcfHo",
-      "sourceName": "Weights & Biases",
-      "sourceId": "weights-and-biases",
-      "pubDate": "2026-12-15T20:00:39.000Z",
-      "badgeColor": "yellow",
+      "id": "openai-channel-yt:video:dh-zHx-YEYU",
+      "title": "Deutsche Telekom Utilizes OpenAI Models to Facilitate Cross-Language Communication",
+      "link": "https://www.youtube.com/watch?v=dh-zHx-YEYU",
+      "sourceName": "OpenAI (YouTube)",
+      "sourceId": "openai-channel",
+      "pubDate": "2026-12-16T09:30:28.000Z",
+      "badgeColor": "emerald",
+      "angle": "Official Response"
+    },
+    {
+      "id": "openai-channel-yt:video:AcJdHN6pkE8",
+      "title": "Deutsche Telekom Integrates OpenAI Models for Real-Time Translation in Phone Calls",
+      "link": "https://www.youtube.com/watch?v=AcJdHN6pkE8",
+      "sourceName": "OpenAI (YouTube)",
+      "sourceId": "openai-channel",
+      "pubDate": "2026-12-16T09:30:25.000Z",
+      "badgeColor": "emerald",
       "angle": "Industry Analysis"
     }
   ]
