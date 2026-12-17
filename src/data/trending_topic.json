@@ -1,39 +1,48 @@
 {
-  "headline": "AWS Optimizes Large Model Training and Inference for Multi-Node GPU Deployments",
-  "summary": "AWS has detailed strategies for optimizing large model training and inference across multiple GPU nodes, enhancing efficiency and scalability. This focus on multi-node deployment is driving advancements in distributed AI infrastructure.",
-  "whyItMatters": "It underscores the growing importance of scalable AI infrastructure and highlights AWS's leadership in optimizing distributed computing for large models.",
-  "synthesizedAt": "2026-12-17T16:22:05.945Z",
+  "headline": "Anthropic Leads Open-Source Model Expansion, Challenging Proprietary AI Ecosystems",
+  "summary": "Anthropic has released a series of new open-source models and tools, including the internal Model 7 and 6.3 Astra, alongside the open catalog Claude Conjectures. This move is expanding access to advanced AI capabilities and challenging proprietary platforms.",
+  "whyItMatters": "It broadens access to advanced AI models and tools, reducing developer dependence on closed proprietary platforms and fostering innovation.",
+  "synthesizedAt": "2026-12-17T19:32:37.777Z",
   "modelUsed": "qwen2.5:7b",
   "primaryArticle": {
-    "id": "aws-ml-29c92b38b2168b407321dcb5fb6011c4b698e76f",
-    "title": "AWS Guides Multi-Node Training Optimization for Large Models",
-    "link": "https://aws.amazon.com/blogs/machine-learning/where-to-split-large-models-across-gpu-nodes-part-1-training/",
-    "sourceName": "AWS Machine Learning",
-    "sourceId": "aws-ml",
-    "pubDate": "2026-12-17T16:07:20.000Z",
-    "badgeColor": "amber",
-    "angle": "Technical Deep Dive"
+    "id": "ai-explained-yt:video:7GZkLqD6qJg",
+    "title": "Anthropic Unveils Advanced Models and Tools in Comprehensive Update",
+    "link": "https://www.youtube.com/watch?v=7GZkLqD6qJg",
+    "sourceName": "AI Explained",
+    "sourceId": "ai-explained",
+    "pubDate": "2026-12-17T18:39:07.000Z",
+    "badgeColor": "red",
+    "angle": "Official Release"
   },
   "supportingStories": [
     {
-      "id": "aws-ml-a9ace17ecfe6d399fd9f9dc3b1a1f28c5e2d2be9",
-      "title": "AWS Explores Optimal Model Splitting for Inference Across GPU Nodes",
-      "link": "https://aws.amazon.com/blogs/machine-learning/where-to-split-large-models-across-gpu-nodes-part-2-inference/",
-      "sourceName": "AWS Machine Learning",
-      "sourceId": "aws-ml",
-      "pubDate": "2026-12-17T16:07:06.000Z",
+      "id": "the-decoder-https://the-decoder.com/?p=44352",
+      "title": "Anthropic Releases AI-Generated Biology Hypotheses for Research Validation",
+      "link": "https://the-decoder.com/anthropic-publishes-hundreds-of-ai-generated-biology-hypotheses/",
+      "sourceName": "The Decoder",
+      "sourceId": "the-decoder",
+      "pubDate": "2026-12-17T18:39:41.000Z",
+      "badgeColor": "slate",
+      "angle": "Technical Deep Dive"
+    },
+    {
+      "id": "anthropic-channel-yt:video:mY9lemOtqmU",
+      "title": "Anthropic Biology Team Advances Claude with Upcoming Announcement",
+      "link": "https://www.youtube.com/watch?v=mY9lemOtqmU",
+      "sourceName": "Anthropic (YouTube)",
+      "sourceId": "anthropic-channel",
+      "pubDate": "2026-12-17T17:24:23.000Z",
       "badgeColor": "amber",
       "angle": "Industry Analysis"
     },
     {
-      "id": "aws-ml-05d98c7b27baed08c44d5308346fd0c71e1c7371",
-      "title": "Amazon SageMaker AI Optimizer Launches Agentic Experience for Model Customization and Hosting",
-      "link": "https://aws.amazon.com/blogs/machine-learning/from-baseline-to-best-model-customizing-and-hosting-models-with-sagemaker-ai-optimizer/",
-      "sourceName": "AWS Machine Learning",
-      "sourceId": "aws-ml",
-      "pubDate": "2026-12-17T16:02:12.000Z",
-      "badgeColor": "amber",
-      "angle": "Official Release"
+      "id": "anthropic-channel-yt:video:1tyywaRhWck",
+      "title": "Anthropic Unveils Open Catalog of Molecular Biology Discoveries and Offers Grants Through Claude Conjectures",
+      "link": "https://www.youtube.com/watch?v=1tyywaRhWck",
+      "sourceName": "Anthropic (YouTube)",
+      "sourceId": "anthropic-channel",
+      "pubDate": "2026-12-17T17:12:59.000Z",
+      "badgeColor": "amber"
     }
   ]
 }
