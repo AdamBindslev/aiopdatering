@@ -1,58 +1,39 @@
 {
-  "headline": "AI Breakthroughs Accelerate Across Multiple Fields in 2026",
-  "summary": "In a single month, AI advancements have progressed at a pace that could equate to decades or even a century of typical development. This rapid progress is driving innovation across various sectors, from cybersecurity to healthcare and beyond.",
-  "whyItMatters": "This acceleration underscores the transformative potential of AI, creating new opportunities and challenges for developers, policymakers, and businesses alike.",
-  "synthesizedAt": "2026-12-17T13:14:15.990Z",
+  "headline": "AWS Optimizes Large Model Training and Inference for Multi-Node GPU Deployments",
+  "summary": "AWS has detailed strategies for optimizing large model training and inference across multiple GPU nodes, enhancing efficiency and scalability. This focus on multi-node deployment is driving advancements in distributed AI infrastructure.",
+  "whyItMatters": "It underscores the growing importance of scalable AI infrastructure and highlights AWS's leadership in optimizing distributed computing for large models.",
+  "synthesizedAt": "2026-12-17T16:22:05.945Z",
   "modelUsed": "qwen2.5:7b",
   "primaryArticle": {
-    "id": "no-priors-yt:video:mWmSEsssR9Y",
-    "title": "AI Breakthroughs Accelerate Across Multiple Fields in 2026",
-    "link": "https://www.youtube.com/watch?v=mWmSEsssR9Y",
-    "sourceName": "No Priors Podcast",
-    "sourceId": "no-priors",
-    "pubDate": "2026-12-17T11:00:15.000Z",
+    "id": "aws-ml-29c92b38b2168b407321dcb5fb6011c4b698e76f",
+    "title": "AWS Guides Multi-Node Training Optimization for Large Models",
+    "link": "https://aws.amazon.com/blogs/machine-learning/where-to-split-large-models-across-gpu-nodes-part-1-training/",
+    "sourceName": "AWS Machine Learning",
+    "sourceId": "aws-ml",
+    "pubDate": "2026-12-17T16:07:20.000Z",
     "badgeColor": "amber",
-    "angle": "Industry Analysis"
+    "angle": "Technical Deep Dive"
   },
   "supportingStories": [
     {
-      "id": "the-decoder-https://the-decoder.com/?p=44300",
-      "title": "OpenAI Unveils 'Dynamic Weird Machine Programming' for Real-Time AI Adaptation in Cyberattacks",
-      "link": "https://the-decoder.com/openais-dynamic-weird-machine-programming-lets-ai-adapt-cyberattacks-in-real-time/",
-      "sourceName": "The Decoder",
-      "sourceId": "the-decoder",
-      "pubDate": "2026-12-17T12:03:01.000Z",
-      "badgeColor": "slate",
+      "id": "aws-ml-a9ace17ecfe6d399fd9f9dc3b1a1f28c5e2d2be9",
+      "title": "AWS Explores Optimal Model Splitting for Inference Across GPU Nodes",
+      "link": "https://aws.amazon.com/blogs/machine-learning/where-to-split-large-models-across-gpu-nodes-part-2-inference/",
+      "sourceName": "AWS Machine Learning",
+      "sourceId": "aws-ml",
+      "pubDate": "2026-12-17T16:07:06.000Z",
+      "badgeColor": "amber",
+      "angle": "Industry Analysis"
+    },
+    {
+      "id": "aws-ml-05d98c7b27baed08c44d5308346fd0c71e1c7371",
+      "title": "Amazon SageMaker AI Optimizer Launches Agentic Experience for Model Customization and Hosting",
+      "link": "https://aws.amazon.com/blogs/machine-learning/from-baseline-to-best-model-customizing-and-hosting-models-with-sagemaker-ai-optimizer/",
+      "sourceName": "AWS Machine Learning",
+      "sourceId": "aws-ml",
+      "pubDate": "2026-12-17T16:02:12.000Z",
+      "badgeColor": "amber",
       "angle": "Official Release"
-    },
-    {
-      "id": "openai-channel-yt:video:orzfno7-BBo",
-      "title": "PerfectTed Harnesses ChatGPT for Diverse Applications, Demonstrating AI's Versatility in Business",
-      "link": "https://www.youtube.com/watch?v=orzfno7-BBo",
-      "sourceName": "OpenAI (YouTube)",
-      "sourceId": "openai-channel",
-      "pubDate": "2026-12-17T09:09:39.000Z",
-      "badgeColor": "emerald",
-      "angle": "Business Application"
-    },
-    {
-      "id": "latent-space-urn:latent-space:post:post_92737ffe-f24e-4730-8e56-69bc4c4bbd91",
-      "title": "Google Unveils Gemini Titanium: A Breakthrough in Blue/Red Team Cybersecurity",
-      "link": "https://latent.space/p/ainews-gemini-titanium-frontier-blue-red-team-cybersecurity/",
-      "sourceName": "Latent Space (Swyx & Alessio)",
-      "sourceId": "latent-space",
-      "pubDate": "2026-12-17T08:45:17.000Z",
-      "badgeColor": "pink",
-      "angle": "Cybersecurity"
-    },
-    {
-      "id": "arxiv-ai-oai:arXiv.org:2612.25152v1",
-      "title": "RSIGraph: A New Approach to Scalable Graph Reasoning Through Recursive Self-Improvement",
-      "link": "https://arxiv.org/abs/2612.25152",
-      "sourceName": "arXiv cs.AI (Kunstig Intelligens)",
-      "sourceId": "arxiv-ai",
-      "pubDate": "2026-12-17T05:00:00.000Z",
-      "badgeColor": "zinc"
     }
   ]
 }
