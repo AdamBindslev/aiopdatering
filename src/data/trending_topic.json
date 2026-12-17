@@ -1,8 +1,8 @@
 {
-  "headline": "AI Security Models Pave New Ground in Zero-Day Vulnerability Detection",
-  "summary": "Google and OpenAI have unveiled advanced AI models, Titanium and Gemini Titanium, respectively, that excel in identifying zero-day vulnerabilities. These models are driving significant advancements in cybersecurity, prompting regulatory scrutiny and corporate investment.",
-  "whyItMatters": "These models underscore the growing importance of AI in cybersecurity, potentially revolutionizing how zero-day vulnerabilities are detected and mitigated, while also raising concerns about data privacy and security.",
-  "synthesizedAt": "2026-12-17T03:52:52.599Z",
+  "headline": "AI Cybersecurity Models Emerge as Top Defense Against Zero-Day Vulnerabilities",
+  "summary": "Several tech giants, including Google, Anthropic, and OpenAI, are unveiling advanced AI models for cybersecurity, particularly focusing on detecting zero-day vulnerabilities. These models are seen as crucial for enhancing digital security in an increasingly complex threat landscape.",
+  "whyItMatters": "The emergence of these AI models underscores the growing importance of AI in cybersecurity, potentially revolutionizing how zero-day vulnerabilities are detected and mitigated.",
+  "synthesizedAt": "2026-12-17T07:00:00.287Z",
   "modelUsed": "qwen2.5:7b",
   "primaryArticle": {
     "id": "techcrunch-ai-https://techcrunch.com/?p=3199841",
@@ -26,14 +26,23 @@
       "angle": "Technical Deep Dive"
     },
     {
-      "id": "techcrunch-ai-https://techcrunch.com/?p=3199892",
-      "title": "State AGs Utilize Existing Laws to Regulate Potentially Hazardous Frontier AI",
-      "link": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
-      "sourceName": "TechCrunch – AI",
-      "sourceId": "techcrunch-ai",
-      "pubDate": "2026-12-16T20:48:54.000Z",
-      "badgeColor": "emerald",
-      "angle": "Regulatory Impact"
+      "id": "deepmind-https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+      "title": "Google DeepMind Unveils Gemini Titanium for Enhanced Cyber Defense",
+      "link": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+      "sourceName": "Google DeepMind",
+      "sourceId": "deepmind",
+      "pubDate": "2026-12-16T16:00:35.000Z",
+      "badgeColor": "cyan",
+      "angle": "Industry Analysis"
+    },
+    {
+      "id": "google-ai-https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "title": "Google Unveils Gemini Titanium for Advanced Cyber Defense",
+      "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "sourceName": "Google News AI",
+      "sourceId": "google-ai",
+      "pubDate": "2026-12-16T16:00:00.000Z",
+      "badgeColor": "cyan"
     }
   ]
 }
