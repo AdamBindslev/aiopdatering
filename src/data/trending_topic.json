@@ -1,48 +1,48 @@
 {
-  "headline": "AI Cybersecurity Models Emerge as Top Defense Against Zero-Day Vulnerabilities",
-  "summary": "Several tech giants, including Google, Anthropic, and OpenAI, are unveiling advanced AI models for cybersecurity, particularly focusing on detecting zero-day vulnerabilities. These models are seen as crucial for enhancing digital security in an increasingly complex threat landscape.",
-  "whyItMatters": "The emergence of these AI models underscores the growing importance of AI in cybersecurity, potentially revolutionizing how zero-day vulnerabilities are detected and mitigated.",
-  "synthesizedAt": "2026-12-17T07:00:00.287Z",
+  "headline": "Self-Improving AI Models Pave the Way for Enhanced Versatility and Automation",
+  "summary": "A series of new AI models, such as RSIGraph and AIDE, are leveraging recursive self-improvement to enhance their capabilities in various domains, from cybersecurity to scientific workflows. This trend is driving innovation and expanding the potential applications of AI.",
+  "whyItMatters": "Self-improving AI models are broadening the scope of AI's impact and reducing the need for manual updates, making AI more autonomous and efficient.",
+  "synthesizedAt": "2026-12-17T10:09:44.418Z",
   "modelUsed": "qwen2.5:7b",
   "primaryArticle": {
-    "id": "techcrunch-ai-https://techcrunch.com/?p=3199841",
-    "title": "Google Unveils Titanium, a Pioneer Cybersecurity Model for Zero-Day Vulnerability Detection",
-    "link": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
-    "sourceName": "TechCrunch – AI",
-    "sourceId": "techcrunch-ai",
-    "pubDate": "2026-12-16T22:01:11.000Z",
-    "badgeColor": "emerald",
-    "angle": "Official Release"
+    "id": "arxiv-ai-oai:arXiv.org:2612.25152v1",
+    "title": "RSIGraph: A New Approach to Scalable Graph Reasoning Through Recursive Self-Improvement",
+    "link": "https://arxiv.org/abs/2612.25152",
+    "sourceName": "arXiv cs.AI (Kunstig Intelligens)",
+    "sourceId": "arxiv-ai",
+    "pubDate": "2026-12-17T05:00:00.000Z",
+    "badgeColor": "zinc",
+    "angle": "Technical Deep Dive"
   },
   "supportingStories": [
     {
-      "id": "the-decoder-https://the-decoder.com/?p=44288",
-      "title": "Google DeepMind Unveils Gemini Titanium: AI-Powered Cybersecurity Model Identifies Over 100 Zero-Days in 48 Hours",
-      "link": "https://the-decoder.com/google-deepmind-bringt-gemini-titanium-neues-cybersecurity-modell-findet-uber-100-zero-days-in-48-stunden/",
-      "sourceName": "The Decoder",
-      "sourceId": "the-decoder",
-      "pubDate": "2026-12-16T19:02:15.000Z",
-      "badgeColor": "slate",
-      "angle": "Technical Deep Dive"
+      "id": "arxiv-ai-oai:arXiv.org:2612.25217v1",
+      "title": "AIDE Unveiled: Revolutionizing Stretchable Electronics Design with Agentic AI",
+      "link": "https://arxiv.org/abs/2612.25217",
+      "sourceName": "arXiv cs.AI (Kunstig Intelligens)",
+      "sourceId": "arxiv-ai",
+      "pubDate": "2026-12-17T05:00:00.000Z",
+      "badgeColor": "zinc",
+      "angle": "Industry Application"
     },
     {
-      "id": "deepmind-https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
-      "title": "Google DeepMind Unveils Gemini Titanium for Enhanced Cyber Defense",
-      "link": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
-      "sourceName": "Google DeepMind",
-      "sourceId": "deepmind",
-      "pubDate": "2026-12-16T16:00:35.000Z",
-      "badgeColor": "cyan",
-      "angle": "Industry Analysis"
+      "id": "arxiv-ai-oai:arXiv.org:2612.25282v1",
+      "title": "RoVeRSI: Rolling-Verified Recursive Self-Improvement for AI Agents",
+      "link": "https://arxiv.org/abs/2612.25282",
+      "sourceName": "arXiv cs.AI (Kunstig Intelligens)",
+      "sourceId": "arxiv-ai",
+      "pubDate": "2026-12-17T05:00:00.000Z",
+      "badgeColor": "zinc",
+      "angle": "Research Breakthrough"
     },
     {
-      "id": "google-ai-https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
-      "title": "Google Unveils Gemini Titanium for Advanced Cyber Defense",
-      "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
-      "sourceName": "Google News AI",
-      "sourceId": "google-ai",
-      "pubDate": "2026-12-16T16:00:00.000Z",
-      "badgeColor": "cyan"
+      "id": "dwarkesh-podcast-yt:video:CLvemZ1GMH8",
+      "title": "AI Lab Unveils Breakthrough Technology Exceeding Global Military Capabilities",
+      "link": "https://www.youtube.com/shorts/CLvemZ1GMH8",
+      "sourceName": "Dwarkesh Podcast",
+      "sourceId": "dwarkesh-podcast",
+      "pubDate": "2026-12-17T01:03:16.000Z",
+      "badgeColor": "indigo"
     }
   ]
 }
