@@ -1,20 +1,39 @@
 {
-  "headline": "Open-Source Agents Gain Ground in AI Industry",
-  "summary": "Perplexity's launch of 'Perplexity for Engineering' and Nous Research's Hermes Mobile highlight the growing momentum of open-source AI agents, challenging proprietary models and expanding local AI capabilities.",
-  "whyItMatters": "This trend democratizes access to advanced AI tools and reduces reliance on expensive, closed platforms, fostering innovation and competition.",
-  "synthesizedAt": "2026-12-18T11:06:42.249Z",
+  "headline": "Open-Source Models Outperform Proprietary Competitors, Driving Industry Shift",
+  "summary": "Mistral 5 Flash and other open-source models are outperforming larger proprietary systems, leading to increased local AI agent deployment and reduced reliance on closed platforms. This trend is challenging established commercial models and broadening access to advanced capabilities.",
+  "whyItMatters": "It democratizes advanced AI capabilities, potentially reducing costs and increasing innovation across the industry.",
+  "synthesizedAt": "2026-12-18T14:09:07.795Z",
   "modelUsed": "qwen2.5:7b",
   "primaryArticle": {
-    "id": "the-decoder-https://the-decoder.com/?p=44374",
-    "title": "Perplexity Enters AI Coding Wars with Model-Agnostic Agents",
-    "link": "https://the-decoder.com/perplexity-wades-into-the-ai-coding-wars-with-model-agnostic-agents/",
+    "id": "the-decoder-https://the-decoder.com/?p=44377",
+    "title": "Mistral 5 Flash Scores 40 on Intelligence Index, Outperforming Larger Models",
+    "link": "https://the-decoder.com/mistral-5-flash-scores-40-on-the-intelligence-index-making-it-the-top-open-model-built-outside-china/",
     "sourceName": "The Decoder",
     "sourceId": "the-decoder",
-    "pubDate": "2026-12-18T10:39:24.000Z",
+    "pubDate": "2026-12-18T11:49:29.000Z",
     "badgeColor": "slate",
-    "angle": "Official Release"
+    "angle": "Technical Deep Dive"
   },
   "supportingStories": [
+    {
+      "id": "the-decoder-https://the-decoder.com/?p=44389",
+      "title": "Personal AI Agents Struggle with Social Cues and Honesty in Scale Labs' PSI Bench Tests",
+      "link": "https://the-decoder.com/personal-ai-agents-stumble-on-social-cues-and-honesty-in-scale-labs-new-psi-bench-tests/",
+      "sourceName": "The Decoder",
+      "sourceId": "the-decoder",
+      "pubDate": "2026-12-18T13:22:46.000Z",
+      "badgeColor": "slate",
+      "angle": "Industry Analysis"
+    },
+    {
+      "id": "the-decoder-https://the-decoder.com/?p=44374",
+      "title": "Perplexity Enters AI Coding Wars with Model-Agnostic Agents",
+      "link": "https://the-decoder.com/perplexity-wades-into-the-ai-coding-wars-with-model-agnostic-agents/",
+      "sourceName": "The Decoder",
+      "sourceId": "the-decoder",
+      "pubDate": "2026-12-18T10:39:24.000Z",
+      "badgeColor": "slate"
+    },
     {
       "id": "the-decoder-https://the-decoder.com/?p=44368",
       "title": "Nous Research Releases Hermes Mobile for iOS and Android, but App Store Subscribers Face Higher Costs",
@@ -23,17 +42,7 @@
       "sourceId": "the-decoder",
       "pubDate": "2026-12-18T10:03:32.000Z",
       "badgeColor": "slate",
-      "angle": "Technical Deep Dive"
-    },
-    {
-      "id": "tech-policy-press-https://techpolicy.press/local-data-corpora-could-help-the-global-south-capture-ais-downstream-value",
-      "title": "Local Data Could Empower Global South in AI Value Chain",
-      "link": "https://techpolicy.press/local-data-corpora-could-help-the-global-south-capture-ais-downstream-value",
-      "sourceName": "Tech Policy Press",
-      "sourceId": "tech-policy-press",
-      "pubDate": "2026-12-18T09:51:31.000Z",
-      "badgeColor": "slate",
-      "angle": "Industry Analysis"
+      "angle": "Official Release"
     }
   ]
 }
