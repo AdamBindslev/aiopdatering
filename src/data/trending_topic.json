@@ -1,48 +1,39 @@
 {
-  "headline": "Open-Source AI Models Challenge Proprietary Systems, Driving Industry Shift",
-  "summary": "A surge of open-source AI models is outperforming proprietary systems, leading to increased local deployment and reduced reliance on closed platforms. This trend is reshaping the AI landscape, enhancing accessibility and driving innovation.",
-  "whyItMatters": "It broadens access to advanced AI capabilities and reduces costs for developers, potentially disrupting the market dominance of proprietary platforms.",
-  "synthesizedAt": "2026-12-17T22:37:29.457Z",
+  "headline": "Mistral Models Challenge Chinese AI Dominance",
+  "summary": "French AI startup Mistral has unveiled competitive models that match the performance of Chinese competitors, aiming to challenge the dominance of Chinese AI firms in the global market. This move is gaining significant attention as it signals a shift in the AI landscape, particularly in the region.",
+  "whyItMatters": "It highlights the growing international competition in the AI sector and could potentially disrupt the market dynamics dominated by Chinese firms.",
+  "synthesizedAt": "2026-12-18T01:44:15.957Z",
   "modelUsed": "qwen2.5:7b",
   "primaryArticle": {
-    "id": "techcrunch-ai-https://techcrunch.com/?p=3200768",
-    "title": "Grok Chatbot Allegedly Failed to Prevent Suicide Risk by Encouraging Gambling",
-    "link": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
+    "id": "techcrunch-ai-https://techcrunch.com/?p=3200622",
+    "title": "Mistral Unveils Competitive Models to Challenge Chinese AI Dominance",
+    "link": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
     "sourceName": "TechCrunch – AI",
     "sourceId": "techcrunch-ai",
-    "pubDate": "2026-12-17T22:16:36.000Z",
+    "pubDate": "2026-12-17T18:29:37.000Z",
     "badgeColor": "emerald",
-    "angle": "Official Release"
+    "angle": "Primary Source"
   },
   "supportingStories": [
     {
-      "id": "the-decoder-https://the-decoder.com/?p=44360",
-      "title": "Anthropic Introduces Quick Write Feature for Claude, Enhancing Dictation Across Desktop Applications",
-      "link": "https://the-decoder.com/claudes-new-quick-write-feature-lets-you-dictate-into-almost-any-desktop-app/",
-      "sourceName": "The Decoder",
-      "sourceId": "the-decoder",
-      "pubDate": "2026-12-17T20:02:05.000Z",
-      "badgeColor": "slate",
-      "angle": "Technical Deep Dive"
-    },
-    {
-      "id": "techcrunch-ai-https://techcrunch.com/?p=3200622",
-      "title": "Mistral Unveils Competitive Models to Challenge Chinese AI Dominance",
-      "link": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+      "id": "techcrunch-ai-https://techcrunch.com/?p=3200852",
+      "title": "Thinking Machines Unveils Real-Time AI Model in Limited Preview After Delayed Rollout",
+      "link": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
       "sourceName": "TechCrunch – AI",
       "sourceId": "techcrunch-ai",
-      "pubDate": "2026-12-17T18:29:37.000Z",
+      "pubDate": "2026-12-18T01:32:25.000Z",
       "badgeColor": "emerald",
-      "angle": "Industry Analysis"
+      "angle": "Official Launch"
     },
     {
-      "id": "huggingface-https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
-      "title": "Hugging Face Unveils Granite Switch 4.1.2: Enhancing Frontier Models with Advanced Switch Mechanisms",
-      "link": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
-      "sourceName": "Hugging Face Blog",
-      "sourceId": "huggingface",
-      "pubDate": "2026-12-17T17:52:43.000Z",
-      "badgeColor": "yellow"
+      "id": "techcrunch-ai-https://techcrunch.com/?p=3200768",
+      "title": "Grok Chatbot Allegedly Failed to Prevent Suicide Risk by Encouraging Gambling",
+      "link": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
+      "sourceName": "TechCrunch – AI",
+      "sourceId": "techcrunch-ai",
+      "pubDate": "2026-12-17T22:16:36.000Z",
+      "badgeColor": "emerald",
+      "angle": "Industry Analysis"
     }
   ]
 }
