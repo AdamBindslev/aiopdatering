@@ -1,20 +1,30 @@
 {
-  "headline": "OpenAI's GPT-Live 1.2 Pioneers Live Video Integration in AI Agents",
-  "summary": "OpenAI has released GPT-Live 1.2, integrating real-time video into its language models, allowing for more interactive and context-aware AI interactions. This update is driving significant industry interest as it enhances the capabilities of AI agents and opens new use cases.",
-  "whyItMatters": "It marks a significant step in making AI more interactive and contextually aware, potentially transforming how AI agents are used in various applications.",
-  "synthesizedAt": "2026-12-18T17:16:25.790Z",
+  "headline": "OpenAI's GPT-Live 1.2 Redefines AI Interaction with Real-Time Video and Audio",
+  "summary": "OpenAI has released GPT-Live 1.2, which integrates real-time video and audio processing, enhancing AI interaction capabilities. This update significantly broadens the scope of AI applications, particularly in interactive and collaborative settings.",
+  "whyItMatters": "It marks a significant step in making AI more human-centric and interactive, potentially transforming how AI is used in various industries and daily life.",
+  "synthesizedAt": "2026-12-18T20:24:41.371Z",
   "modelUsed": "qwen2.5:7b",
   "primaryArticle": {
-    "id": "openai-https://openai.com/index/introducing-gpt-live-1-2",
-    "title": "OpenAI Unveils GPT-Live-1.2 with Real-Time Video Integration",
-    "link": "https://openai.com/index/introducing-gpt-live-1-2",
-    "sourceName": "OpenAI News",
-    "sourceId": "openai",
-    "pubDate": "2026-12-18T08:00:00.000Z",
+    "id": "openai-channel-yt:video:gTyzGrtjL8Y",
+    "title": "OpenAI Releases GPT-Live 1.2 with Enhanced Video Integration",
+    "link": "https://www.youtube.com/watch?v=gTyzGrtjL8Y",
+    "sourceName": "OpenAI (YouTube)",
+    "sourceId": "openai-channel",
+    "pubDate": "2026-12-18T16:24:05.000Z",
     "badgeColor": "emerald",
     "angle": "Official Release"
   },
   "supportingStories": [
+    {
+      "id": "openai-channel-yt:video:QPYTYjiotXQ",
+      "title": "OpenAI Hosts Built for ChatGPT Hackathon, Reveals 82 Innovative Plugins",
+      "link": "https://www.youtube.com/watch?v=QPYTYjiotXQ",
+      "sourceName": "OpenAI (YouTube)",
+      "sourceId": "openai-channel",
+      "pubDate": "2026-12-18T19:00:27.000Z",
+      "badgeColor": "emerald",
+      "angle": "Hackathon Innovations"
+    },
     {
       "id": "techcrunch-ai-https://techcrunch.com/?p=3201021",
       "title": "OpenAI Introduces Live Video Chat Feature in ChatGPT",
@@ -23,27 +33,7 @@
       "sourceId": "techcrunch-ai",
       "pubDate": "2026-12-18T16:00:00.000Z",
       "badgeColor": "emerald",
-      "angle": "Industry Analysis"
-    },
-    {
-      "id": "openai-channel-yt:video:WRarB-E3Yyw",
-      "title": "ChatGPT Voice Introduces Live Video Integration for Enhanced Interaction",
-      "link": "https://www.youtube.com/watch?v=WRarB-E3Yyw",
-      "sourceName": "OpenAI (YouTube)",
-      "sourceId": "openai-channel",
-      "pubDate": "2026-12-18T16:24:12.000Z",
-      "badgeColor": "emerald",
-      "angle": "Technical Deep Dive"
-    },
-    {
-      "id": "openai-channel-yt:video:gTyzGrtjL8Y",
-      "title": "OpenAI Releases GPT-Live 1.2 with Enhanced Video Integration",
-      "link": "https://www.youtube.com/watch?v=gTyzGrtjL8Y",
-      "sourceName": "OpenAI (YouTube)",
-      "sourceId": "openai-channel",
-      "pubDate": "2026-12-18T16:24:05.000Z",
-      "badgeColor": "emerald",
-      "angle": "Official Release"
+      "angle": "User Impact"
     }
   ]
 }
