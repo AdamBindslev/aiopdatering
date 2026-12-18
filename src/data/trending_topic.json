@@ -1,39 +1,49 @@
 {
-  "headline": "OpenAI's GPT-Live 1.2 Redefines AI Interaction with Real-Time Video and Audio",
-  "summary": "OpenAI has released GPT-Live 1.2, which integrates real-time video and audio processing, enhancing AI interaction capabilities. This update significantly broadens the scope of AI applications, particularly in interactive and collaborative settings.",
-  "whyItMatters": "It marks a significant step in making AI more human-centric and interactive, potentially transforming how AI is used in various industries and daily life.",
-  "synthesizedAt": "2026-12-18T20:24:41.371Z",
+  "headline": "AI Research and Development Face Legal Scrutiny and Ethical Concerns",
+  "summary": "State attorneys general have initiated legal action against AI research and development, raising ethical and misuse concerns. This trend highlights the growing regulatory pressure on the AI industry, potentially impacting innovation and development.",
+  "whyItMatters": "It underscores the increasing need for ethical considerations and legal oversight in AI research, which could influence future development and deployment strategies.",
+  "synthesizedAt": "2026-12-18T23:30:05.046Z",
   "modelUsed": "qwen2.5:7b",
   "primaryArticle": {
-    "id": "openai-channel-yt:video:gTyzGrtjL8Y",
-    "title": "OpenAI Releases GPT-Live 1.2 with Enhanced Video Integration",
-    "link": "https://www.youtube.com/watch?v=gTyzGrtjL8Y",
-    "sourceName": "OpenAI (YouTube)",
-    "sourceId": "openai-channel",
-    "pubDate": "2026-12-18T16:24:05.000Z",
+    "id": "the-zvi-https://thezvi.substack.com/p/state-attorneys-general-sue-to-halt",
+    "title": "State Attorneys General Initiate Legal Action Against AI Research and Development",
+    "link": "https://thezvi.substack.com/p/state-attorneys-general-sue-to-halt",
+    "sourceName": "Don't Worry About the Vase (Zvi)",
+    "sourceId": "the-zvi",
+    "pubDate": "2026-12-18T22:36:35.000Z",
     "badgeColor": "emerald",
-    "angle": "Official Release"
+    "angle": "Legal Action"
   },
   "supportingStories": [
     {
-      "id": "openai-channel-yt:video:QPYTYjiotXQ",
-      "title": "OpenAI Hosts Built for ChatGPT Hackathon, Reveals 82 Innovative Plugins",
-      "link": "https://www.youtube.com/watch?v=QPYTYjiotXQ",
-      "sourceName": "OpenAI (YouTube)",
-      "sourceId": "openai-channel",
-      "pubDate": "2026-12-18T19:00:27.000Z",
-      "badgeColor": "emerald",
-      "angle": "Hackathon Innovations"
-    },
-    {
-      "id": "techcrunch-ai-https://techcrunch.com/?p=3201021",
-      "title": "OpenAI Introduces Live Video Chat Feature in ChatGPT",
-      "link": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+      "id": "techcrunch-ai-https://techcrunch.com/?p=3201329",
+      "title": "Anthropic Aims to Slow AI Development Amid Wall Street's Push for Acceleration",
+      "link": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
       "sourceName": "TechCrunch – AI",
       "sourceId": "techcrunch-ai",
-      "pubDate": "2026-12-18T16:00:00.000Z",
+      "pubDate": "2026-12-18T20:48:26.000Z",
       "badgeColor": "emerald",
-      "angle": "User Impact"
+      "angle": "Industry Response"
+    },
+    {
+      "id": "epoch-ai-CBMiZEFVX3lxTE9ETGMzRWN4OXBES1lRSFprbW5IQTFFUlo0LXVoZUtqc0tIbGJkWWx3N0hieV85TURZWlhGVTl6Q21DMEhOaWc1STlISlJPVzBTMGxlZGVFazFIeC1OUHZ4N0VWZHA",
+      "title": "Chinese AI Models Spark Debate on Potential Distillation from American Innovations",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9ETGMzRWN4OXBES1lRSFprbW5IQTFFUlo0LXVoZUtqc0tIbGJkWWx3N0hieV85TURZWlhGVTl6Q21DMEhOaWc1STlISlJPVzBTMGxlZGVFazFIeC1OUHZ4N0VWZHA?oc=5",
+      "sourceName": "Epoch AI",
+      "sourceId": "epoch-ai",
+      "pubDate": "2026-12-18T19:49:31.000Z",
+      "badgeColor": "violet",
+      "angle": "Global Implications"
+    },
+    {
+      "id": "ars-technica-https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
+      "title": "Anthropic Launches $100 Million Initiative to Tackle Biological Challenges with AI",
+      "link": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
+      "sourceName": "Ars Technica – AI",
+      "sourceId": "ars-technica",
+      "pubDate": "2026-12-18T17:00:22.000Z",
+      "badgeColor": "orange",
+      "angle": "Research Priorities"
     }
   ]
 }
