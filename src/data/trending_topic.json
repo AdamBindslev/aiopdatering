@@ -1,39 +1,48 @@
 {
-  "headline": "Open-Source AI Models Emerge as a Competitive Threat to Proprietary Platforms",
-  "summary": "Meta's release of Muse Glimmer 1.5 and the rapid sequence of live interaction models from OpenAI, Google, and Thinking Machines highlight the growing momentum of open-source AI models. This trend is challenging the dominance of proprietary platforms and driving innovation locally.",
-  "whyItMatters": "It broadens access to advanced AI capabilities and could significantly reduce the cost of entry for developers, potentially reshaping the AI landscape.",
-  "synthesizedAt": "2026-12-19T11:56:04.811Z",
+  "headline": "Anthropic's Safeguards and OpenAI's Advances Spark AI Safety Debate",
+  "summary": "Anthropic has expanded its safety measures, while OpenAI has unveiled GPT-6.3 Astra, sparking a debate on AI safety and control. Meanwhile, experts warn that Anthropic’s guardrails may increase safety risks, highlighting the ongoing tension in the AI industry.",
+  "whyItMatters": "This debate underscores the critical importance of safety protocols in AI development and their potential impact on the industry's trajectory.",
+  "synthesizedAt": "2026-12-19T15:03:20.511Z",
   "modelUsed": "qwen2.5:7b",
   "primaryArticle": {
-    "id": "latent-space-urn:latent-space:post:post_28709dac-4aa5-40e1-af42-dcf09cc6f8b9",
-    "title": "OpenAI, Google, and Thinking Machines Unveil Three Live Interaction Models in Succession",
-    "link": "https://latent.space/p/ainews-gpt-live-1-2/",
-    "sourceName": "Latent Space (Swyx & Alessio)",
-    "sourceId": "latent-space",
-    "pubDate": "2026-12-19T06:17:33.000Z",
-    "badgeColor": "pink",
-    "angle": "Industry Analysis"
+    "id": "the-decoder-https://the-decoder.com/?p=44339",
+    "title": "Former OpenAI and Anthropic Researchers Accuse Companies of Weakening Safety Standards",
+    "link": "https://the-decoder.com/former-researchers-accuse-openai-and-anthropic-of-bending-safety-standards-to-keep-up-in-the-ai-race/",
+    "sourceName": "The Decoder",
+    "sourceId": "the-decoder",
+    "pubDate": "2026-12-19T12:31:48.000Z",
+    "badgeColor": "slate",
+    "angle": "Safety Concerns"
   },
   "supportingStories": [
     {
-      "id": "the-decoder-https://the-decoder.com/?p=44425",
-      "title": "Meta Unveils Muse Glimmer 1.5: A 30-Billion-Parameter Model Optimized for Local Deployment",
-      "link": "https://the-decoder.com/metas-muse-glimmer-1-5-runs-locally-on-a-single-graphics-card-with-24gb-of-memory/",
-      "sourceName": "The Decoder",
-      "sourceId": "the-decoder",
-      "pubDate": "2026-12-19T10:00:53.000Z",
-      "badgeColor": "slate",
-      "angle": "Technical Deep Dive"
+      "id": "interconnects-https://www.interconnects.ai/p/anthropics-guardrails-against-open",
+      "title": "Experts Warn Anthropic’s Guardrails May Increase AI Safety Risks",
+      "link": "https://www.interconnects.ai/p/anthropics-guardrails-against-open",
+      "sourceName": "Interconnects (Nathan Lambert)",
+      "sourceId": "interconnects",
+      "pubDate": "2026-12-19T14:24:43.000Z",
+      "badgeColor": "indigo"
     },
     {
-      "id": "the-decoder-https://the-decoder.com/?p=44433",
-      "title": "Google DeepMind Safety Researcher Resigns, Citing Concerns Over AI Control",
-      "link": "https://the-decoder.com/google-deepmind-safety-researcher-steps-down-warns-we-could-lose-control-of-ai/",
-      "sourceName": "The Decoder",
-      "sourceId": "the-decoder",
-      "pubDate": "2026-12-19T11:09:35.000Z",
-      "badgeColor": "slate",
-      "angle": "Official Release"
+      "id": "anthropic-CBMicEFVX3lxTFBRdXF0N3dOZHpkY3RzWUJxaUVTdVlTVXZXMTQ2Smt4UlVaZ0VkeXQ3LVZZeFVVTHZRRXk4OGNKM2xKSDk1MUxEQ1hCU1ZWVkZHR1ZkcUo0ZW55QWUyU0VfbUN1OXdVT09MXzVXUi1NREc",
+      "title": "Anthropic Expands Safeguards on AI Research",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBRdXF0N3dOZHpkY3RzWUJxaUVTdVlTVXZXMTQ2Smt4UlVaZ0VkeXQ3LVZZeFVVTHZRRXk4OGNKM2xKSDk1MUxEQ1hCU1ZWVkZHR1ZkcUo0ZW55QWUyU0VfbUN1OXdVT09MXzVXUi1NREc?oc=5",
+      "sourceName": "Anthropic",
+      "sourceId": "anthropic",
+      "pubDate": "2026-12-19T01:45:19.000Z",
+      "badgeColor": "amber",
+      "angle": "Safety Measures"
+    },
+    {
+      "id": "techcrunch-ai-https://techcrunch.com/?p=3201329",
+      "title": "Anthropic Aims to Slow AI Development Amid Wall Street's Push for Acceleration",
+      "link": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+      "sourceName": "TechCrunch – AI",
+      "sourceId": "techcrunch-ai",
+      "pubDate": "2026-12-18T20:48:26.000Z",
+      "badgeColor": "emerald",
+      "angle": "Industry Response"
     }
   ]
 }
