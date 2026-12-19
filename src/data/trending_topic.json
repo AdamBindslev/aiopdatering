@@ -1,8 +1,8 @@
 {
-  "headline": "OpenAI and Google Release Successive Interaction Models, Accelerating AI Agent Deployment",
-  "summary": "In a rapid sequence, OpenAI and Google have each released live interaction models within a span of three days, showcasing advanced capabilities. These releases are accelerating the deployment of AI agents and putting downward pressure on closed-API pricing models.",
-  "whyItMatters": "It broadens access to advanced interaction models and reduces developer dependence on proprietary platforms, driving innovation and competition.",
-  "synthesizedAt": "2026-12-19T08:49:39.402Z",
+  "headline": "Open-Source AI Models Emerge as a Competitive Threat to Proprietary Platforms",
+  "summary": "Meta's release of Muse Glimmer 1.5 and the rapid sequence of live interaction models from OpenAI, Google, and Thinking Machines highlight the growing momentum of open-source AI models. This trend is challenging the dominance of proprietary platforms and driving innovation locally.",
+  "whyItMatters": "It broadens access to advanced AI capabilities and could significantly reduce the cost of entry for developers, potentially reshaping the AI landscape.",
+  "synthesizedAt": "2026-12-19T11:56:04.811Z",
   "modelUsed": "qwen2.5:7b",
   "primaryArticle": {
     "id": "latent-space-urn:latent-space:post:post_28709dac-4aa5-40e1-af42-dcf09cc6f8b9",
@@ -12,28 +12,28 @@
     "sourceId": "latent-space",
     "pubDate": "2026-12-19T06:17:33.000Z",
     "badgeColor": "pink",
-    "angle": "Official Release"
+    "angle": "Industry Analysis"
   },
   "supportingStories": [
     {
-      "id": "openai-channel-yt:video:2Lx_Bgd7ILo",
-      "title": "OpenAI Unveils GPT-6.3 Astra: Enhanced Conversational and Multimodal Capabilities",
-      "link": "https://www.youtube.com/watch?v=2Lx_Bgd7ILo",
-      "sourceName": "OpenAI (YouTube)",
-      "sourceId": "openai-channel",
-      "pubDate": "2026-12-18T23:37:19.000Z",
-      "badgeColor": "emerald",
+      "id": "the-decoder-https://the-decoder.com/?p=44425",
+      "title": "Meta Unveils Muse Glimmer 1.5: A 30-Billion-Parameter Model Optimized for Local Deployment",
+      "link": "https://the-decoder.com/metas-muse-glimmer-1-5-runs-locally-on-a-single-graphics-card-with-24gb-of-memory/",
+      "sourceName": "The Decoder",
+      "sourceId": "the-decoder",
+      "pubDate": "2026-12-19T10:00:53.000Z",
+      "badgeColor": "slate",
       "angle": "Technical Deep Dive"
     },
     {
-      "id": "the-decoder-https://the-decoder.com/?p=44403",
-      "title": "Google Unveils Gemini Helium: A Faster, Cheaper AI Model for Everyday Work and AI Agents",
-      "link": "https://the-decoder.com/google-launches-gemini-helium-a-fast-new-ai-model-for-everyday-work-and-ai-agents/",
+      "id": "the-decoder-https://the-decoder.com/?p=44433",
+      "title": "Google DeepMind Safety Researcher Resigns, Citing Concerns Over AI Control",
+      "link": "https://the-decoder.com/google-deepmind-safety-researcher-steps-down-warns-we-could-lose-control-of-ai/",
       "sourceName": "The Decoder",
       "sourceId": "the-decoder",
-      "pubDate": "2026-12-18T18:34:29.000Z",
+      "pubDate": "2026-12-19T11:09:35.000Z",
       "badgeColor": "slate",
-      "angle": "Industry Analysis"
+      "angle": "Official Release"
     }
   ]
 }
