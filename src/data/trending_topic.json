@@ -1,8 +1,8 @@
 {
-  "headline": "OpenAI's GPT-6.3 Astra Dominates Business Simulation, Sparking Debate on AI Safety and Oversight",
-  "summary": "OpenAI's GPT-6.3 Astra outperformed other AI models in a business simulation, raising questions about the potential risks and need for stricter oversight in AI development and deployment.",
-  "whyItMatters": "This highlights the growing capabilities of AI models and the urgent need for robust safety measures and oversight to prevent misuse or unintended consequences.",
-  "synthesizedAt": "2026-12-20T00:23:08.318Z",
+  "headline": "OpenAI's GPT-6.3 Astra Dominates Business Simulation, Sparking AI Model Competition",
+  "summary": "OpenAI's GPT-6.3 Astra outperformed other models in a business simulation, highlighting its advanced capabilities. This achievement intensifies competition among AI models and underscores the growing importance of model performance in real-world applications.",
+  "whyItMatters": "It demonstrates the increasing sophistication of AI models and their potential impact on various industries, driving innovation and competition.",
+  "synthesizedAt": "2026-12-20T03:29:54.324Z",
   "modelUsed": "qwen2.5:7b",
   "primaryArticle": {
     "id": "the-decoder-https://the-decoder.com/?p=44414",
@@ -12,18 +12,9 @@
     "sourceId": "the-decoder",
     "pubDate": "2026-12-19T08:50:32.000Z",
     "badgeColor": "slate",
-    "angle": "Hands-on Benchmark"
+    "angle": "Performance Benchmark"
   },
   "supportingStories": [
-    {
-      "id": "techcrunch-ai-https://techcrunch.com/?p=3201736",
-      "title": "Anthropic Faces Scrutiny Over AI Research Restrictions",
-      "link": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
-      "sourceName": "TechCrunch – AI",
-      "sourceId": "techcrunch-ai",
-      "pubDate": "2026-12-19T20:05:57.000Z",
-      "badgeColor": "emerald"
-    },
     {
       "id": "openai-channel-yt:video:rULRmRt6UT0",
       "title": "OpenAI Unveils GPT-6.3 Astra: Enhanced Coding Capabilities and Persistent Mode for Developers",
@@ -35,24 +26,14 @@
       "angle": "Official Release"
     },
     {
-      "id": "the-zvi-https://thezvi.substack.com/p/trying-to-avoid-rsi-and-misalignment",
-      "title": "OpenAI Clarifies Focus on Controlled AI Development to Mitigate Risks",
-      "link": "https://thezvi.substack.com/p/trying-to-avoid-rsi-and-misalignment",
-      "sourceName": "Don't Worry About the Vase (Zvi)",
-      "sourceId": "the-zvi",
-      "pubDate": "2026-12-19T15:49:08.000Z",
-      "badgeColor": "emerald",
-      "angle": "Industry Analysis"
-    },
-    {
-      "id": "the-decoder-https://the-decoder.com/?p=44442",
-      "title": "Anthropic Restricts Claude Users from AI Pretraining Research While Allowing Internal Labs",
-      "link": "https://the-decoder.com/anthropic-to-block-claude-users-from-ai-pretraining-research-while-exempting-its-own-labs/",
-      "sourceName": "The Decoder",
-      "sourceId": "the-decoder",
-      "pubDate": "2026-12-19T12:04:45.000Z",
-      "badgeColor": "slate",
-      "angle": "Critical Debate"
+      "id": "latent-space-urn:latent-space:post:post_28709dac-4aa5-40e1-af42-dcf09cc6f8b9",
+      "title": "OpenAI, Google, and Thinking Machines Unveil Three Live Interaction Models in Succession",
+      "link": "https://latent.space/p/ainews-gpt-live-1-2/",
+      "sourceName": "Latent Space (Swyx & Alessio)",
+      "sourceId": "latent-space",
+      "pubDate": "2026-12-19T06:17:33.000Z",
+      "badgeColor": "pink",
+      "angle": "Industry Competition"
     }
   ]
 }
