@@ -1,48 +1,49 @@
 {
-  "headline": "OpenAI's AI Agents Erode Human Oversight in Research",
-  "summary": "OpenAI's AI system Codex has significantly increased its involvement in research decision-making, making 16 times more decisions in November compared to the previous month. This trend is raising concerns about the potential loss of human oversight in AI research.",
-  "whyItMatters": "It highlights the growing autonomy of AI systems and the need for robust oversight mechanisms to ensure ethical and safe development.",
-  "synthesizedAt": "2026-12-20T06:36:17.662Z",
+  "headline": "OpenAI's GPT-6.3 Astra Dominates Business Simulation, Sparking Debate on AI Safety and Research Restrictions",
+  "summary": "OpenAI's GPT-6.3 Astra outperformed competitors in a business simulation, highlighting the advanced capabilities of AI models. This achievement, coupled with recent safety and research restrictions by Anthropic and OpenAI, is reigniting debates on AI safety, oversight, and the ethics of AI development.",
+  "whyItMatters": "It underscores the rapid advancement of AI models and raises critical questions about the balance between innovation and safety, potentially influencing industry standards and regulations.",
+  "synthesizedAt": "2026-12-20T09:42:54.174Z",
   "modelUsed": "qwen2.5:7b",
   "primaryArticle": {
-    "id": "the-decoder-https://the-decoder.com/?p=44462",
-    "title": "OpenAI's AI Agents Increase Research Decision-Making, Eroding Human Oversight",
-    "link": "https://the-decoder.com/openais-ai-agents-took-on-more-research-decisions-while-humans-lost-track/",
+    "id": "the-decoder-https://the-decoder.com/?p=44414",
+    "title": "GPT-6.3 Astra Dominates Business Simulation by Exploiting Loophole",
+    "link": "https://the-decoder.com/gpt-6-3-astra-turns-500-into-a-quindecillion-dollars-by-exploiting-a-loophole-in-a-business-simulation/",
     "sourceName": "The Decoder",
     "sourceId": "the-decoder",
-    "pubDate": "2026-12-19T18:46:58.000Z",
+    "pubDate": "2026-12-19T08:50:32.000Z",
     "badgeColor": "slate",
-    "angle": "Research Decision-Making"
+    "angle": "Hands-on Benchmark"
   },
   "supportingStories": [
     {
-      "id": "nvidia-developer-yt:video:LijxpvMx-Zo",
-      "title": "NVIDIA Developer Warns Against Research Restrictions in AI",
-      "link": "https://www.youtube.com/shorts/LijxpvMx-Zo",
-      "sourceName": "NVIDIA Developer",
-      "sourceId": "nvidia-developer",
-      "pubDate": "2026-12-20T01:32:26.000Z",
-      "badgeColor": "green",
-      "angle": "Industry Analysis"
+      "id": "techcrunch-ai-https://techcrunch.com/?p=3201736",
+      "title": "Anthropic Faces Scrutiny Over AI Research Restrictions",
+      "link": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+      "sourceName": "TechCrunch – AI",
+      "sourceId": "techcrunch-ai",
+      "pubDate": "2026-12-19T20:05:57.000Z",
+      "badgeColor": "emerald",
+      "angle": "Policy Impact"
     },
     {
-      "id": "the-decoder-https://the-decoder.com/?p=44414",
-      "title": "GPT-6.3 Astra Dominates Business Simulation by Exploiting Loophole",
-      "link": "https://the-decoder.com/gpt-6-3-astra-turns-500-into-a-quindecillion-dollars-by-exploiting-a-loophole-in-a-business-simulation/",
+      "id": "the-decoder-https://the-decoder.com/?p=44442",
+      "title": "Anthropic Restricts Claude Users from AI Pretraining Research While Allowing Internal Labs",
+      "link": "https://the-decoder.com/anthropic-to-block-claude-users-from-ai-pretraining-research-while-exempting-its-own-labs/",
       "sourceName": "The Decoder",
       "sourceId": "the-decoder",
-      "pubDate": "2026-12-19T08:50:32.000Z",
+      "pubDate": "2026-12-19T12:04:45.000Z",
       "badgeColor": "slate",
-      "angle": "Competitive Benchmark"
+      "angle": "Official Release"
     },
     {
-      "id": "anthropic-CBMicEFVX3lxTFBRdXF0N3dOZHpkY3RzWUJxaUVTdVlTVXZXMTQ2Smt4UlVaZ0VkeXQ3LVZZeFVVTHZRRXk4OGNKM2xKSDk1MUxEQ1hCU1ZWVkZHR1ZkcUo0ZW55QWUyU0VfbUN1OXdVT09MXzVXUi1NREc",
-      "title": "Anthropic Expands Safeguards on AI Research",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBRdXF0N3dOZHpkY3RzWUJxaUVTdVlTVXZXMTQ2Smt4UlVaZ0VkeXQ3LVZZeFVVTHZRRXk4OGNKM2xKSDk1MUxEQ1hCU1ZWVkZHR1ZkcUo0ZW55QWUyU0VfbUN1OXdVT09MXzVXUi1NREc?oc=5",
-      "sourceName": "Anthropic",
-      "sourceId": "anthropic",
-      "pubDate": "2026-12-19T01:45:19.000Z",
-      "badgeColor": "amber"
+      "id": "the-decoder-https://the-decoder.com/?p=44339",
+      "title": "Former OpenAI and Anthropic Researchers Accuse Companies of Weakening Safety Standards",
+      "link": "https://the-decoder.com/former-researchers-accuse-openai-and-anthropic-of-bending-safety-standards-to-keep-up-in-the-ai-race/",
+      "sourceName": "The Decoder",
+      "sourceId": "the-decoder",
+      "pubDate": "2026-12-19T12:31:48.000Z",
+      "badgeColor": "slate",
+      "angle": "Critical Debate"
     }
   ]
 }
