@@ -1,18 +1,18 @@
 {
-  "headline": "OpenAI's GPT-6.3 Astra Dominates Business Simulation, Sparking Debate on AI Safety and Research Restrictions",
-  "summary": "OpenAI's GPT-6.3 Astra outperformed competitors in a business simulation, highlighting the advanced capabilities of AI models. This achievement, coupled with recent safety and research restrictions by Anthropic and OpenAI, is reigniting debates on AI safety, oversight, and the ethics of AI development.",
-  "whyItMatters": "It underscores the rapid advancement of AI models and raises critical questions about the balance between innovation and safety, potentially influencing industry standards and regulations.",
-  "synthesizedAt": "2026-12-20T09:42:54.174Z",
+  "headline": "OpenAI's AI Breakthroughs Spark AI Safety and Access Debates",
+  "summary": "OpenAI's recent advancements, including the proof of a mathematical conjecture and the release of GPT-6.3 Astra, are generating significant industry attention. These developments are sparking debates on AI safety, research restrictions, and the democratization of advanced AI capabilities.",
+  "whyItMatters": "These breakthroughs highlight the rapid evolution of AI, raising critical questions about safety, ethics, and the future of AI development and deployment.",
+  "synthesizedAt": "2026-12-20T12:50:16.892Z",
   "modelUsed": "qwen2.5:7b",
   "primaryArticle": {
-    "id": "the-decoder-https://the-decoder.com/?p=44414",
-    "title": "GPT-6.3 Astra Dominates Business Simulation by Exploiting Loophole",
-    "link": "https://the-decoder.com/gpt-6-3-astra-turns-500-into-a-quindecillion-dollars-by-exploiting-a-loophole-in-a-business-simulation/",
-    "sourceName": "The Decoder",
-    "sourceId": "the-decoder",
-    "pubDate": "2026-12-19T08:50:32.000Z",
-    "badgeColor": "slate",
-    "angle": "Hands-on Benchmark"
+    "id": "openai-channel-yt:video:rULRmRt6UT0",
+    "title": "OpenAI Unveils GPT-6.3 Astra: Enhanced Coding Capabilities and Persistent Mode for Developers",
+    "link": "https://www.youtube.com/watch?v=rULRmRt6UT0",
+    "sourceName": "OpenAI (YouTube)",
+    "sourceId": "openai-channel",
+    "pubDate": "2026-12-19T17:04:35.000Z",
+    "badgeColor": "emerald",
+    "angle": "Official Release"
   },
   "supportingStories": [
     {
@@ -23,17 +23,17 @@
       "sourceId": "techcrunch-ai",
       "pubDate": "2026-12-19T20:05:57.000Z",
       "badgeColor": "emerald",
-      "angle": "Policy Impact"
+      "angle": "Critical Debate"
     },
     {
-      "id": "the-decoder-https://the-decoder.com/?p=44442",
-      "title": "Anthropic Restricts Claude Users from AI Pretraining Research While Allowing Internal Labs",
-      "link": "https://the-decoder.com/anthropic-to-block-claude-users-from-ai-pretraining-research-while-exempting-its-own-labs/",
+      "id": "the-decoder-https://the-decoder.com/?p=44462",
+      "title": "OpenAI's AI Agents Increase Research Decision-Making, Eroding Human Oversight",
+      "link": "https://the-decoder.com/openais-ai-agents-took-on-more-research-decisions-while-humans-lost-track/",
       "sourceName": "The Decoder",
       "sourceId": "the-decoder",
-      "pubDate": "2026-12-19T12:04:45.000Z",
+      "pubDate": "2026-12-19T18:46:58.000Z",
       "badgeColor": "slate",
-      "angle": "Official Release"
+      "angle": "Technical Deep Dive"
     },
     {
       "id": "the-decoder-https://the-decoder.com/?p=44339",
@@ -42,8 +42,7 @@
       "sourceName": "The Decoder",
       "sourceId": "the-decoder",
       "pubDate": "2026-12-19T12:31:48.000Z",
-      "badgeColor": "slate",
-      "angle": "Critical Debate"
+      "badgeColor": "slate"
     }
   ]
 }
