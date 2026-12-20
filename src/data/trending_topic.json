@@ -1,39 +1,49 @@
 {
-  "headline": "OpenAI Unveils GPT-6.3 Astra: Enhanced Coding Capabilities and Persistent Mode",
-  "summary": "OpenAI has introduced GPT-6.3 Astra, a new model with advanced coding capabilities and persistent mode, aimed at improving developer productivity. This release is generating significant industry attention due to its potential to revolutionize coding assistance and development workflows.",
-  "whyItMatters": "It underscores OpenAI's commitment to enhancing AI-driven development tools and could set new standards for coding assistants, impacting both developers and the broader tech industry.",
-  "synthesizedAt": "2026-12-20T19:04:31.281Z",
+  "headline": "OpenAI's Breakthrough in AI Proof Solves Long-Standing Mathematical Conjecture",
+  "summary": "OpenAI has announced that an internal AI model has provided a proof for the weak form of the Birch and Swinnerton-Dyer conjecture, a significant mathematical problem. This breakthrough underscores the potential of AI in solving complex, long-standing problems and highlights the rapid advancements in AI capabilities.",
+  "whyItMatters": "It demonstrates the growing capability of AI in tackling complex mathematical challenges, potentially opening new avenues for research and innovation in both AI and mathematics.",
+  "synthesizedAt": "2026-12-20T22:11:06.474Z",
   "modelUsed": "qwen2.5:7b",
   "primaryArticle": {
-    "id": "openai-channel-yt:video:rULRmRt6UT0",
-    "title": "OpenAI Unveils GPT-6.3 Astra: Enhanced Coding Capabilities and Persistent Mode for Developers",
-    "link": "https://www.youtube.com/watch?v=rULRmRt6UT0",
-    "sourceName": "OpenAI (YouTube)",
-    "sourceId": "openai-channel",
-    "pubDate": "2026-12-19T17:04:35.000Z",
-    "badgeColor": "emerald",
-    "angle": "Official Release"
+    "id": "the-decoder-https://the-decoder.com/?p=44482",
+    "title": "OpenAI Announces Breakthrough AI Proof for Long-Standing Mathematical Conjecture",
+    "link": "https://the-decoder.com/openai-claims-its-internal-ai-model-has-cracked-another-major-unsolved-problem-in-mathematics/",
+    "sourceName": "The Decoder",
+    "sourceId": "the-decoder",
+    "pubDate": "2026-12-20T11:15:08.000Z",
+    "badgeColor": "slate",
+    "angle": "Breakthrough Announcement"
   },
   "supportingStories": [
     {
-      "id": "the-zvi-https://thezvi.substack.com/p/trying-to-avoid-rsi-and-misalignment",
-      "title": "OpenAI Clarifies Focus on Controlled AI Development to Mitigate Risks",
-      "link": "https://thezvi.substack.com/p/trying-to-avoid-rsi-and-misalignment",
-      "sourceName": "Don't Worry About the Vase (Zvi)",
-      "sourceId": "the-zvi",
-      "pubDate": "2026-12-19T15:49:08.000Z",
-      "badgeColor": "emerald",
-      "angle": "Official Response"
-    },
-    {
-      "id": "openai-channel-yt:video:EwzbLgHGjj8",
-      "title": "OpenAI Developers Showcase 82 Innovative ChatGPT Plugins in One Day",
-      "link": "https://www.youtube.com/shorts/EwzbLgHGjj8",
+      "id": "openai-channel-yt:video:OA4coY6IbQ4",
+      "title": "OpenAI Unveils Skydive: Real-Time Collaboration Tool for ChatGPT",
+      "link": "https://www.youtube.com/watch?v=OA4coY6IbQ4",
       "sourceName": "OpenAI (YouTube)",
       "sourceId": "openai-channel",
-      "pubDate": "2026-12-19T15:00:35.000Z",
+      "pubDate": "2026-12-20T19:55:19.000Z",
       "badgeColor": "emerald",
-      "angle": "Developer Showcase"
+      "angle": "Technical Detail"
+    },
+    {
+      "id": "the-decoder-https://the-decoder.com/?p=44507",
+      "title": "OpenAI Demonstrates AI Self-Optimization Capabilities, Echoing Anthropic Warnings",
+      "link": "https://the-decoder.com/openai-shows-the-ai-self-optimization-potential-anthropic-warned-about/",
+      "sourceName": "The Decoder",
+      "sourceId": "the-decoder",
+      "pubDate": "2026-12-20T13:58:05.000Z",
+      "badgeColor": "slate",
+      "angle": "AI Self-Optimization"
+    },
+    {
+      "id": "the-decoder-https://the-decoder.com/?p=44479",
+      "title": "China Launches 'World AI Cooperation Organization' in Shanghai",
+      "link": "https://the-decoder.com/chinas-world-ai-cooperation-organization-officially-begins-operations-in-shanghai/",
+      "sourceName": "The Decoder",
+      "sourceId": "the-decoder",
+      "pubDate": "2026-12-20T10:35:53.000Z",
+      "badgeColor": "slate",
+      "angle": "International Collaboration"
     }
   ]
 }
