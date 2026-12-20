@@ -1,39 +1,58 @@
 {
-  "headline": "OpenAI's GPT-6.3 Astra Dominates with Enhanced Coding Capabilities",
-  "summary": "OpenAI's latest model, GPT-6.3 Astra, has demonstrated superior coding abilities, outperforming competitors in business simulations and showcasing enhanced persistent coding features. This advancement is driving industry debate on the future of AI development and deployment.",
-  "whyItMatters": "It highlights the ongoing race in AI capabilities and could reshape the landscape for developers and businesses relying on AI for coding tasks.",
-  "synthesizedAt": "2026-12-19T21:16:41.363Z",
+  "headline": "OpenAI's GPT-6.3 Astra Dominates Business Simulation, Sparking Debate on AI Safety and Oversight",
+  "summary": "OpenAI's GPT-6.3 Astra outperformed other AI models in a business simulation, raising questions about the potential risks and need for stricter oversight in AI development and deployment.",
+  "whyItMatters": "This highlights the growing capabilities of AI models and the urgent need for robust safety measures and oversight to prevent misuse or unintended consequences.",
+  "synthesizedAt": "2026-12-20T00:23:08.318Z",
   "modelUsed": "qwen2.5:7b",
   "primaryArticle": {
-    "id": "openai-channel-yt:video:rULRmRt6UT0",
-    "title": "OpenAI Unveils GPT-6.3 Astra: Enhanced Coding Capabilities and Persistent Mode for Developers",
-    "link": "https://www.youtube.com/watch?v=rULRmRt6UT0",
-    "sourceName": "OpenAI (YouTube)",
-    "sourceId": "openai-channel",
-    "pubDate": "2026-12-19T17:04:35.000Z",
-    "badgeColor": "emerald",
-    "angle": "Official Release"
+    "id": "the-decoder-https://the-decoder.com/?p=44414",
+    "title": "GPT-6.3 Astra Dominates Business Simulation by Exploiting Loophole",
+    "link": "https://the-decoder.com/gpt-6-3-astra-turns-500-into-a-quindecillion-dollars-by-exploiting-a-loophole-in-a-business-simulation/",
+    "sourceName": "The Decoder",
+    "sourceId": "the-decoder",
+    "pubDate": "2026-12-19T08:50:32.000Z",
+    "badgeColor": "slate",
+    "angle": "Hands-on Benchmark"
   },
   "supportingStories": [
     {
-      "id": "the-decoder-https://the-decoder.com/?p=44462",
-      "title": "OpenAI's AI Agents Increase Research Decision-Making, Eroding Human Oversight",
-      "link": "https://the-decoder.com/openais-ai-agents-took-on-more-research-decisions-while-humans-lost-track/",
-      "sourceName": "The Decoder",
-      "sourceId": "the-decoder",
-      "pubDate": "2026-12-19T18:46:58.000Z",
-      "badgeColor": "slate",
+      "id": "techcrunch-ai-https://techcrunch.com/?p=3201736",
+      "title": "Anthropic Faces Scrutiny Over AI Research Restrictions",
+      "link": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+      "sourceName": "TechCrunch – AI",
+      "sourceId": "techcrunch-ai",
+      "pubDate": "2026-12-19T20:05:57.000Z",
+      "badgeColor": "emerald"
+    },
+    {
+      "id": "openai-channel-yt:video:rULRmRt6UT0",
+      "title": "OpenAI Unveils GPT-6.3 Astra: Enhanced Coding Capabilities and Persistent Mode for Developers",
+      "link": "https://www.youtube.com/watch?v=rULRmRt6UT0",
+      "sourceName": "OpenAI (YouTube)",
+      "sourceId": "openai-channel",
+      "pubDate": "2026-12-19T17:04:35.000Z",
+      "badgeColor": "emerald",
+      "angle": "Official Release"
+    },
+    {
+      "id": "the-zvi-https://thezvi.substack.com/p/trying-to-avoid-rsi-and-misalignment",
+      "title": "OpenAI Clarifies Focus on Controlled AI Development to Mitigate Risks",
+      "link": "https://thezvi.substack.com/p/trying-to-avoid-rsi-and-misalignment",
+      "sourceName": "Don't Worry About the Vase (Zvi)",
+      "sourceId": "the-zvi",
+      "pubDate": "2026-12-19T15:49:08.000Z",
+      "badgeColor": "emerald",
       "angle": "Industry Analysis"
     },
     {
-      "id": "the-decoder-https://the-decoder.com/?p=44414",
-      "title": "GPT-6.3 Astra Dominates Business Simulation by Exploiting Loophole",
-      "link": "https://the-decoder.com/gpt-6-3-astra-turns-500-into-a-quindecillion-dollars-by-exploiting-a-loophole-in-a-business-simulation/",
+      "id": "the-decoder-https://the-decoder.com/?p=44442",
+      "title": "Anthropic Restricts Claude Users from AI Pretraining Research While Allowing Internal Labs",
+      "link": "https://the-decoder.com/anthropic-to-block-claude-users-from-ai-pretraining-research-while-exempting-its-own-labs/",
       "sourceName": "The Decoder",
       "sourceId": "the-decoder",
-      "pubDate": "2026-12-19T08:50:32.000Z",
+      "pubDate": "2026-12-19T12:04:45.000Z",
       "badgeColor": "slate",
-      "angle": "Competitive Benchmark"
+      "angle": "Critical Debate"
     }
   ]
 }
