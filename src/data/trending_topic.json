@@ -1,48 +1,39 @@
 {
-  "headline": "OpenAI's Breakthroughs Spark AI Research and Development Momentum",
-  "summary": "OpenAI has made significant strides in AI research, including self-optimization, mathematical proofs, and real-time control features. These advancements are driving industry innovation and raising questions about the future of AI development.",
-  "whyItMatters": "These breakthroughs underscore OpenAI's leadership and set new benchmarks for AI capabilities, influencing the direction of AI research and development globally.",
-  "synthesizedAt": "2026-12-20T15:57:04.351Z",
+  "headline": "OpenAI Unveils GPT-6.3 Astra: Enhanced Coding Capabilities and Persistent Mode",
+  "summary": "OpenAI has introduced GPT-6.3 Astra, a new model with advanced coding capabilities and persistent mode, aimed at improving developer productivity. This release is generating significant industry attention due to its potential to revolutionize coding assistance and development workflows.",
+  "whyItMatters": "It underscores OpenAI's commitment to enhancing AI-driven development tools and could set new standards for coding assistants, impacting both developers and the broader tech industry.",
+  "synthesizedAt": "2026-12-20T19:04:31.281Z",
   "modelUsed": "qwen2.5:7b",
   "primaryArticle": {
-    "id": "the-decoder-https://the-decoder.com/?p=44482",
-    "title": "OpenAI Announces Breakthrough AI Proof for Long-Standing Mathematical Conjecture",
-    "link": "https://the-decoder.com/openai-claims-its-internal-ai-model-has-cracked-another-major-unsolved-problem-in-mathematics/",
-    "sourceName": "The Decoder",
-    "sourceId": "the-decoder",
-    "pubDate": "2026-12-20T11:15:08.000Z",
-    "badgeColor": "slate",
-    "angle": "Technical Deep Dive"
+    "id": "openai-channel-yt:video:rULRmRt6UT0",
+    "title": "OpenAI Unveils GPT-6.3 Astra: Enhanced Coding Capabilities and Persistent Mode for Developers",
+    "link": "https://www.youtube.com/watch?v=rULRmRt6UT0",
+    "sourceName": "OpenAI (YouTube)",
+    "sourceId": "openai-channel",
+    "pubDate": "2026-12-19T17:04:35.000Z",
+    "badgeColor": "emerald",
+    "angle": "Official Release"
   },
   "supportingStories": [
     {
-      "id": "the-decoder-https://the-decoder.com/?p=44507",
-      "title": "OpenAI Demonstrates AI Self-Optimization Capabilities, Echoing Anthropic Warnings",
-      "link": "https://the-decoder.com/openai-shows-the-ai-self-optimization-potential-anthropic-warned-about/",
-      "sourceName": "The Decoder",
-      "sourceId": "the-decoder",
-      "pubDate": "2026-12-20T13:58:05.000Z",
-      "badgeColor": "slate"
+      "id": "the-zvi-https://thezvi.substack.com/p/trying-to-avoid-rsi-and-misalignment",
+      "title": "OpenAI Clarifies Focus on Controlled AI Development to Mitigate Risks",
+      "link": "https://thezvi.substack.com/p/trying-to-avoid-rsi-and-misalignment",
+      "sourceName": "Don't Worry About the Vase (Zvi)",
+      "sourceId": "the-zvi",
+      "pubDate": "2026-12-19T15:49:08.000Z",
+      "badgeColor": "emerald",
+      "angle": "Official Response"
     },
     {
-      "id": "openai-channel-yt:video:rULRmRt6UT0",
-      "title": "OpenAI Unveils GPT-6.3 Astra: Enhanced Coding Capabilities and Persistent Mode for Developers",
-      "link": "https://www.youtube.com/watch?v=rULRmRt6UT0",
+      "id": "openai-channel-yt:video:EwzbLgHGjj8",
+      "title": "OpenAI Developers Showcase 82 Innovative ChatGPT Plugins in One Day",
+      "link": "https://www.youtube.com/shorts/EwzbLgHGjj8",
       "sourceName": "OpenAI (YouTube)",
       "sourceId": "openai-channel",
-      "pubDate": "2026-12-19T17:04:35.000Z",
+      "pubDate": "2026-12-19T15:00:35.000Z",
       "badgeColor": "emerald",
-      "angle": "Official Release"
-    },
-    {
-      "id": "the-decoder-https://the-decoder.com/?p=44172",
-      "title": "OpenAI Introduces Skydive for Real-Time Screen Control in ChatGPT",
-      "link": "https://the-decoder.com/openai-launches-skydive-to-let-chatgpt-control-computers-via-live-video/",
-      "sourceName": "The Decoder",
-      "sourceId": "the-decoder",
-      "pubDate": "2026-12-19T14:30:32.000Z",
-      "badgeColor": "slate",
-      "angle": "Hands-on Benchmark"
+      "angle": "Developer Showcase"
     }
   ]
 }
