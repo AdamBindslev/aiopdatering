@@ -1,48 +1,38 @@
 {
-  "headline": "OpenAI's Breakthrough in AI Proof Solves Long-Standing Mathematical Conjecture",
-  "summary": "OpenAI has announced that its internal AI model has provided a proof for the weak form of the Birch and Swinnerton-Dyer conjecture, a significant mathematical problem. This breakthrough showcases the potential of AI in solving complex, long-standing problems and highlights the rapid advancements in AI capabilities.",
-  "whyItMatters": "This achievement underscores the growing capabilities of AI in fields beyond its traditional applications, potentially opening new avenues for research and innovation.",
-  "synthesizedAt": "2026-12-21T01:16:55.107Z",
+  "headline": "OpenAI's GPT-6.3 Astra Launches with Enhanced Coding Capabilities",
+  "summary": "OpenAI has unveiled GPT-6.3 Astra, a new model with advanced coding features, sparking industry interest and debate over its potential impact on developer workflows and productivity.",
+  "whyItMatters": "This release highlights OpenAI's ongoing commitment to advancing AI capabilities, particularly in coding, and could set new standards for developer tools and collaboration.",
+  "synthesizedAt": "2026-12-21T04:23:42.685Z",
   "modelUsed": "qwen2.5:7b",
   "primaryArticle": {
-    "id": "the-decoder-https://the-decoder.com/?p=44482",
-    "title": "OpenAI Announces Breakthrough AI Proof for Long-Standing Mathematical Conjecture",
-    "link": "https://the-decoder.com/openai-claims-its-internal-ai-model-has-cracked-another-major-unsolved-problem-in-mathematics/",
-    "sourceName": "The Decoder",
-    "sourceId": "the-decoder",
-    "pubDate": "2026-12-20T11:15:08.000Z",
-    "badgeColor": "slate",
-    "angle": "Breakthrough Announcement"
+    "id": "openai-channel-yt:video:rULRmRt6UT0",
+    "title": "OpenAI Unveils GPT-6.3 Astra: Enhanced Coding Capabilities and Persistent Mode for Developers",
+    "link": "https://www.youtube.com/watch?v=rULRmRt6UT0",
+    "sourceName": "OpenAI (YouTube)",
+    "sourceId": "openai-channel",
+    "pubDate": "2026-12-19T17:04:35.000Z",
+    "badgeColor": "emerald",
+    "angle": "Official Release"
   },
   "supportingStories": [
     {
-      "id": "lex-fridman-yt:video:Ghu6Od2nCuA",
-      "title": "Lex Fridman Podcast Discusses Claude Code and AI Agents with Anthropic Experts",
-      "link": "https://www.youtube.com/watch?v=Ghu6Od2nCuA",
-      "sourceName": "Lex Fridman Podcast",
-      "sourceId": "lex-fridman",
-      "pubDate": "2026-12-20T21:24:17.000Z",
-      "badgeColor": "slate",
-      "angle": "Technical Deep Dive"
+      "id": "openai-channel-yt:video:OA4coY6IbQ4",
+      "title": "OpenAI Unveils Skydive: Real-Time Collaboration Tool for ChatGPT",
+      "link": "https://www.youtube.com/watch?v=OA4coY6IbQ4",
+      "sourceName": "OpenAI (YouTube)",
+      "sourceId": "openai-channel",
+      "pubDate": "2026-12-20T19:55:19.000Z",
+      "badgeColor": "emerald"
     },
     {
-      "id": "the-decoder-https://the-decoder.com/?p=44507",
-      "title": "OpenAI Demonstrates AI Self-Optimization Capabilities, Echoing Anthropic Warnings",
-      "link": "https://the-decoder.com/openai-shows-the-ai-self-optimization-potential-anthropic-warned-about/",
-      "sourceName": "The Decoder",
-      "sourceId": "the-decoder",
-      "pubDate": "2026-12-20T13:58:05.000Z",
-      "badgeColor": "slate"
-    },
-    {
-      "id": "the-decoder-https://the-decoder.com/?p=44472",
-      "title": "Simple AI Agents Outperform Complex Tools in Detecting Software Logic Bugs",
-      "link": "https://the-decoder.com/even-simple-ai-agents-outperform-complex-analysis-tools-at-detecting-software-logic-bugs/",
-      "sourceName": "The Decoder",
-      "sourceId": "the-decoder",
-      "pubDate": "2026-12-20T10:00:20.000Z",
-      "badgeColor": "slate",
-      "angle": "Industry Analysis"
+      "id": "openai-channel-yt:video:EwzbLgHGjj8",
+      "title": "OpenAI Developers Showcase 82 Innovative ChatGPT Plugins in One Day",
+      "link": "https://www.youtube.com/shorts/EwzbLgHGjj8",
+      "sourceName": "OpenAI (YouTube)",
+      "sourceId": "openai-channel",
+      "pubDate": "2026-12-19T15:00:35.000Z",
+      "badgeColor": "emerald",
+      "angle": "Developer Showcase"
     }
   ]
 }
