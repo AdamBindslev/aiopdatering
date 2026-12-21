@@ -1,38 +1,39 @@
 {
-  "headline": "AI Safety and Regulation Gain Momentum as Open-Source Models Challenge Proprietary Systems",
-  "summary": "There is a growing focus on AI safety and regulation, with both industry players and policymakers taking action. Open-source models are challenging proprietary systems, while tech giants and startups face scrutiny over their AI research and deployment practices.",
-  "whyItMatters": "This trend highlights the increasing importance of ethical AI development and governance, affecting how AI technologies are deployed and regulated globally.",
-  "synthesizedAt": "2026-12-21T07:30:04.595Z",
+  "headline": "OpenAI's AI Breakthroughs Spark AI Research and Deployment Discussions",
+  "summary": "OpenAI has made significant strides in AI research, including proving a long-standing mathematical conjecture and demonstrating self-optimization capabilities. These advancements are sparking debates on AI deployment, ethics, and the future of AI research.",
+  "whyItMatters": "These breakthroughs highlight the rapid progress in AI and raise important questions about the role of AI in society, research ethics, and technological advancement.",
+  "synthesizedAt": "2026-12-21T10:36:53.627Z",
   "modelUsed": "qwen2.5:7b",
   "primaryArticle": {
-    "id": "tech-policy-press-https://techpolicy.press/four-states-sue-to-halt-high-risk-ai",
-    "title": "Four States File Lawsuits to Halt Deployment of 'High-Risk AI'",
-    "link": "https://techpolicy.press/four-states-sue-to-halt-high-risk-ai",
-    "sourceName": "Tech Policy Press",
-    "sourceId": "tech-policy-press",
-    "pubDate": "2026-12-20T16:27:16.000Z",
+    "id": "the-decoder-https://the-decoder.com/?p=44482",
+    "title": "OpenAI Announces Breakthrough AI Proof for Long-Standing Mathematical Conjecture",
+    "link": "https://the-decoder.com/openai-claims-its-internal-ai-model-has-cracked-another-major-unsolved-problem-in-mathematics/",
+    "sourceName": "The Decoder",
+    "sourceId": "the-decoder",
+    "pubDate": "2026-12-20T11:15:08.000Z",
     "badgeColor": "slate",
-    "angle": "Legal Action"
+    "angle": "Breakthrough Announcement"
   },
   "supportingStories": [
     {
-      "id": "techcrunch-ai-https://techcrunch.com/?p=3201807",
-      "title": "US Senate Approves New Chip Export Controls",
-      "link": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
-      "sourceName": "TechCrunch – AI",
-      "sourceId": "techcrunch-ai",
-      "pubDate": "2026-12-20T21:05:06.000Z",
-      "badgeColor": "emerald"
+      "id": "ml-street-talk-yt:video:WBduInNhsAc",
+      "title": "AI Scientist Discusses Trade-offs in Simulation Design",
+      "link": "https://www.youtube.com/shorts/WBduInNhsAc",
+      "sourceName": "Machine Learning Street Talk",
+      "sourceId": "ml-street-talk",
+      "pubDate": "2026-12-20T08:06:41.000Z",
+      "badgeColor": "violet",
+      "angle": "Research Trade-offs"
     },
     {
-      "id": "the-decoder-https://the-decoder.com/?p=44512",
-      "title": "Tech Companies Expanding Terms of Service to Limit Independent AI Testing",
-      "link": "https://the-decoder.com/tech-companies-are-using-terms-of-service-to-block-independent-ai-tests/",
-      "sourceName": "The Decoder",
-      "sourceId": "the-decoder",
-      "pubDate": "2026-12-20T15:54:23.000Z",
-      "badgeColor": "slate",
-      "angle": "Industry Analysis"
+      "id": "nvidia-developer-yt:video:LijxpvMx-Zo",
+      "title": "NVIDIA Developer Warns Against Research Restrictions in AI",
+      "link": "https://www.youtube.com/shorts/LijxpvMx-Zo",
+      "sourceName": "NVIDIA Developer",
+      "sourceId": "nvidia-developer",
+      "pubDate": "2026-12-20T01:32:26.000Z",
+      "badgeColor": "green",
+      "angle": "Research Freedom"
     },
     {
       "id": "techcrunch-ai-https://techcrunch.com/?p=3201736",
@@ -42,17 +43,7 @@
       "sourceId": "techcrunch-ai",
       "pubDate": "2026-12-19T20:05:57.000Z",
       "badgeColor": "emerald",
-      "angle": "Company Scrutiny"
-    },
-    {
-      "id": "interconnects-https://www.interconnects.ai/p/anthropics-guardrails-against-open",
-      "title": "Experts Warn Anthropic’s Guardrails May Increase AI Safety Risks",
-      "link": "https://www.interconnects.ai/p/anthropics-guardrails-against-open",
-      "sourceName": "Interconnects (Nathan Lambert)",
-      "sourceId": "interconnects",
-      "pubDate": "2026-12-19T14:24:43.000Z",
-      "badgeColor": "indigo",
-      "angle": "Expert Critique"
+      "angle": "Ethical Concerns"
     }
   ]
 }
