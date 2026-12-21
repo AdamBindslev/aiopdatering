@@ -1,38 +1,58 @@
 {
-  "headline": "OpenAI's GPT-6.3 Astra Launches with Enhanced Coding Capabilities",
-  "summary": "OpenAI has unveiled GPT-6.3 Astra, a new model with advanced coding features, sparking industry interest and debate over its potential impact on developer workflows and productivity.",
-  "whyItMatters": "This release highlights OpenAI's ongoing commitment to advancing AI capabilities, particularly in coding, and could set new standards for developer tools and collaboration.",
-  "synthesizedAt": "2026-12-21T04:23:42.685Z",
+  "headline": "AI Safety and Regulation Gain Momentum as Open-Source Models Challenge Proprietary Systems",
+  "summary": "There is a growing focus on AI safety and regulation, with both industry players and policymakers taking action. Open-source models are challenging proprietary systems, while tech giants and startups face scrutiny over their AI research and deployment practices.",
+  "whyItMatters": "This trend highlights the increasing importance of ethical AI development and governance, affecting how AI technologies are deployed and regulated globally.",
+  "synthesizedAt": "2026-12-21T07:30:04.595Z",
   "modelUsed": "qwen2.5:7b",
   "primaryArticle": {
-    "id": "openai-channel-yt:video:rULRmRt6UT0",
-    "title": "OpenAI Unveils GPT-6.3 Astra: Enhanced Coding Capabilities and Persistent Mode for Developers",
-    "link": "https://www.youtube.com/watch?v=rULRmRt6UT0",
-    "sourceName": "OpenAI (YouTube)",
-    "sourceId": "openai-channel",
-    "pubDate": "2026-12-19T17:04:35.000Z",
-    "badgeColor": "emerald",
-    "angle": "Official Release"
+    "id": "tech-policy-press-https://techpolicy.press/four-states-sue-to-halt-high-risk-ai",
+    "title": "Four States File Lawsuits to Halt Deployment of 'High-Risk AI'",
+    "link": "https://techpolicy.press/four-states-sue-to-halt-high-risk-ai",
+    "sourceName": "Tech Policy Press",
+    "sourceId": "tech-policy-press",
+    "pubDate": "2026-12-20T16:27:16.000Z",
+    "badgeColor": "slate",
+    "angle": "Legal Action"
   },
   "supportingStories": [
     {
-      "id": "openai-channel-yt:video:OA4coY6IbQ4",
-      "title": "OpenAI Unveils Skydive: Real-Time Collaboration Tool for ChatGPT",
-      "link": "https://www.youtube.com/watch?v=OA4coY6IbQ4",
-      "sourceName": "OpenAI (YouTube)",
-      "sourceId": "openai-channel",
-      "pubDate": "2026-12-20T19:55:19.000Z",
+      "id": "techcrunch-ai-https://techcrunch.com/?p=3201807",
+      "title": "US Senate Approves New Chip Export Controls",
+      "link": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+      "sourceName": "TechCrunch – AI",
+      "sourceId": "techcrunch-ai",
+      "pubDate": "2026-12-20T21:05:06.000Z",
       "badgeColor": "emerald"
     },
     {
-      "id": "openai-channel-yt:video:EwzbLgHGjj8",
-      "title": "OpenAI Developers Showcase 82 Innovative ChatGPT Plugins in One Day",
-      "link": "https://www.youtube.com/shorts/EwzbLgHGjj8",
-      "sourceName": "OpenAI (YouTube)",
-      "sourceId": "openai-channel",
-      "pubDate": "2026-12-19T15:00:35.000Z",
+      "id": "the-decoder-https://the-decoder.com/?p=44512",
+      "title": "Tech Companies Expanding Terms of Service to Limit Independent AI Testing",
+      "link": "https://the-decoder.com/tech-companies-are-using-terms-of-service-to-block-independent-ai-tests/",
+      "sourceName": "The Decoder",
+      "sourceId": "the-decoder",
+      "pubDate": "2026-12-20T15:54:23.000Z",
+      "badgeColor": "slate",
+      "angle": "Industry Analysis"
+    },
+    {
+      "id": "techcrunch-ai-https://techcrunch.com/?p=3201736",
+      "title": "Anthropic Faces Scrutiny Over AI Research Restrictions",
+      "link": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+      "sourceName": "TechCrunch – AI",
+      "sourceId": "techcrunch-ai",
+      "pubDate": "2026-12-19T20:05:57.000Z",
       "badgeColor": "emerald",
-      "angle": "Developer Showcase"
+      "angle": "Company Scrutiny"
+    },
+    {
+      "id": "interconnects-https://www.interconnects.ai/p/anthropics-guardrails-against-open",
+      "title": "Experts Warn Anthropic’s Guardrails May Increase AI Safety Risks",
+      "link": "https://www.interconnects.ai/p/anthropics-guardrails-against-open",
+      "sourceName": "Interconnects (Nathan Lambert)",
+      "sourceId": "interconnects",
+      "pubDate": "2026-12-19T14:24:43.000Z",
+      "badgeColor": "indigo",
+      "angle": "Expert Critique"
     }
   ]
 }
