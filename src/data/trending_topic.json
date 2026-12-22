@@ -1,39 +1,39 @@
 {
-  "headline": "AI Agents and Services Face Growing Security Threats and Regulatory Scrutiny",
-  "summary": "A series of articles highlight the increasing security risks and regulatory challenges surrounding AI agents and services, from large-scale malware campaigns to petitions against AI assistants. This trend underscores the need for robust security measures and ethical considerations in AI development.",
-  "whyItMatters": "It emphasizes the critical need for enhanced security protocols and ethical guidelines in AI deployment, impacting both developers and users.",
-  "synthesizedAt": "2026-12-22T14:46:14.904Z",
+  "headline": "Meta's Muse Network Paves Way for Direct AI Agent Communication",
+  "summary": "Meta has launched the Muse Network, enabling direct communication between AI agents for enhanced coordination. This development is reshaping how AI agents interact, potentially leading to more efficient and autonomous systems.",
+  "whyItMatters": "It facilitates more seamless and secure interactions between AI agents, which could significantly improve the performance and reliability of AI systems in various applications.",
+  "synthesizedAt": "2026-12-22T17:49:45.710Z",
   "modelUsed": "qwen2.5:7b",
   "primaryArticle": {
-    "id": "the-decoder-https://the-decoder.com/?p=44591",
-    "title": "Large-Scale Malware Campaign Targets AI Agents Through Skills.sh Directory",
-    "link": "https://the-decoder.com/around-9100-malicious-skills-trick-ai-agents-into-installing-malware/",
+    "id": "the-decoder-https://the-decoder.com/?p=44594",
+    "title": "Meta's Muse Network Enables Direct Communication Between AI Agents for Enhanced Coordination",
+    "link": "https://the-decoder.com/your-meta-muse-ai-agent-can-now-talk-directly-to-your-friends-agents-to-sort-out-plans/",
     "sourceName": "The Decoder",
     "sourceId": "the-decoder",
-    "pubDate": "2026-12-22T08:32:23.000Z",
+    "pubDate": "2026-12-22T08:25:09.000Z",
     "badgeColor": "slate",
-    "angle": "Cybersecurity Incident"
+    "angle": "Official Launch"
   },
   "supportingStories": [
     {
-      "id": "techcrunch-ai-https://techcrunch.com/?p=3202466",
-      "title": "Indian Nonprofit Petitions Competition Regulator to Block Meta’s Muse on WhatsApp",
-      "link": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
-      "sourceName": "TechCrunch – AI",
-      "sourceId": "techcrunch-ai",
-      "pubDate": "2026-12-22T13:33:18.000Z",
-      "badgeColor": "emerald",
-      "angle": "Regulatory Concern"
+      "id": "cognitive-revolution-yt:video:mAmsZtWst5w",
+      "title": "KradleBench Introduces Multi-Agent Testing in Minecraft for Advanced AI Evaluation",
+      "link": "https://www.youtube.com/watch?v=mAmsZtWst5w",
+      "sourceName": "The Cognitive Revolution",
+      "sourceId": "cognitive-revolution",
+      "pubDate": "2026-12-22T14:04:30.000Z",
+      "badgeColor": "teal",
+      "angle": "Technical Deep Dive"
     },
     {
-      "id": "the-decoder-https://the-decoder.com/?p=44594",
-      "title": "Meta's Muse Network Enables Direct Communication Between AI Agents for Enhanced Coordination",
-      "link": "https://the-decoder.com/your-meta-muse-ai-agent-can-now-talk-directly-to-your-friends-agents-to-sort-out-plans/",
+      "id": "the-decoder-https://the-decoder.com/?p=44591",
+      "title": "Large-Scale Malware Campaign Targets AI Agents Through Skills.sh Directory",
+      "link": "https://the-decoder.com/around-9100-malicious-skills-trick-ai-agents-into-installing-malware/",
       "sourceName": "The Decoder",
       "sourceId": "the-decoder",
-      "pubDate": "2026-12-22T08:25:09.000Z",
+      "pubDate": "2026-12-22T08:32:23.000Z",
       "badgeColor": "slate",
-      "angle": "AI Agent Communication"
+      "angle": "Security Concerns"
     }
   ]
 }
