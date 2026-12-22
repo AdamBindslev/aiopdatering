@@ -1,37 +1,28 @@
 {
-  "headline": "OpenAI and Anthropic Model Updates Drive AI Industry Momentum",
-  "summary": "OpenAI and Anthropic have released significant updates to their AI models, enhancing capabilities and driving industry innovation. These advancements are creating a competitive landscape and setting new standards for AI performance and ethical considerations.",
-  "whyItMatters": "These updates are crucial for setting the direction of AI development, influencing model design, and shaping ethical frameworks in the industry.",
-  "synthesizedAt": "2026-12-21T23:08:32.310Z",
+  "headline": "Anthropic's Claude Models Dominating AI Landscape with Enhanced Capabilities",
+  "summary": "Anthropic has released updated versions of its Claude models, Opus 5.6 and Sonnet 5.6, which are achieving top positions in various AI benchmarks. This trend is driving significant industry attention and competition, as other players adapt and respond.",
+  "whyItMatters": "It highlights the rapid advancements in AI model capabilities and sets a new standard for performance, influencing the broader AI ecosystem and developer strategies.",
+  "synthesizedAt": "2026-12-22T02:13:30.799Z",
   "modelUsed": "qwen2.5:7b",
   "primaryArticle": {
-    "id": "the-decoder-https://the-decoder.com/?p=44578",
-    "title": "Anthropic Launches Claude Opus 5.6 and Sonnet 5.6 with Enhanced Agentic Coding and Spatial Reasoning",
-    "link": "https://the-decoder.com/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-with-improved-computer-use-and-spatial-reasoning/",
-    "sourceName": "The Decoder",
-    "sourceId": "the-decoder",
-    "pubDate": "2026-12-21T21:06:47.000Z",
-    "badgeColor": "slate",
+    "id": "simon-willison-https://simonwillison.net/2026/Dec/21/artificial-analysis/",
+    "title": "Anthropic Launches Claude Opus 5.6 and Sonnet 5.6, Dominating Artificial Analysis Index",
+    "link": "https://simonwillison.net/2026/Dec/21/artificial-analysis/",
+    "sourceName": "Simon Willison",
+    "sourceId": "simon-willison",
+    "pubDate": "2026-12-21T23:59:32.000Z",
+    "badgeColor": "green",
     "angle": "Official Release"
   },
   "supportingStories": [
     {
-      "id": "techcrunch-ai-https://techcrunch.com/?p=3201977",
-      "title": "Microsoft CEO Criticizes AI Labs for Exploiting Cybersecurity Crises",
-      "link": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
-      "sourceName": "TechCrunch – AI",
-      "sourceId": "techcrunch-ai",
-      "pubDate": "2026-12-21T21:55:48.000Z",
-      "badgeColor": "emerald"
-    },
-    {
-      "id": "techcrunch-ai-https://techcrunch.com/?p=3202086",
-      "title": "OpenAI Eases Model Access for Cybersecurity Professionals",
-      "link": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
-      "sourceName": "TechCrunch – AI",
-      "sourceId": "techcrunch-ai",
-      "pubDate": "2026-12-21T21:35:40.000Z",
-      "badgeColor": "emerald",
+      "id": "the-decoder-https://the-decoder.com/?p=44578",
+      "title": "Anthropic Launches Claude Opus 5.6 and Sonnet 5.6 with Enhanced Agentic Coding and Spatial Reasoning",
+      "link": "https://the-decoder.com/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-with-improved-computer-use-and-spatial-reasoning/",
+      "sourceName": "The Decoder",
+      "sourceId": "the-decoder",
+      "pubDate": "2026-12-21T21:06:47.000Z",
+      "badgeColor": "slate",
       "angle": "Technical Deep Dive"
     },
     {
@@ -45,14 +36,13 @@
       "angle": "Industry Analysis"
     },
     {
-      "id": "techcrunch-ai-https://techcrunch.com/?p=3201974",
-      "title": "OpenAI Seeks Partners for Unreleased GPT-Ada Model",
-      "link": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
-      "sourceName": "TechCrunch – AI",
-      "sourceId": "techcrunch-ai",
-      "pubDate": "2026-12-21T18:05:35.000Z",
-      "badgeColor": "emerald",
-      "angle": "Market Competition"
+      "id": "aws-ml-a8e71540110ae211cbf0e13283620b7281c0ca62",
+      "title": "AWS Launches Updated Claude Models on Amazon Bedrock and Claude Platform",
+      "link": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-opus-5-6-and-claude-sonnet-5-6-on-aws/",
+      "sourceName": "AWS Machine Learning",
+      "sourceId": "aws-ml",
+      "pubDate": "2026-12-21T19:58:28.000Z",
+      "badgeColor": "amber"
     }
   ]
 }
