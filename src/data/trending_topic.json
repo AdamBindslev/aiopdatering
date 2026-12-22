@@ -1,20 +1,30 @@
 {
-  "headline": "Anthropic's Claude Models Dominating AI Landscape with Enhanced Capabilities",
-  "summary": "Anthropic has released updated versions of its Claude models, Opus 5.6 and Sonnet 5.6, which are achieving top positions in various AI benchmarks. This trend is driving significant industry attention and competition, as other players adapt and respond.",
-  "whyItMatters": "It highlights the rapid advancements in AI model capabilities and sets a new standard for performance, influencing the broader AI ecosystem and developer strategies.",
-  "synthesizedAt": "2026-12-22T02:13:30.799Z",
+  "headline": "Latent Space Models Challenge Anthropic's Leadership in AI",
+  "summary": "Latent Space has released Opus 5.6 and Sonnet 5.6, achieving state-of-the-art performance and putting pressure on Anthropic's Claude models. This competition is driving innovation and potentially lowering barriers to advanced AI capabilities.",
+  "whyItMatters": "This competition highlights the rapid advancement in AI models and could lead to more open and accessible AI technologies, reducing dependency on proprietary systems.",
+  "synthesizedAt": "2026-12-22T05:19:41.068Z",
   "modelUsed": "qwen2.5:7b",
   "primaryArticle": {
-    "id": "simon-willison-https://simonwillison.net/2026/Dec/21/artificial-analysis/",
-    "title": "Anthropic Launches Claude Opus 5.6 and Sonnet 5.6, Dominating Artificial Analysis Index",
-    "link": "https://simonwillison.net/2026/Dec/21/artificial-analysis/",
-    "sourceName": "Simon Willison",
-    "sourceId": "simon-willison",
-    "pubDate": "2026-12-21T23:59:32.000Z",
-    "badgeColor": "green",
+    "id": "latent-space-urn:latent-space:post:post_6dfda6ef-be7a-4fd7-bd07-664316401831",
+    "title": "Opus 5.6 and Sonnet 5.6 Release Puts Pressure on Anthropic with SOTA LLM and Cost Reduction",
+    "link": "https://latent.space/p/ainews-claude-opus-sonnet-5-6/",
+    "sourceName": "Latent Space (Swyx & Alessio)",
+    "sourceId": "latent-space",
+    "pubDate": "2026-12-22T03:18:21.000Z",
+    "badgeColor": "pink",
     "angle": "Official Release"
   },
   "supportingStories": [
+    {
+      "id": "simon-willison-https://simonwillison.net/2026/Dec/21/artificial-analysis/",
+      "title": "Anthropic Launches Claude Opus 5.6 and Sonnet 5.6, Dominating Artificial Analysis Index",
+      "link": "https://simonwillison.net/2026/Dec/21/artificial-analysis/",
+      "sourceName": "Simon Willison",
+      "sourceId": "simon-willison",
+      "pubDate": "2026-12-21T23:59:32.000Z",
+      "badgeColor": "green",
+      "angle": "Technical Deep Dive"
+    },
     {
       "id": "the-decoder-https://the-decoder.com/?p=44578",
       "title": "Anthropic Launches Claude Opus 5.6 and Sonnet 5.6 with Enhanced Agentic Coding and Spatial Reasoning",
@@ -23,7 +33,7 @@
       "sourceId": "the-decoder",
       "pubDate": "2026-12-21T21:06:47.000Z",
       "badgeColor": "slate",
-      "angle": "Technical Deep Dive"
+      "angle": "Industry Analysis"
     },
     {
       "id": "techcrunch-ai-https://techcrunch.com/?p=3201963",
@@ -32,17 +42,7 @@
       "sourceName": "TechCrunch – AI",
       "sourceId": "techcrunch-ai",
       "pubDate": "2026-12-21T19:30:00.000Z",
-      "badgeColor": "emerald",
-      "angle": "Industry Analysis"
-    },
-    {
-      "id": "aws-ml-a8e71540110ae211cbf0e13283620b7281c0ca62",
-      "title": "AWS Launches Updated Claude Models on Amazon Bedrock and Claude Platform",
-      "link": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-opus-5-6-and-claude-sonnet-5-6-on-aws/",
-      "sourceName": "AWS Machine Learning",
-      "sourceId": "aws-ml",
-      "pubDate": "2026-12-21T19:58:28.000Z",
-      "badgeColor": "amber"
+      "badgeColor": "emerald"
     }
   ]
 }
