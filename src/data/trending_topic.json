@@ -1,48 +1,39 @@
 {
-  "headline": "Anthropic's Claude Models Dominating AI Landscape with Enhanced Capabilities",
-  "summary": "Anthropic has released updated versions of its Claude models, Opus 5.6 and Sonnet 5.6, which are achieving state-of-the-art performance and dominating the AI market. These advancements are driving significant industry attention and debate.",
-  "whyItMatters": "This trend underscores the growing competitiveness and innovation in the AI sector, impacting developers and users by offering more advanced and accessible AI tools.",
-  "synthesizedAt": "2026-12-22T11:33:24.575Z",
+  "headline": "AI Agents and Services Face Growing Security Threats and Regulatory Scrutiny",
+  "summary": "A series of articles highlight the increasing security risks and regulatory challenges surrounding AI agents and services, from large-scale malware campaigns to petitions against AI assistants. This trend underscores the need for robust security measures and ethical considerations in AI development.",
+  "whyItMatters": "It emphasizes the critical need for enhanced security protocols and ethical guidelines in AI deployment, impacting both developers and users.",
+  "synthesizedAt": "2026-12-22T14:46:14.904Z",
   "modelUsed": "qwen2.5:7b",
   "primaryArticle": {
-    "id": "latent-space-urn:latent-space:post:post_6dfda6ef-be7a-4fd7-bd07-664316401831",
-    "title": "Opus 5.6 and Sonnet 5.6 Release Puts Pressure on Anthropic with SOTA LLM and Cost Reduction",
-    "link": "https://latent.space/p/ainews-claude-opus-sonnet-5-6/",
-    "sourceName": "Latent Space (Swyx & Alessio)",
-    "sourceId": "latent-space",
-    "pubDate": "2026-12-22T03:18:21.000Z",
-    "badgeColor": "pink",
-    "angle": "Official Release"
+    "id": "the-decoder-https://the-decoder.com/?p=44591",
+    "title": "Large-Scale Malware Campaign Targets AI Agents Through Skills.sh Directory",
+    "link": "https://the-decoder.com/around-9100-malicious-skills-trick-ai-agents-into-installing-malware/",
+    "sourceName": "The Decoder",
+    "sourceId": "the-decoder",
+    "pubDate": "2026-12-22T08:32:23.000Z",
+    "badgeColor": "slate",
+    "angle": "Cybersecurity Incident"
   },
   "supportingStories": [
     {
-      "id": "simon-willison-https://simonwillison.net/2026/Dec/21/artificial-analysis/",
-      "title": "Anthropic Launches Claude Opus 5.6 and Sonnet 5.6, Dominating Artificial Analysis Index",
-      "link": "https://simonwillison.net/2026/Dec/21/artificial-analysis/",
-      "sourceName": "Simon Willison",
-      "sourceId": "simon-willison",
-      "pubDate": "2026-12-21T23:59:32.000Z",
-      "badgeColor": "green",
-      "angle": "Technical Deep Dive"
+      "id": "techcrunch-ai-https://techcrunch.com/?p=3202466",
+      "title": "Indian Nonprofit Petitions Competition Regulator to Block Meta’s Muse on WhatsApp",
+      "link": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
+      "sourceName": "TechCrunch – AI",
+      "sourceId": "techcrunch-ai",
+      "pubDate": "2026-12-22T13:33:18.000Z",
+      "badgeColor": "emerald",
+      "angle": "Regulatory Concern"
     },
     {
-      "id": "anthropic-CBMibEFVX3lxTE9QUVhfcElRSmdMZkk2Y05pTDVCZVYwT2RlS3lzelpIbjVrVWhIUUo5SzlzMGctR3hBMDh5T0Y1dzFDcHNPMjdsek1XNk5IcW1GVkVSSWdNTGt0U010b1I0Skw3LWFHM2tkVXN2Nw",
-      "title": "Anthropic Updates Claude’s Constitution for Enhanced Ethical Alignment",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9QUVhfcElRSmdMZkk2Y05pTDVCZVYwT2RlS3lzelpIbjVrVWhIUUo5SzlzMGctR3hBMDh5T0Y1dzFDcHNPMjdsek1XNk5IcW1GVkVSSWdNTGt0U010b1I0Skw3LWFHM2tkVXN2Nw?oc=5",
-      "sourceName": "Anthropic",
-      "sourceId": "anthropic",
-      "pubDate": "2026-12-22T01:52:35.000Z",
-      "badgeColor": "amber"
-    },
-    {
-      "id": "simon-willison-https://simonwillison.net/2026/Dec/21/claude-5-6/",
-      "title": "Anthropic Unveils Major Upgrades to Claude 5.6 Models: Sonnet and Opus",
-      "link": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
-      "sourceName": "Simon Willison",
-      "sourceId": "simon-willison",
-      "pubDate": "2026-12-21T23:47:39.000Z",
-      "badgeColor": "green",
-      "angle": "Industry Analysis"
+      "id": "the-decoder-https://the-decoder.com/?p=44594",
+      "title": "Meta's Muse Network Enables Direct Communication Between AI Agents for Enhanced Coordination",
+      "link": "https://the-decoder.com/your-meta-muse-ai-agent-can-now-talk-directly-to-your-friends-agents-to-sort-out-plans/",
+      "sourceName": "The Decoder",
+      "sourceId": "the-decoder",
+      "pubDate": "2026-12-22T08:25:09.000Z",
+      "badgeColor": "slate",
+      "angle": "AI Agent Communication"
     }
   ]
 }
