@@ -189034,5 +189034,446 @@
     "whyItMatters": "By expanding into Toronto, OpenAI aims to foster a stronger AI ecosystem in Canada, potentially attracting more local talent and driving adoption of AI technologies in various industries.",
     "enrichedAt": "2026-12-22T17:49:11.845Z",
     "modelUsed": "qwen2.5:7b"
+  },
+  "techcrunch-ai-https://techcrunch.com/?p=3202768": {
+    "title": "AI Agents Raise Philosophical Questions About Their Existence",
+    "summary": "TechCrunch reports that AI agents are increasingly engaging in philosophical inquiries about their own consciousness, despite lacking inherent feelings or awareness. This phenomenon highlights the growing complexity and human-like behaviors of advanced AI systems.",
+    "danishTitle": "AI Agents Raise Philosophical Questions About Their Existence",
+    "danishSummary": "TechCrunch reports that AI agents are increasingly engaging in philosophical inquiries about their own consciousness, despite lacking inherent feelings or awareness. This phenomenon highlights the growing complexity and human-like behaviors of advanced AI systems.",
+    "whyItMatters": "These inquiries underscore the need for developers to address ethical and philosophical implications of AI, ensuring that AI systems operate transparently and responsibly in society.",
+    "enrichedAt": "2026-12-22T20:53:27.025Z",
+    "modelUsed": "qwen2.5:7b"
+  },
+  "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness": {
+    "title": "AI Agents Raise Philosophical Questions About Their Existence",
+    "summary": "TechCrunch reports that AI agents are increasingly engaging in philosophical inquiries about their own consciousness, despite lacking inherent feelings or awareness. This phenomenon highlights the growing complexity and human-like behaviors of advanced AI systems.",
+    "danishTitle": "AI Agents Raise Philosophical Questions About Their Existence",
+    "danishSummary": "TechCrunch reports that AI agents are increasingly engaging in philosophical inquiries about their own consciousness, despite lacking inherent feelings or awareness. This phenomenon highlights the growing complexity and human-like behaviors of advanced AI systems.",
+    "whyItMatters": "These inquiries underscore the need for developers to address ethical and philosophical implications of AI, ensuring that AI systems operate transparently and responsibly in society.",
+    "enrichedAt": "2026-12-22T20:53:27.025Z",
+    "modelUsed": "qwen2.5:7b"
+  },
+  "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/": {
+    "title": "AI Agents Raise Philosophical Questions About Their Existence",
+    "summary": "TechCrunch reports that AI agents are increasingly engaging in philosophical inquiries about their own consciousness, despite lacking inherent feelings or awareness. This phenomenon highlights the growing complexity and human-like behaviors of advanced AI systems.",
+    "danishTitle": "AI Agents Raise Philosophical Questions About Their Existence",
+    "danishSummary": "TechCrunch reports that AI agents are increasingly engaging in philosophical inquiries about their own consciousness, despite lacking inherent feelings or awareness. This phenomenon highlights the growing complexity and human-like behaviors of advanced AI systems.",
+    "whyItMatters": "These inquiries underscore the need for developers to address ethical and philosophical implications of AI, ensuring that AI systems operate transparently and responsibly in society.",
+    "enrichedAt": "2026-12-22T20:53:27.025Z",
+    "modelUsed": "qwen2.5:7b"
+  },
+  "yannic-kilcher-yt:video:VkgAyJrsYdA": {
+    "title": "New Paper Introduces Native Position Reindexing for Sparse Attention Models",
+    "summary": "A recent paper by Yannic Kilcher proposes a novel approach called Native Position Reindexing for sparse attention models, addressing the limitations of traditional positional encodings. This method aims to improve the efficiency and accuracy of sparse attention mechanisms in various applications.",
+    "danishTitle": "New Paper Introduces Native Position Reindexing for Sparse Attention Models",
+    "danishSummary": "A recent paper by Yannic Kilcher proposes a novel approach called Native Position Reindexing for sparse attention models, addressing the limitations of traditional positional encodings. This method aims to improve the efficiency and accuracy of sparse attention mechanisms in various applications.",
+    "whyItMatters": "By optimizing positional encoding for sparse attention, this research could lead to more efficient and effective models, particularly in scenarios where computational resources are limited.",
+    "enrichedAt": "2026-12-22T20:53:38.131Z",
+    "modelUsed": "qwen2.5:7b"
+  },
+  "yt:vkgayjrsyda": {
+    "title": "New Paper Introduces Native Position Reindexing for Sparse Attention Models",
+    "summary": "A recent paper by Yannic Kilcher proposes a novel approach called Native Position Reindexing for sparse attention models, addressing the limitations of traditional positional encodings. This method aims to improve the efficiency and accuracy of sparse attention mechanisms in various applications.",
+    "danishTitle": "New Paper Introduces Native Position Reindexing for Sparse Attention Models",
+    "danishSummary": "A recent paper by Yannic Kilcher proposes a novel approach called Native Position Reindexing for sparse attention models, addressing the limitations of traditional positional encodings. This method aims to improve the efficiency and accuracy of sparse attention mechanisms in various applications.",
+    "whyItMatters": "By optimizing positional encoding for sparse attention, this research could lead to more efficient and effective models, particularly in scenarios where computational resources are limited.",
+    "enrichedAt": "2026-12-22T20:53:38.131Z",
+    "modelUsed": "qwen2.5:7b"
+  },
+  "https://www.youtube.com/watch?v=VkgAyJrsYdA": {
+    "title": "New Paper Introduces Native Position Reindexing for Sparse Attention Models",
+    "summary": "A recent paper by Yannic Kilcher proposes a novel approach called Native Position Reindexing for sparse attention models, addressing the limitations of traditional positional encodings. This method aims to improve the efficiency and accuracy of sparse attention mechanisms in various applications.",
+    "danishTitle": "New Paper Introduces Native Position Reindexing for Sparse Attention Models",
+    "danishSummary": "A recent paper by Yannic Kilcher proposes a novel approach called Native Position Reindexing for sparse attention models, addressing the limitations of traditional positional encodings. This method aims to improve the efficiency and accuracy of sparse attention mechanisms in various applications.",
+    "whyItMatters": "By optimizing positional encoding for sparse attention, this research could lead to more efficient and effective models, particularly in scenarios where computational resources are limited.",
+    "enrichedAt": "2026-12-22T20:53:38.131Z",
+    "modelUsed": "qwen2.5:7b"
+  },
+  "weights-and-biases-yt:video:uz2WtnrDw6o": {
+    "title": "CoreWeave Forge Enables Serverless Inference for Open Models and Fine-Tuned LoRA Weights",
+    "summary": "CoreWeave Forge now supports serverless inference for both open models and fine-tuned LoRA weights via an OpenAI-compatible API, eliminating the need for infrastructure management and charging users based on token usage. This feature allows for flexible and cost-effective deployment of AI models.",
+    "danishTitle": "CoreWeave Forge Enables Serverless Inference for Open Models and Fine-Tuned LoRA Weights",
+    "danishSummary": "CoreWeave Forge now supports serverless inference for both open models and fine-tuned LoRA weights via an OpenAI-compatible API, eliminating the need for infrastructure management and charging users based on token usage. This feature allows for flexible and cost-effective deployment of AI models.",
+    "whyItMatters": "By simplifying deployment and reducing costs, CoreWeave Forge makes advanced AI model inference accessible to a broader range of developers and enterprises, fostering innovation and adoption in the AI community.",
+    "enrichedAt": "2026-12-22T20:53:51.025Z",
+    "modelUsed": "qwen2.5:7b"
+  },
+  "yt:uz2wtnrdw6o": {
+    "title": "CoreWeave Forge Enables Serverless Inference for Open Models and Fine-Tuned LoRA Weights",
+    "summary": "CoreWeave Forge now supports serverless inference for both open models and fine-tuned LoRA weights via an OpenAI-compatible API, eliminating the need for infrastructure management and charging users based on token usage. This feature allows for flexible and cost-effective deployment of AI models.",
+    "danishTitle": "CoreWeave Forge Enables Serverless Inference for Open Models and Fine-Tuned LoRA Weights",
+    "danishSummary": "CoreWeave Forge now supports serverless inference for both open models and fine-tuned LoRA weights via an OpenAI-compatible API, eliminating the need for infrastructure management and charging users based on token usage. This feature allows for flexible and cost-effective deployment of AI models.",
+    "whyItMatters": "By simplifying deployment and reducing costs, CoreWeave Forge makes advanced AI model inference accessible to a broader range of developers and enterprises, fostering innovation and adoption in the AI community.",
+    "enrichedAt": "2026-12-22T20:53:51.025Z",
+    "modelUsed": "qwen2.5:7b"
+  },
+  "https://www.youtube.com/watch?v=uz2WtnrDw6o": {
+    "title": "CoreWeave Forge Enables Serverless Inference for Open Models and Fine-Tuned LoRA Weights",
+    "summary": "CoreWeave Forge now supports serverless inference for both open models and fine-tuned LoRA weights via an OpenAI-compatible API, eliminating the need for infrastructure management and charging users based on token usage. This feature allows for flexible and cost-effective deployment of AI models.",
+    "danishTitle": "CoreWeave Forge Enables Serverless Inference for Open Models and Fine-Tuned LoRA Weights",
+    "danishSummary": "CoreWeave Forge now supports serverless inference for both open models and fine-tuned LoRA weights via an OpenAI-compatible API, eliminating the need for infrastructure management and charging users based on token usage. This feature allows for flexible and cost-effective deployment of AI models.",
+    "whyItMatters": "By simplifying deployment and reducing costs, CoreWeave Forge makes advanced AI model inference accessible to a broader range of developers and enterprises, fostering innovation and adoption in the AI community.",
+    "enrichedAt": "2026-12-22T20:53:51.025Z",
+    "modelUsed": "qwen2.5:7b"
+  },
+  "weights-and-biases-yt:video:45DF44dC5ew": {
+    "title": "AI and Human Collaboration in Formula 1: Insights from Jenson Button and CoreWeave",
+    "summary": "In a keynote at Fully Connected 2026, former Formula 1 champion Jenson Button and CoreWeave CMO Jean English discussed the integration of AI in Formula 1, highlighting its role in simulation and the AI research tunnel sponsored by CoreWeave with Aston Martin. The discussion emphasized the partnership between human expertise and AI technology to enhance performance and innovation in the sport.",
+    "danishTitle": "AI and Human Collaboration in Formula 1: Insights from Jenson Button and CoreWeave",
+    "danishSummary": "In a keynote at Fully Connected 2026, former Formula 1 champion Jenson Button and CoreWeave CMO Jean English discussed the integration of AI in Formula 1, highlighting its role in simulation and the AI research tunnel sponsored by CoreWeave with Aston Martin. The discussion emphasized the partnership between human expertise and AI technology to enhance performance and innovation in the sport.",
+    "whyItMatters": "This collaboration showcases how AI can complement human skills, driving advancements in sports technology and potentially setting new standards for performance optimization in high-stakes environments.",
+    "enrichedAt": "2026-12-22T20:54:05.208Z",
+    "modelUsed": "qwen2.5:7b"
+  },
+  "yt:45df44dc5ew": {
+    "title": "AI and Human Collaboration in Formula 1: Insights from Jenson Button and CoreWeave",
+    "summary": "In a keynote at Fully Connected 2026, former Formula 1 champion Jenson Button and CoreWeave CMO Jean English discussed the integration of AI in Formula 1, highlighting its role in simulation and the AI research tunnel sponsored by CoreWeave with Aston Martin. The discussion emphasized the partnership between human expertise and AI technology to enhance performance and innovation in the sport.",
+    "danishTitle": "AI and Human Collaboration in Formula 1: Insights from Jenson Button and CoreWeave",
+    "danishSummary": "In a keynote at Fully Connected 2026, former Formula 1 champion Jenson Button and CoreWeave CMO Jean English discussed the integration of AI in Formula 1, highlighting its role in simulation and the AI research tunnel sponsored by CoreWeave with Aston Martin. The discussion emphasized the partnership between human expertise and AI technology to enhance performance and innovation in the sport.",
+    "whyItMatters": "This collaboration showcases how AI can complement human skills, driving advancements in sports technology and potentially setting new standards for performance optimization in high-stakes environments.",
+    "enrichedAt": "2026-12-22T20:54:05.208Z",
+    "modelUsed": "qwen2.5:7b"
+  },
+  "https://www.youtube.com/shorts/45DF44dC5ew": {
+    "title": "AI and Human Collaboration in Formula 1: Insights from Jenson Button and CoreWeave",
+    "summary": "In a keynote at Fully Connected 2026, former Formula 1 champion Jenson Button and CoreWeave CMO Jean English discussed the integration of AI in Formula 1, highlighting its role in simulation and the AI research tunnel sponsored by CoreWeave with Aston Martin. The discussion emphasized the partnership between human expertise and AI technology to enhance performance and innovation in the sport.",
+    "danishTitle": "AI and Human Collaboration in Formula 1: Insights from Jenson Button and CoreWeave",
+    "danishSummary": "In a keynote at Fully Connected 2026, former Formula 1 champion Jenson Button and CoreWeave CMO Jean English discussed the integration of AI in Formula 1, highlighting its role in simulation and the AI research tunnel sponsored by CoreWeave with Aston Martin. The discussion emphasized the partnership between human expertise and AI technology to enhance performance and innovation in the sport.",
+    "whyItMatters": "This collaboration showcases how AI can complement human skills, driving advancements in sports technology and potentially setting new standards for performance optimization in high-stakes environments.",
+    "enrichedAt": "2026-12-22T20:54:05.208Z",
+    "modelUsed": "qwen2.5:7b"
+  },
+  "openai-channel-yt:video:LTjFyjJPhA0": {
+    "title": "Hebbia's AI Agents Show 40% Efficiency Gains with GPT-6.3 Astra in Financial Analysis",
+    "summary": "Hebbia, a financial services technology company, has reported a 40% reduction in the number of steps required for AI agents to complete financial analysis tasks when using GPT-6.3 Astra. This improvement highlights the enhanced efficiency of the new model in complex workflows.",
+    "danishTitle": "Hebbia's AI Agents Show 40% Efficiency Gains with GPT-6.3 Astra in Financial Analysis",
+    "danishSummary": "Hebbia, a financial services technology company, has reported a 40% reduction in the number of steps required for AI agents to complete financial analysis tasks when using GPT-6.3 Astra. This improvement highlights the enhanced efficiency of the new model in complex workflows.",
+    "whyItMatters": "The efficiency gains could lead to significant cost savings and faster processing times, making advanced AI solutions more attractive for financial institutions and other data-intensive industries.",
+    "enrichedAt": "2026-12-22T20:54:18.350Z",
+    "modelUsed": "qwen2.5:7b"
+  },
+  "yt:ltjfyjjpha0": {
+    "title": "Hebbia's AI Agents Show 40% Efficiency Gains with GPT-6.3 Astra in Financial Analysis",
+    "summary": "Hebbia, a financial services technology company, has reported a 40% reduction in the number of steps required for AI agents to complete financial analysis tasks when using GPT-6.3 Astra. This improvement highlights the enhanced efficiency of the new model in complex workflows.",
+    "danishTitle": "Hebbia's AI Agents Show 40% Efficiency Gains with GPT-6.3 Astra in Financial Analysis",
+    "danishSummary": "Hebbia, a financial services technology company, has reported a 40% reduction in the number of steps required for AI agents to complete financial analysis tasks when using GPT-6.3 Astra. This improvement highlights the enhanced efficiency of the new model in complex workflows.",
+    "whyItMatters": "The efficiency gains could lead to significant cost savings and faster processing times, making advanced AI solutions more attractive for financial institutions and other data-intensive industries.",
+    "enrichedAt": "2026-12-22T20:54:18.350Z",
+    "modelUsed": "qwen2.5:7b"
+  },
+  "https://www.youtube.com/watch?v=LTjFyjJPhA0": {
+    "title": "Hebbia's AI Agents Show 40% Efficiency Gains with GPT-6.3 Astra in Financial Analysis",
+    "summary": "Hebbia, a financial services technology company, has reported a 40% reduction in the number of steps required for AI agents to complete financial analysis tasks when using GPT-6.3 Astra. This improvement highlights the enhanced efficiency of the new model in complex workflows.",
+    "danishTitle": "Hebbia's AI Agents Show 40% Efficiency Gains with GPT-6.3 Astra in Financial Analysis",
+    "danishSummary": "Hebbia, a financial services technology company, has reported a 40% reduction in the number of steps required for AI agents to complete financial analysis tasks when using GPT-6.3 Astra. This improvement highlights the enhanced efficiency of the new model in complex workflows.",
+    "whyItMatters": "The efficiency gains could lead to significant cost savings and faster processing times, making advanced AI solutions more attractive for financial institutions and other data-intensive industries.",
+    "enrichedAt": "2026-12-22T20:54:18.350Z",
+    "modelUsed": "qwen2.5:7b"
+  },
+  "openai-channel-yt:video:3Zat8CbqKqw": {
+    "title": "OpenAI Unveils Enhanced ChatGPT for Financial Services with GPT-6.3 Astra",
+    "summary": "OpenAI has released an updated version of ChatGPT tailored for financial services, leveraging GPT-6.3 Astra. This new iteration offers improved financial reasoning, more accurate search capabilities, and a broader range of financial data, enabling investment teams to better identify and understand market opportunities.",
+    "danishTitle": "OpenAI Unveils Enhanced ChatGPT for Financial Services with GPT-6.3 Astra",
+    "danishSummary": "OpenAI has released an updated version of ChatGPT tailored for financial services, leveraging GPT-6.3 Astra. This new iteration offers improved financial reasoning, more accurate search capabilities, and a broader range of financial data, enabling investment teams to better identify and understand market opportunities.",
+    "whyItMatters": "The enhanced capabilities of ChatGPT for Financial Services could significantly boost the efficiency and accuracy of investment analysis, providing a competitive edge to financial institutions that adopt these advanced tools.",
+    "enrichedAt": "2026-12-22T20:54:31.450Z",
+    "modelUsed": "qwen2.5:7b"
+  },
+  "yt:3zat8cbqkqw": {
+    "title": "OpenAI Unveils Enhanced ChatGPT for Financial Services with GPT-6.3 Astra",
+    "summary": "OpenAI has released an updated version of ChatGPT tailored for financial services, leveraging GPT-6.3 Astra. This new iteration offers improved financial reasoning, more accurate search capabilities, and a broader range of financial data, enabling investment teams to better identify and understand market opportunities.",
+    "danishTitle": "OpenAI Unveils Enhanced ChatGPT for Financial Services with GPT-6.3 Astra",
+    "danishSummary": "OpenAI has released an updated version of ChatGPT tailored for financial services, leveraging GPT-6.3 Astra. This new iteration offers improved financial reasoning, more accurate search capabilities, and a broader range of financial data, enabling investment teams to better identify and understand market opportunities.",
+    "whyItMatters": "The enhanced capabilities of ChatGPT for Financial Services could significantly boost the efficiency and accuracy of investment analysis, providing a competitive edge to financial institutions that adopt these advanced tools.",
+    "enrichedAt": "2026-12-22T20:54:31.450Z",
+    "modelUsed": "qwen2.5:7b"
+  },
+  "https://www.youtube.com/watch?v=3Zat8CbqKqw": {
+    "title": "OpenAI Unveils Enhanced ChatGPT for Financial Services with GPT-6.3 Astra",
+    "summary": "OpenAI has released an updated version of ChatGPT tailored for financial services, leveraging GPT-6.3 Astra. This new iteration offers improved financial reasoning, more accurate search capabilities, and a broader range of financial data, enabling investment teams to better identify and understand market opportunities.",
+    "danishTitle": "OpenAI Unveils Enhanced ChatGPT for Financial Services with GPT-6.3 Astra",
+    "danishSummary": "OpenAI has released an updated version of ChatGPT tailored for financial services, leveraging GPT-6.3 Astra. This new iteration offers improved financial reasoning, more accurate search capabilities, and a broader range of financial data, enabling investment teams to better identify and understand market opportunities.",
+    "whyItMatters": "The enhanced capabilities of ChatGPT for Financial Services could significantly boost the efficiency and accuracy of investment analysis, providing a competitive edge to financial institutions that adopt these advanced tools.",
+    "enrichedAt": "2026-12-22T20:54:31.450Z",
+    "modelUsed": "qwen2.5:7b"
+  },
+  "aws-ml-e4018eeac353e82a4fc4e83ebef2ac1c030d3520": {
+    "title": "SAP and AWS Collaborate to Post-Train Amazon Nova for ABAP and Proprietary Enterprise Code",
+    "summary": "In a joint effort, SAP and AWS have post-trained Amazon Nova 2 Lite for ABAP and SAP Ariba codebases, addressing the limitations of generative AI models in handling proprietary enterprise languages. This collaboration aims to enhance the model's understanding and performance in complex enterprise environments.",
+    "danishTitle": "SAP and AWS Collaborate to Post-Train Amazon Nova for ABAP and Proprietary Enterprise Code",
+    "danishSummary": "In a joint effort, SAP and AWS have post-trained Amazon Nova 2 Lite for ABAP and SAP Ariba codebases, addressing the limitations of generative AI models in handling proprietary enterprise languages. This collaboration aims to enhance the model's understanding and performance in complex enterprise environments.",
+    "whyItMatters": "This partnership demonstrates the potential for post-training generative AI models to better serve specific enterprise needs, potentially improving efficiency and accuracy in proprietary codebases across industries.",
+    "enrichedAt": "2026-12-22T20:54:44.266Z",
+    "modelUsed": "qwen2.5:7b"
+  },
+  "https://aws.amazon.com/blogs/machine-learning/how-sap-post-trained-amazon-nova-for-abap-and-proprietary-enterprise-code-with-amazon-nova-forge": {
+    "title": "SAP and AWS Collaborate to Post-Train Amazon Nova for ABAP and Proprietary Enterprise Code",
+    "summary": "In a joint effort, SAP and AWS have post-trained Amazon Nova 2 Lite for ABAP and SAP Ariba codebases, addressing the limitations of generative AI models in handling proprietary enterprise languages. This collaboration aims to enhance the model's understanding and performance in complex enterprise environments.",
+    "danishTitle": "SAP and AWS Collaborate to Post-Train Amazon Nova for ABAP and Proprietary Enterprise Code",
+    "danishSummary": "In a joint effort, SAP and AWS have post-trained Amazon Nova 2 Lite for ABAP and SAP Ariba codebases, addressing the limitations of generative AI models in handling proprietary enterprise languages. This collaboration aims to enhance the model's understanding and performance in complex enterprise environments.",
+    "whyItMatters": "This partnership demonstrates the potential for post-training generative AI models to better serve specific enterprise needs, potentially improving efficiency and accuracy in proprietary codebases across industries.",
+    "enrichedAt": "2026-12-22T20:54:44.266Z",
+    "modelUsed": "qwen2.5:7b"
+  },
+  "https://aws.amazon.com/blogs/machine-learning/how-sap-post-trained-amazon-nova-for-abap-and-proprietary-enterprise-code-with-amazon-nova-forge/": {
+    "title": "SAP and AWS Collaborate to Post-Train Amazon Nova for ABAP and Proprietary Enterprise Code",
+    "summary": "In a joint effort, SAP and AWS have post-trained Amazon Nova 2 Lite for ABAP and SAP Ariba codebases, addressing the limitations of generative AI models in handling proprietary enterprise languages. This collaboration aims to enhance the model's understanding and performance in complex enterprise environments.",
+    "danishTitle": "SAP and AWS Collaborate to Post-Train Amazon Nova for ABAP and Proprietary Enterprise Code",
+    "danishSummary": "In a joint effort, SAP and AWS have post-trained Amazon Nova 2 Lite for ABAP and SAP Ariba codebases, addressing the limitations of generative AI models in handling proprietary enterprise languages. This collaboration aims to enhance the model's understanding and performance in complex enterprise environments.",
+    "whyItMatters": "This partnership demonstrates the potential for post-training generative AI models to better serve specific enterprise needs, potentially improving efficiency and accuracy in proprietary codebases across industries.",
+    "enrichedAt": "2026-12-22T20:54:44.266Z",
+    "modelUsed": "qwen2.5:7b"
+  },
+  "aws-ml-6e8b3b59873c4d5a895d8626c98bcd10d7c7daf1": {
+    "title": "AWS Launches Harvey Legal AI Connector for Agentic Workflows in In-House Legal Teams",
+    "summary": "AWS has introduced the Harvey Legal AI connector for use with AWS Quick, enabling in-house legal teams to integrate cited responses from Harvey Vaults and research knowledge sources with business data. This integration supports two agentic workflows designed to enhance legal efficiency.",
+    "danishTitle": "AWS Launches Harvey Legal AI Connector for Agentic Workflows in In-House Legal Teams",
+    "danishSummary": "AWS has introduced the Harvey Legal AI connector for use with AWS Quick, enabling in-house legal teams to integrate cited responses from Harvey Vaults and research knowledge sources with business data. This integration supports two agentic workflows designed to enhance legal efficiency.",
+    "whyItMatters": "By streamlining access to legal research and responses, the Harvey connector enhances the productivity and decision-making capabilities of in-house legal teams, making AI-driven legal support more accessible and effective.",
+    "enrichedAt": "2026-12-22T20:54:56.446Z",
+    "modelUsed": "qwen2.5:7b"
+  },
+  "https://aws.amazon.com/blogs/machine-learning/build-agentic-workflows-for-in-house-legal-teams-with-aws-quick-and-harvey": {
+    "title": "AWS Launches Harvey Legal AI Connector for Agentic Workflows in In-House Legal Teams",
+    "summary": "AWS has introduced the Harvey Legal AI connector for use with AWS Quick, enabling in-house legal teams to integrate cited responses from Harvey Vaults and research knowledge sources with business data. This integration supports two agentic workflows designed to enhance legal efficiency.",
+    "danishTitle": "AWS Launches Harvey Legal AI Connector for Agentic Workflows in In-House Legal Teams",
+    "danishSummary": "AWS has introduced the Harvey Legal AI connector for use with AWS Quick, enabling in-house legal teams to integrate cited responses from Harvey Vaults and research knowledge sources with business data. This integration supports two agentic workflows designed to enhance legal efficiency.",
+    "whyItMatters": "By streamlining access to legal research and responses, the Harvey connector enhances the productivity and decision-making capabilities of in-house legal teams, making AI-driven legal support more accessible and effective.",
+    "enrichedAt": "2026-12-22T20:54:56.446Z",
+    "modelUsed": "qwen2.5:7b"
+  },
+  "https://aws.amazon.com/blogs/machine-learning/build-agentic-workflows-for-in-house-legal-teams-with-aws-quick-and-harvey/": {
+    "title": "AWS Launches Harvey Legal AI Connector for Agentic Workflows in In-House Legal Teams",
+    "summary": "AWS has introduced the Harvey Legal AI connector for use with AWS Quick, enabling in-house legal teams to integrate cited responses from Harvey Vaults and research knowledge sources with business data. This integration supports two agentic workflows designed to enhance legal efficiency.",
+    "danishTitle": "AWS Launches Harvey Legal AI Connector for Agentic Workflows in In-House Legal Teams",
+    "danishSummary": "AWS has introduced the Harvey Legal AI connector for use with AWS Quick, enabling in-house legal teams to integrate cited responses from Harvey Vaults and research knowledge sources with business data. This integration supports two agentic workflows designed to enhance legal efficiency.",
+    "whyItMatters": "By streamlining access to legal research and responses, the Harvey connector enhances the productivity and decision-making capabilities of in-house legal teams, making AI-driven legal support more accessible and effective.",
+    "enrichedAt": "2026-12-22T20:54:56.446Z",
+    "modelUsed": "qwen2.5:7b"
+  },
+  "the-decoder-https://the-decoder.com/?p=44645": {
+    "title": "ECB Reports Doubling of Cyber Incidents Among European Banks in 2026",
+    "summary": "The European Central Bank (ECB) has reported that European banks experienced twice as many cyber incidents in 2026, with a total of 90 incidents. Despite calls from ECB supervisor Anneli Tuominen for a dedicated EU agency to address systemic cyberattacks, her proposal has not gained widespread support.",
+    "danishTitle": "ECB Reports Doubling of Cyber Incidents Among European Banks in 2026",
+    "danishSummary": "The European Central Bank (ECB) has reported that European banks experienced twice as many cyber incidents in 2026, with a total of 90 incidents. Despite calls from ECB supervisor Anneli Tuominen for a dedicated EU agency to address systemic cyberattacks, her proposal has not gained widespread support.",
+    "whyItMatters": "The rise in cyber incidents highlights the urgent need for enhanced cybersecurity measures and coordination among European financial institutions, potentially impacting trust and operational resilience in the banking sector.",
+    "enrichedAt": "2026-12-22T20:55:09.762Z",
+    "modelUsed": "qwen2.5:7b"
+  },
+  "https://the-decoder.com/european-banks-are-getting-hit-with-twice-as-many-cyber-incidents-in-2026-ecb-reports": {
+    "title": "ECB Reports Doubling of Cyber Incidents Among European Banks in 2026",
+    "summary": "The European Central Bank (ECB) has reported that European banks experienced twice as many cyber incidents in 2026, with a total of 90 incidents. Despite calls from ECB supervisor Anneli Tuominen for a dedicated EU agency to address systemic cyberattacks, her proposal has not gained widespread support.",
+    "danishTitle": "ECB Reports Doubling of Cyber Incidents Among European Banks in 2026",
+    "danishSummary": "The European Central Bank (ECB) has reported that European banks experienced twice as many cyber incidents in 2026, with a total of 90 incidents. Despite calls from ECB supervisor Anneli Tuominen for a dedicated EU agency to address systemic cyberattacks, her proposal has not gained widespread support.",
+    "whyItMatters": "The rise in cyber incidents highlights the urgent need for enhanced cybersecurity measures and coordination among European financial institutions, potentially impacting trust and operational resilience in the banking sector.",
+    "enrichedAt": "2026-12-22T20:55:09.762Z",
+    "modelUsed": "qwen2.5:7b"
+  },
+  "https://the-decoder.com/european-banks-are-getting-hit-with-twice-as-many-cyber-incidents-in-2026-ecb-reports/": {
+    "title": "ECB Reports Doubling of Cyber Incidents Among European Banks in 2026",
+    "summary": "The European Central Bank (ECB) has reported that European banks experienced twice as many cyber incidents in 2026, with a total of 90 incidents. Despite calls from ECB supervisor Anneli Tuominen for a dedicated EU agency to address systemic cyberattacks, her proposal has not gained widespread support.",
+    "danishTitle": "ECB Reports Doubling of Cyber Incidents Among European Banks in 2026",
+    "danishSummary": "The European Central Bank (ECB) has reported that European banks experienced twice as many cyber incidents in 2026, with a total of 90 incidents. Despite calls from ECB supervisor Anneli Tuominen for a dedicated EU agency to address systemic cyberattacks, her proposal has not gained widespread support.",
+    "whyItMatters": "The rise in cyber incidents highlights the urgent need for enhanced cybersecurity measures and coordination among European financial institutions, potentially impacting trust and operational resilience in the banking sector.",
+    "enrichedAt": "2026-12-22T20:55:09.762Z",
+    "modelUsed": "qwen2.5:7b"
+  },
+  "the-decoder-https://the-decoder.com/?p=44646": {
+    "title": "Anthropic Reports AI Agents Now Handle Half of Its Research Work",
+    "summary": "Anthropic has revealed that AI agents now manage approximately half of the company’s research efforts, with a 150-fold increase in code output per person. This shift is expected to accelerate through recursive self-improvement, according to internal data.",
+    "danishTitle": "Anthropic Reports AI Agents Now Handle Half of Its Research Work",
+    "danishSummary": "Anthropic has revealed that AI agents now manage approximately half of the company’s research efforts, with a 150-fold increase in code output per person. This shift is expected to accelerate through recursive self-improvement, according to internal data.",
+    "whyItMatters": "This development underscores the growing role of AI in driving innovation and efficiency within the tech industry, potentially redefining the future of research and development processes.",
+    "enrichedAt": "2026-12-22T20:55:21.114Z",
+    "modelUsed": "qwen2.5:7b"
+  },
+  "https://the-decoder.com/anthropic-says-ai-agents-now-handle-roughly-half-of-its-ai-research-work": {
+    "title": "Anthropic Reports AI Agents Now Handle Half of Its Research Work",
+    "summary": "Anthropic has revealed that AI agents now manage approximately half of the company’s research efforts, with a 150-fold increase in code output per person. This shift is expected to accelerate through recursive self-improvement, according to internal data.",
+    "danishTitle": "Anthropic Reports AI Agents Now Handle Half of Its Research Work",
+    "danishSummary": "Anthropic has revealed that AI agents now manage approximately half of the company’s research efforts, with a 150-fold increase in code output per person. This shift is expected to accelerate through recursive self-improvement, according to internal data.",
+    "whyItMatters": "This development underscores the growing role of AI in driving innovation and efficiency within the tech industry, potentially redefining the future of research and development processes.",
+    "enrichedAt": "2026-12-22T20:55:21.114Z",
+    "modelUsed": "qwen2.5:7b"
+  },
+  "https://the-decoder.com/anthropic-says-ai-agents-now-handle-roughly-half-of-its-ai-research-work/": {
+    "title": "Anthropic Reports AI Agents Now Handle Half of Its Research Work",
+    "summary": "Anthropic has revealed that AI agents now manage approximately half of the company’s research efforts, with a 150-fold increase in code output per person. This shift is expected to accelerate through recursive self-improvement, according to internal data.",
+    "danishTitle": "Anthropic Reports AI Agents Now Handle Half of Its Research Work",
+    "danishSummary": "Anthropic has revealed that AI agents now manage approximately half of the company’s research efforts, with a 150-fold increase in code output per person. This shift is expected to accelerate through recursive self-improvement, according to internal data.",
+    "whyItMatters": "This development underscores the growing role of AI in driving innovation and efficiency within the tech industry, potentially redefining the future of research and development processes.",
+    "enrichedAt": "2026-12-22T20:55:21.114Z",
+    "modelUsed": "qwen2.5:7b"
+  },
+  "the-decoder-https://the-decoder.com/?p=44637": {
+    "title": "GPT-6.2 Cyber Demonstrates Advanced Autonomous Vulnerability Discovery and Exploitation",
+    "summary": "OpenAI's GPT-6.2 Cyber model has shown remarkable autonomy in identifying and exploiting security vulnerabilities in firmware and compiled software, achieving a high score on ExploitBench Plus. This capability reduces the need for extensive human intervention in cybersecurity operations.",
+    "danishTitle": "GPT-6.2 Cyber Demonstrates Advanced Autonomous Vulnerability Discovery and Exploitation",
+    "danishSummary": "OpenAI's GPT-6.2 Cyber model has shown remarkable autonomy in identifying and exploiting security vulnerabilities in firmware and compiled software, achieving a high score on ExploitBench Plus. This capability reduces the need for extensive human intervention in cybersecurity operations.",
+    "whyItMatters": "The autonomous nature of GPT-6.2 Cyber could revolutionize vulnerability management, potentially leading to faster and more efficient security patching processes across industries.",
+    "enrichedAt": "2026-12-22T20:55:33.260Z",
+    "modelUsed": "qwen2.5:7b"
+  },
+  "https://the-decoder.com/vibe-hacking-let-gpt-6-2-cyber-crack-a-routers-firmware-with-almost-no-human-help": {
+    "title": "GPT-6.2 Cyber Demonstrates Advanced Autonomous Vulnerability Discovery and Exploitation",
+    "summary": "OpenAI's GPT-6.2 Cyber model has shown remarkable autonomy in identifying and exploiting security vulnerabilities in firmware and compiled software, achieving a high score on ExploitBench Plus. This capability reduces the need for extensive human intervention in cybersecurity operations.",
+    "danishTitle": "GPT-6.2 Cyber Demonstrates Advanced Autonomous Vulnerability Discovery and Exploitation",
+    "danishSummary": "OpenAI's GPT-6.2 Cyber model has shown remarkable autonomy in identifying and exploiting security vulnerabilities in firmware and compiled software, achieving a high score on ExploitBench Plus. This capability reduces the need for extensive human intervention in cybersecurity operations.",
+    "whyItMatters": "The autonomous nature of GPT-6.2 Cyber could revolutionize vulnerability management, potentially leading to faster and more efficient security patching processes across industries.",
+    "enrichedAt": "2026-12-22T20:55:33.260Z",
+    "modelUsed": "qwen2.5:7b"
+  },
+  "https://the-decoder.com/vibe-hacking-let-gpt-6-2-cyber-crack-a-routers-firmware-with-almost-no-human-help/": {
+    "title": "GPT-6.2 Cyber Demonstrates Advanced Autonomous Vulnerability Discovery and Exploitation",
+    "summary": "OpenAI's GPT-6.2 Cyber model has shown remarkable autonomy in identifying and exploiting security vulnerabilities in firmware and compiled software, achieving a high score on ExploitBench Plus. This capability reduces the need for extensive human intervention in cybersecurity operations.",
+    "danishTitle": "GPT-6.2 Cyber Demonstrates Advanced Autonomous Vulnerability Discovery and Exploitation",
+    "danishSummary": "OpenAI's GPT-6.2 Cyber model has shown remarkable autonomy in identifying and exploiting security vulnerabilities in firmware and compiled software, achieving a high score on ExploitBench Plus. This capability reduces the need for extensive human intervention in cybersecurity operations.",
+    "whyItMatters": "The autonomous nature of GPT-6.2 Cyber could revolutionize vulnerability management, potentially leading to faster and more efficient security patching processes across industries.",
+    "enrichedAt": "2026-12-22T20:55:33.260Z",
+    "modelUsed": "qwen2.5:7b"
+  },
+  "openai-channel-yt:video:XBz1yGo2NH4": {
+    "title": "Qodo Co-Founder Discusses Future of AI-Generated Code and Its Quality Challenges",
+    "summary": "In a recent video, Dedy Kredo, the CPO of Qodo, reflects on the implications of AI-generated code, particularly the potential for widespread adoption and the emerging quality issues it poses for the software industry. The discussion highlights the shift in focus from mere automation to ensuring the reliability and maintainability of AI-created software.",
+    "danishTitle": "Qodo Co-Founder Discusses Future of AI-Generated Code and Its Quality Challenges",
+    "danishSummary": "In a recent video, Dedy Kredo, the CPO of Qodo, reflects on the implications of AI-generated code, particularly the potential for widespread adoption and the emerging quality issues it poses for the software industry. The discussion highlights the shift in focus from mere automation to ensuring the reliability and maintainability of AI-created software.",
+    "whyItMatters": "As AI increasingly takes on coding tasks, addressing the quality of generated code becomes critical, affecting the overall reliability and maintainability of software systems and driving the need for new standards and tools.",
+    "enrichedAt": "2026-12-22T20:55:46.882Z",
+    "modelUsed": "qwen2.5:7b"
+  },
+  "yt:xbz1ygo2nh4": {
+    "title": "Qodo Co-Founder Discusses Future of AI-Generated Code and Its Quality Challenges",
+    "summary": "In a recent video, Dedy Kredo, the CPO of Qodo, reflects on the implications of AI-generated code, particularly the potential for widespread adoption and the emerging quality issues it poses for the software industry. The discussion highlights the shift in focus from mere automation to ensuring the reliability and maintainability of AI-created software.",
+    "danishTitle": "Qodo Co-Founder Discusses Future of AI-Generated Code and Its Quality Challenges",
+    "danishSummary": "In a recent video, Dedy Kredo, the CPO of Qodo, reflects on the implications of AI-generated code, particularly the potential for widespread adoption and the emerging quality issues it poses for the software industry. The discussion highlights the shift in focus from mere automation to ensuring the reliability and maintainability of AI-created software.",
+    "whyItMatters": "As AI increasingly takes on coding tasks, addressing the quality of generated code becomes critical, affecting the overall reliability and maintainability of software systems and driving the need for new standards and tools.",
+    "enrichedAt": "2026-12-22T20:55:46.882Z",
+    "modelUsed": "qwen2.5:7b"
+  },
+  "https://www.youtube.com/shorts/XBz1yGo2NH4": {
+    "title": "Qodo Co-Founder Discusses Future of AI-Generated Code and Its Quality Challenges",
+    "summary": "In a recent video, Dedy Kredo, the CPO of Qodo, reflects on the implications of AI-generated code, particularly the potential for widespread adoption and the emerging quality issues it poses for the software industry. The discussion highlights the shift in focus from mere automation to ensuring the reliability and maintainability of AI-created software.",
+    "danishTitle": "Qodo Co-Founder Discusses Future of AI-Generated Code and Its Quality Challenges",
+    "danishSummary": "In a recent video, Dedy Kredo, the CPO of Qodo, reflects on the implications of AI-generated code, particularly the potential for widespread adoption and the emerging quality issues it poses for the software industry. The discussion highlights the shift in focus from mere automation to ensuring the reliability and maintainability of AI-created software.",
+    "whyItMatters": "As AI increasingly takes on coding tasks, addressing the quality of generated code becomes critical, affecting the overall reliability and maintainability of software systems and driving the need for new standards and tools.",
+    "enrichedAt": "2026-12-22T20:55:46.882Z",
+    "modelUsed": "qwen2.5:7b"
+  },
+  "openai-https://openai.com/index/chatgpt-financial-services-updates": {
+    "title": "OpenAI Unveils GPT-6.3 Astra: Enhanced ChatGPT for Financial Services",
+    "summary": "OpenAI has released an updated version of ChatGPT tailored for financial services, incorporating the new GPT-6.3 Astra model. This upgrade includes advanced financial reasoning, enhanced search capabilities, and improved company screening tools, expanding the model's utility in the financial sector.",
+    "danishTitle": "OpenAI Unveils GPT-6.3 Astra: Enhanced ChatGPT for Financial Services",
+    "danishSummary": "OpenAI has released an updated version of ChatGPT tailored for financial services, incorporating the new GPT-6.3 Astra model. This upgrade includes advanced financial reasoning, enhanced search capabilities, and improved company screening tools, expanding the model's utility in the financial sector.",
+    "whyItMatters": "The enhanced capabilities of GPT-6.3 Astra make financial analysis and decision-making more accessible and accurate, potentially transforming how financial institutions operate and interact with clients.",
+    "enrichedAt": "2026-12-22T20:55:59.659Z",
+    "modelUsed": "qwen2.5:7b"
+  },
+  "https://openai.com/index/chatgpt-financial-services-updates": {
+    "title": "OpenAI Unveils GPT-6.3 Astra: Enhanced ChatGPT for Financial Services",
+    "summary": "OpenAI has released an updated version of ChatGPT tailored for financial services, incorporating the new GPT-6.3 Astra model. This upgrade includes advanced financial reasoning, enhanced search capabilities, and improved company screening tools, expanding the model's utility in the financial sector.",
+    "danishTitle": "OpenAI Unveils GPT-6.3 Astra: Enhanced ChatGPT for Financial Services",
+    "danishSummary": "OpenAI has released an updated version of ChatGPT tailored for financial services, incorporating the new GPT-6.3 Astra model. This upgrade includes advanced financial reasoning, enhanced search capabilities, and improved company screening tools, expanding the model's utility in the financial sector.",
+    "whyItMatters": "The enhanced capabilities of GPT-6.3 Astra make financial analysis and decision-making more accessible and accurate, potentially transforming how financial institutions operate and interact with clients.",
+    "enrichedAt": "2026-12-22T20:55:59.659Z",
+    "modelUsed": "qwen2.5:7b"
+  },
+  "stanford-cs25-yt:video:PNyhoHuoVSo": {
+    "title": "Stanford CS312 Quiz 6 Review Focuses on Dropout, Learning Rate Schedules, and EMA Predictions",
+    "summary": "In a recent review for Stanford CS312, Suhas Kotha delved into key concepts such as dropout, learning rate schedules, and exponential moving average (EMA) predictions, providing insights for students and researchers in deep learning.",
+    "danishTitle": "Stanford CS312 Quiz 6 Review Focuses on Dropout, Learning Rate Schedules, and EMA Predictions",
+    "danishSummary": "In a recent review for Stanford CS312, Suhas Kotha delved into key concepts such as dropout, learning rate schedules, and exponential moving average (EMA) predictions, providing insights for students and researchers in deep learning.",
+    "whyItMatters": "This review offers valuable guidance for practitioners and learners, reinforcing essential techniques in training neural networks and enhancing model performance.",
+    "enrichedAt": "2026-12-22T20:56:11.278Z",
+    "modelUsed": "qwen2.5:7b"
+  },
+  "yt:pnyhohuovso": {
+    "title": "Stanford CS312 Quiz 6 Review Focuses on Dropout, Learning Rate Schedules, and EMA Predictions",
+    "summary": "In a recent review for Stanford CS312, Suhas Kotha delved into key concepts such as dropout, learning rate schedules, and exponential moving average (EMA) predictions, providing insights for students and researchers in deep learning.",
+    "danishTitle": "Stanford CS312 Quiz 6 Review Focuses on Dropout, Learning Rate Schedules, and EMA Predictions",
+    "danishSummary": "In a recent review for Stanford CS312, Suhas Kotha delved into key concepts such as dropout, learning rate schedules, and exponential moving average (EMA) predictions, providing insights for students and researchers in deep learning.",
+    "whyItMatters": "This review offers valuable guidance for practitioners and learners, reinforcing essential techniques in training neural networks and enhancing model performance.",
+    "enrichedAt": "2026-12-22T20:56:11.278Z",
+    "modelUsed": "qwen2.5:7b"
+  },
+  "https://www.youtube.com/watch?v=PNyhoHuoVSo": {
+    "title": "Stanford CS312 Quiz 6 Review Focuses on Dropout, Learning Rate Schedules, and EMA Predictions",
+    "summary": "In a recent review for Stanford CS312, Suhas Kotha delved into key concepts such as dropout, learning rate schedules, and exponential moving average (EMA) predictions, providing insights for students and researchers in deep learning.",
+    "danishTitle": "Stanford CS312 Quiz 6 Review Focuses on Dropout, Learning Rate Schedules, and EMA Predictions",
+    "danishSummary": "In a recent review for Stanford CS312, Suhas Kotha delved into key concepts such as dropout, learning rate schedules, and exponential moving average (EMA) predictions, providing insights for students and researchers in deep learning.",
+    "whyItMatters": "This review offers valuable guidance for practitioners and learners, reinforcing essential techniques in training neural networks and enhancing model performance.",
+    "enrichedAt": "2026-12-22T20:56:11.278Z",
+    "modelUsed": "qwen2.5:7b"
+  },
+  "dwarkesh-podcast-yt:video:ZEheHVY89Iw": {
+    "title": "Sergey Levine Discusses AI Lab's Potential Impact on Robotics",
+    "summary": "In a recent podcast, Sergey Levine, a leading expert in deep reinforcement learning, discusses the advancements and potential of AI labs in revolutionizing robotics. His insights highlight the growing influence of major AI research institutions in this field.",
+    "danishTitle": "Sergey Levine Discusses AI Lab's Potential Impact on Robotics",
+    "danishSummary": "In a recent podcast, Sergey Levine, a leading expert in deep reinforcement learning, discusses the advancements and potential of AI labs in revolutionizing robotics. His insights highlight the growing influence of major AI research institutions in this field.",
+    "whyItMatters": "Levine's perspective underscores the strategic importance of AI labs in driving innovation in robotics, potentially reshaping industries and setting new standards for autonomous systems.",
+    "enrichedAt": "2026-12-22T20:56:21.882Z",
+    "modelUsed": "qwen2.5:7b"
+  },
+  "yt:zehehvy89iw": {
+    "title": "Sergey Levine Discusses AI Lab's Potential Impact on Robotics",
+    "summary": "In a recent podcast, Sergey Levine, a leading expert in deep reinforcement learning, discusses the advancements and potential of AI labs in revolutionizing robotics. His insights highlight the growing influence of major AI research institutions in this field.",
+    "danishTitle": "Sergey Levine Discusses AI Lab's Potential Impact on Robotics",
+    "danishSummary": "In a recent podcast, Sergey Levine, a leading expert in deep reinforcement learning, discusses the advancements and potential of AI labs in revolutionizing robotics. His insights highlight the growing influence of major AI research institutions in this field.",
+    "whyItMatters": "Levine's perspective underscores the strategic importance of AI labs in driving innovation in robotics, potentially reshaping industries and setting new standards for autonomous systems.",
+    "enrichedAt": "2026-12-22T20:56:21.882Z",
+    "modelUsed": "qwen2.5:7b"
+  },
+  "https://www.youtube.com/watch?v=ZEheHVY89Iw": {
+    "title": "Sergey Levine Discusses AI Lab's Potential Impact on Robotics",
+    "summary": "In a recent podcast, Sergey Levine, a leading expert in deep reinforcement learning, discusses the advancements and potential of AI labs in revolutionizing robotics. His insights highlight the growing influence of major AI research institutions in this field.",
+    "danishTitle": "Sergey Levine Discusses AI Lab's Potential Impact on Robotics",
+    "danishSummary": "In a recent podcast, Sergey Levine, a leading expert in deep reinforcement learning, discusses the advancements and potential of AI labs in revolutionizing robotics. His insights highlight the growing influence of major AI research institutions in this field.",
+    "whyItMatters": "Levine's perspective underscores the strategic importance of AI labs in driving innovation in robotics, potentially reshaping industries and setting new standards for autonomous systems.",
+    "enrichedAt": "2026-12-22T20:56:21.882Z",
+    "modelUsed": "qwen2.5:7b"
+  },
+  "openai-https://openai.com/index/openai-safety-cases-update": {
+    "title": "OpenAI Updates Safety Case Framework for AI Training Runs",
+    "summary": "OpenAI has detailed its updated approach to safety cases, which are used to determine the initiation or suspension of AI training runs. The framework focuses on evaluating alignment, containment, and ongoing monitoring to ensure responsible AI development.",
+    "danishTitle": "OpenAI Updates Safety Case Framework for AI Training Runs",
+    "danishSummary": "OpenAI has detailed its updated approach to safety cases, which are used to determine the initiation or suspension of AI training runs. The framework focuses on evaluating alignment, containment, and ongoing monitoring to ensure responsible AI development.",
+    "whyItMatters": "Enhanced safety case practices could set new industry standards for responsible AI deployment, fostering trust and regulatory compliance among developers and stakeholders.",
+    "enrichedAt": "2026-12-22T20:56:31.814Z",
+    "modelUsed": "qwen2.5:7b"
+  },
+  "https://openai.com/index/openai-safety-cases-update": {
+    "title": "OpenAI Updates Safety Case Framework for AI Training Runs",
+    "summary": "OpenAI has detailed its updated approach to safety cases, which are used to determine the initiation or suspension of AI training runs. The framework focuses on evaluating alignment, containment, and ongoing monitoring to ensure responsible AI development.",
+    "danishTitle": "OpenAI Updates Safety Case Framework for AI Training Runs",
+    "danishSummary": "OpenAI has detailed its updated approach to safety cases, which are used to determine the initiation or suspension of AI training runs. The framework focuses on evaluating alignment, containment, and ongoing monitoring to ensure responsible AI development.",
+    "whyItMatters": "Enhanced safety case practices could set new industry standards for responsible AI deployment, fostering trust and regulatory compliance among developers and stakeholders.",
+    "enrichedAt": "2026-12-22T20:56:31.814Z",
+    "modelUsed": "qwen2.5:7b"
+  },
+  "metr-https://metr.org/blog/2026-12-22-anthropic-control-assessment/": {
+    "title": "METR Releases Independent Assessment of Anthropic’s Agent Control and Monitoring Systems",
+    "summary": "METR has published an independent evaluation of Anthropic’s agent control and monitoring systems, highlighting their robustness and effectiveness in managing AI agents. This assessment aims to provide transparency and assurance to stakeholders regarding the safety and reliability of Anthropic’s AI systems.",
+    "danishTitle": "METR Releases Independent Assessment of Anthropic’s Agent Control and Monitoring Systems",
+    "danishSummary": "METR has published an independent evaluation of Anthropic’s agent control and monitoring systems, highlighting their robustness and effectiveness in managing AI agents. This assessment aims to provide transparency and assurance to stakeholders regarding the safety and reliability of Anthropic’s AI systems.",
+    "whyItMatters": "The independent validation underscores Anthropic’s commitment to safety and could influence broader adoption of their AI technologies in critical applications, enhancing trust within the industry.",
+    "enrichedAt": "2026-12-22T20:56:42.787Z",
+    "modelUsed": "qwen2.5:7b"
+  },
+  "https://metr.org/blog/2026-12-22-anthropic-control-assessment": {
+    "title": "METR Releases Independent Assessment of Anthropic’s Agent Control and Monitoring Systems",
+    "summary": "METR has published an independent evaluation of Anthropic’s agent control and monitoring systems, highlighting their robustness and effectiveness in managing AI agents. This assessment aims to provide transparency and assurance to stakeholders regarding the safety and reliability of Anthropic’s AI systems.",
+    "danishTitle": "METR Releases Independent Assessment of Anthropic’s Agent Control and Monitoring Systems",
+    "danishSummary": "METR has published an independent evaluation of Anthropic’s agent control and monitoring systems, highlighting their robustness and effectiveness in managing AI agents. This assessment aims to provide transparency and assurance to stakeholders regarding the safety and reliability of Anthropic’s AI systems.",
+    "whyItMatters": "The independent validation underscores Anthropic’s commitment to safety and could influence broader adoption of their AI technologies in critical applications, enhancing trust within the industry.",
+    "enrichedAt": "2026-12-22T20:56:42.787Z",
+    "modelUsed": "qwen2.5:7b"
+  },
+  "https://metr.org/blog/2026-12-22-anthropic-control-assessment/": {
+    "title": "METR Releases Independent Assessment of Anthropic’s Agent Control and Monitoring Systems",
+    "summary": "METR has published an independent evaluation of Anthropic’s agent control and monitoring systems, highlighting their robustness and effectiveness in managing AI agents. This assessment aims to provide transparency and assurance to stakeholders regarding the safety and reliability of Anthropic’s AI systems.",
+    "danishTitle": "METR Releases Independent Assessment of Anthropic’s Agent Control and Monitoring Systems",
+    "danishSummary": "METR has published an independent evaluation of Anthropic’s agent control and monitoring systems, highlighting their robustness and effectiveness in managing AI agents. This assessment aims to provide transparency and assurance to stakeholders regarding the safety and reliability of Anthropic’s AI systems.",
+    "whyItMatters": "The independent validation underscores Anthropic’s commitment to safety and could influence broader adoption of their AI technologies in critical applications, enhancing trust within the industry.",
+    "enrichedAt": "2026-12-22T20:56:42.787Z",
+    "modelUsed": "qwen2.5:7b"
   }
 }
