@@ -1,58 +1,48 @@
 {
-  "headline": "Anthropic Leads AI Model Updates, Sparking Industry Competition",
-  "summary": "Anthropic has released updated versions of its Claude models, Opus 5.6, and Sonnet 5.6, which have achieved state-of-the-art performance and are dominating key benchmarks. This move is intensifying competition in the AI model market and driving innovation.",
-  "whyItMatters": "These updates are crucial for maintaining market leadership and setting new benchmarks, influencing the direction of AI model development and deployment strategies.",
-  "synthesizedAt": "2026-12-22T08:26:11.924Z",
+  "headline": "Anthropic's Claude Models Dominating AI Landscape with Enhanced Capabilities",
+  "summary": "Anthropic has released updated versions of its Claude models, Opus 5.6 and Sonnet 5.6, which are achieving state-of-the-art performance and dominating the AI market. These advancements are driving significant industry attention and debate.",
+  "whyItMatters": "This trend underscores the growing competitiveness and innovation in the AI sector, impacting developers and users by offering more advanced and accessible AI tools.",
+  "synthesizedAt": "2026-12-22T11:33:24.575Z",
   "modelUsed": "qwen2.5:7b",
   "primaryArticle": {
-    "id": "simon-willison-https://simonwillison.net/2026/Dec/21/artificial-analysis/",
-    "title": "Anthropic Launches Claude Opus 5.6 and Sonnet 5.6, Dominating Artificial Analysis Index",
-    "link": "https://simonwillison.net/2026/Dec/21/artificial-analysis/",
-    "sourceName": "Simon Willison",
-    "sourceId": "simon-willison",
-    "pubDate": "2026-12-21T23:59:32.000Z",
-    "badgeColor": "green",
+    "id": "latent-space-urn:latent-space:post:post_6dfda6ef-be7a-4fd7-bd07-664316401831",
+    "title": "Opus 5.6 and Sonnet 5.6 Release Puts Pressure on Anthropic with SOTA LLM and Cost Reduction",
+    "link": "https://latent.space/p/ainews-claude-opus-sonnet-5-6/",
+    "sourceName": "Latent Space (Swyx & Alessio)",
+    "sourceId": "latent-space",
+    "pubDate": "2026-12-22T03:18:21.000Z",
+    "badgeColor": "pink",
     "angle": "Official Release"
   },
   "supportingStories": [
     {
-      "id": "latent-space-urn:latent-space:post:post_6dfda6ef-be7a-4fd7-bd07-664316401831",
-      "title": "Opus 5.6 and Sonnet 5.6 Release Puts Pressure on Anthropic with SOTA LLM and Cost Reduction",
-      "link": "https://latent.space/p/ainews-claude-opus-sonnet-5-6/",
-      "sourceName": "Latent Space (Swyx & Alessio)",
-      "sourceId": "latent-space",
-      "pubDate": "2026-12-22T03:18:21.000Z",
-      "badgeColor": "pink",
+      "id": "simon-willison-https://simonwillison.net/2026/Dec/21/artificial-analysis/",
+      "title": "Anthropic Launches Claude Opus 5.6 and Sonnet 5.6, Dominating Artificial Analysis Index",
+      "link": "https://simonwillison.net/2026/Dec/21/artificial-analysis/",
+      "sourceName": "Simon Willison",
+      "sourceId": "simon-willison",
+      "pubDate": "2026-12-21T23:59:32.000Z",
+      "badgeColor": "green",
       "angle": "Technical Deep Dive"
     },
     {
-      "id": "the-decoder-https://the-decoder.com/?p=44578",
-      "title": "Anthropic Launches Claude Opus 5.6 and Sonnet 5.6 with Enhanced Agentic Coding and Spatial Reasoning",
-      "link": "https://the-decoder.com/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-with-improved-computer-use-and-spatial-reasoning/",
-      "sourceName": "The Decoder",
-      "sourceId": "the-decoder",
-      "pubDate": "2026-12-21T21:06:47.000Z",
-      "badgeColor": "slate",
+      "id": "anthropic-CBMibEFVX3lxTE9QUVhfcElRSmdMZkk2Y05pTDVCZVYwT2RlS3lzelpIbjVrVWhIUUo5SzlzMGctR3hBMDh5T0Y1dzFDcHNPMjdsek1XNk5IcW1GVkVSSWdNTGt0U010b1I0Skw3LWFHM2tkVXN2Nw",
+      "title": "Anthropic Updates Claude’s Constitution for Enhanced Ethical Alignment",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9QUVhfcElRSmdMZkk2Y05pTDVCZVYwT2RlS3lzelpIbjVrVWhIUUo5SzlzMGctR3hBMDh5T0Y1dzFDcHNPMjdsek1XNk5IcW1GVkVSSWdNTGt0U010b1I0Skw3LWFHM2tkVXN2Nw?oc=5",
+      "sourceName": "Anthropic",
+      "sourceId": "anthropic",
+      "pubDate": "2026-12-22T01:52:35.000Z",
+      "badgeColor": "amber"
+    },
+    {
+      "id": "simon-willison-https://simonwillison.net/2026/Dec/21/claude-5-6/",
+      "title": "Anthropic Unveils Major Upgrades to Claude 5.6 Models: Sonnet and Opus",
+      "link": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+      "sourceName": "Simon Willison",
+      "sourceId": "simon-willison",
+      "pubDate": "2026-12-21T23:47:39.000Z",
+      "badgeColor": "green",
       "angle": "Industry Analysis"
-    },
-    {
-      "id": "one-useful-thing-https://www.oneusefulthing.org/p/machines-i-built-in-my-sleep",
-      "title": "Opus 5.6 Pioneers Rapid Evolution in AI Automation",
-      "link": "https://www.oneusefulthing.org/p/machines-i-built-in-my-sleep",
-      "sourceName": "One Useful Thing (Ethan Mollick)",
-      "sourceId": "one-useful-thing",
-      "pubDate": "2026-12-21T19:38:51.000Z",
-      "badgeColor": "teal",
-      "angle": "Hands-on Benchmark"
-    },
-    {
-      "id": "techcrunch-ai-https://techcrunch.com/?p=3201963",
-      "title": "Anthropic Unveils Enhanced Sonnet and Opus Models with Improved 3D Capabilities",
-      "link": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
-      "sourceName": "TechCrunch – AI",
-      "sourceId": "techcrunch-ai",
-      "pubDate": "2026-12-21T19:30:00.000Z",
-      "badgeColor": "emerald"
     }
   ]
 }
