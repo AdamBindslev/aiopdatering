@@ -1,8 +1,8 @@
 {
-  "headline": "Open-Source Models Challenge Proprietary AI Leaders",
-  "summary": "Laptop-sized open-source models have achieved performance levels comparable to industry frontiers, challenging established proprietary AI giants. This trend is driving local AI agent deployment and potentially reducing costs for developers.",
-  "whyItMatters": "It broadens access to advanced AI capabilities and increases competition, potentially leading to more innovation and lower costs in the AI ecosystem.",
-  "synthesizedAt": "2026-12-23T06:14:28.960Z",
+  "headline": "Laptop-Sized Open Models Match Frontier Performance, Accelerating Local AI Agent Deployment",
+  "summary": "Laptop-sized open-source models have achieved performance levels comparable to industry frontiers, driving local AI agent deployment and reducing dependence on proprietary platforms. This trend is reshaping the AI landscape by broadening access and lowering costs.",
+  "whyItMatters": "It democratizes advanced AI capabilities, enabling more developers and organizations to leverage powerful models without the need for expensive cloud services or proprietary solutions.",
+  "synthesizedAt": "2026-12-23T09:21:18.205Z",
   "modelUsed": "qwen2.5:7b",
   "primaryArticle": {
     "id": "epoch-ai-CBMiaEFVX3lxTE5vT0U4VFdNLWJJWlRxaU1kdm9yS1ZqdXBUUWQwY3oxYVBqNW1FeERGaGNDLU9DaDczTElLdVdzazR5Vm8wWGRneUFmcVN2cHhzZzlXNjVHMWhTcFc3UkhfcE9LRlhzTm9q",
@@ -16,24 +16,14 @@
   },
   "supportingStories": [
     {
-      "id": "version2-https://ing.dk/artikel/han-har-trukket-apple-google-og-meta-i-retten-nu-gaar-topadvokat-efter-chatgpt-med-en-sag-fra",
-      "title": "Top Advocate Sues ChatGPT Over Eviction Case, Targeting Tech Giants",
-      "link": "https://ing.dk/artikel/han-har-trukket-apple-google-og-meta-i-retten-nu-gaar-topadvokat-efter-chatgpt-med-en-sag-fra",
-      "sourceName": "Version2 (Ingeniøren)",
-      "sourceId": "version2",
-      "pubDate": "2026-12-23T04:00:00.000Z",
-      "badgeColor": "red",
-      "angle": "Legal and Ethical Implications"
-    },
-    {
-      "id": "the-zvi-https://thezvi.substack.com/p/claude-opus-56-and-sonnet-56-the",
-      "title": "Anthropic Unveils Updated Opus 5.6 and Sonnet 5.6 Models",
-      "link": "https://thezvi.substack.com/p/claude-opus-56-and-sonnet-56-the",
-      "sourceName": "Don't Worry About the Vase (Zvi)",
-      "sourceId": "the-zvi",
-      "pubDate": "2026-12-22T21:29:01.000Z",
-      "badgeColor": "emerald",
-      "angle": "Company Update"
+      "id": "the-decoder-https://the-decoder.com/?p=44657",
+      "title": "Stanford Researcher Unveils Flaw in AI Hypotheses via Formal Verification",
+      "link": "https://the-decoder.com/how-a-stanford-researcher-used-the-word-may-to-expose-a-flaw-in-ai-generated-hypotheses/",
+      "sourceName": "The Decoder",
+      "sourceId": "the-decoder",
+      "pubDate": "2026-12-23T08:35:56.000Z",
+      "badgeColor": "slate",
+      "angle": "Technical Deep Dive"
     },
     {
       "id": "the-decoder-https://the-decoder.com/?p=44646",
@@ -42,7 +32,8 @@
       "sourceName": "The Decoder",
       "sourceId": "the-decoder",
       "pubDate": "2026-12-22T19:28:55.000Z",
-      "badgeColor": "slate"
+      "badgeColor": "slate",
+      "angle": "Company Update"
     }
   ]
 }
