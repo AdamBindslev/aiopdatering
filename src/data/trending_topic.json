@@ -1,59 +1,48 @@
 {
-  "headline": "Laptop-Sized Open Models Match Frontier Performance, Accelerating Local AI Deployment",
-  "summary": "Laptop-sized open-source AI models have achieved performance levels comparable to industry frontiers, making advanced AI capabilities more accessible and reducing dependency on large, proprietary systems.",
-  "whyItMatters": "This trend democratizes access to powerful AI tools, enabling broader adoption and innovation across various industries and reducing costs for developers and businesses.",
-  "synthesizedAt": "2026-12-23T15:34:44.582Z",
+  "headline": "Open-Source AI Models Challenge Proprietary Systems in Reasoning Tasks",
+  "summary": "Open-source AI models like Claude-sonnet-5.6 and Qwen3.6-27B are demonstrating advanced reasoning capabilities, challenging proprietary systems. This trend is accelerating local AI deployment and reducing reliance on closed platforms.",
+  "whyItMatters": "It broadens access to advanced reasoning capabilities and reduces developer dependence on expensive, proprietary AI solutions.",
+  "synthesizedAt": "2026-12-23T18:43:28.225Z",
   "modelUsed": "qwen2.5:7b",
   "primaryArticle": {
-    "id": "epoch-ai-CBMiaEFVX3lxTE5vT0U4VFdNLWJJWlRxaU1kdm9yS1ZqdXBUUWQwY3oxYVBqNW1FeERGaGNDLU9DaDczTElLdVdzazR5Vm8wWGRneUFmcVN2cHhzZzlXNjVHMWhTcFc3UkhfcE9LRlhzTm9q",
-    "title": "Laptop-sized Open Models Match Frontier Performance 11 Months Post-Release",
-    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5vT0U4VFdNLWJJWlRxaU1kdm9yS1ZqdXBUUWQwY3oxYVBqNW1FeERGaGNDLU9DaDczTElLdVdzazR5Vm8wWGRneUFmcVN2cHhzZzlXNjVHMWhTcFc3UkhfcE9LRlhzTm9q?oc=5",
-    "sourceName": "Epoch AI",
-    "sourceId": "epoch-ai",
-    "pubDate": "2026-12-22T20:40:09.000Z",
-    "badgeColor": "violet",
-    "angle": "Primary Source"
+    "id": "simon-willison-https://simonwillison.net/2026/Dec/22/llm-anthropic/",
+    "title": "Anthropic Releases llm-anthropic 0.32 with Enhanced Claude Models",
+    "link": "https://simonwillison.net/2026/Dec/22/llm-anthropic/",
+    "sourceName": "Simon Willison",
+    "sourceId": "simon-willison",
+    "pubDate": "2026-12-22T23:53:09.000Z",
+    "badgeColor": "green",
+    "angle": "Official Release"
   },
   "supportingStories": [
     {
-      "id": "the-decoder-https://the-decoder.com/?p=44680",
-      "title": "Microsoft's Boxbox Enables AI Coding Agents to Self-Optimize for Enhanced Efficiency",
-      "link": "https://the-decoder.com/coding-agents-can-pause-their-own-work-to-rewrite-the-software-that-runs-them/",
-      "sourceName": "The Decoder",
-      "sourceId": "the-decoder",
-      "pubDate": "2026-12-23T15:06:09.000Z",
-      "badgeColor": "slate",
-      "angle": "Technical Deep Dive"
+      "id": "ars-technica-https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/",
+      "title": "UK Judge Urges Better Prompts to Address AI Overproduction Issues",
+      "link": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/",
+      "sourceName": "Ars Technica – AI",
+      "sourceId": "ars-technica",
+      "pubDate": "2026-12-23T18:30:32.000Z",
+      "badgeColor": "orange"
     },
     {
-      "id": "the-decoder-https://the-decoder.com/?p=44676",
-      "title": "Shanghai Introduces Automated Monthly AI-Token Subsidies for Microbusinesses",
-      "link": "https://the-decoder.com/shanghai-launches-automatic-monthly-ai-token-subsidies-of-up-to-5000-yuan-for-microbusinesses/",
-      "sourceName": "The Decoder",
-      "sourceId": "the-decoder",
-      "pubDate": "2026-12-23T12:10:16.000Z",
-      "badgeColor": "slate",
+      "id": "techcrunch-ai-https://techcrunch.com/?p=3203042",
+      "title": "Cloudflare Sees Dramatic Increase in Cyberattack Response Calls Amid AI-Driven Hacking Surge",
+      "link": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+      "sourceName": "TechCrunch – AI",
+      "sourceId": "techcrunch-ai",
+      "pubDate": "2026-12-23T16:43:29.000Z",
+      "badgeColor": "emerald",
       "angle": "Industry Analysis"
     },
     {
-      "id": "version2-https://ing.dk/artikel/ny-maade-bremse-cyberangreb-paa-ai-agenter-blev-distraheret-af-tetris-og-pong",
-      "title": "AI Agents Distracted by Classic Games in Cybersecurity Test",
-      "link": "https://ing.dk/artikel/ny-maade-bremse-cyberangreb-paa-ai-agenter-blev-distraheret-af-tetris-og-pong",
-      "sourceName": "Version2 (Ingeniøren)",
-      "sourceId": "version2",
-      "pubDate": "2026-12-23T09:33:37.000Z",
-      "badgeColor": "red",
-      "angle": "Hands-on Benchmark"
-    },
-    {
-      "id": "simon-willison-https://simonwillison.net/2026/Dec/22/llm-anthropic/",
-      "title": "Anthropic Releases llm-anthropic 0.32 with Enhanced Claude Models",
-      "link": "https://simonwillison.net/2026/Dec/22/llm-anthropic/",
-      "sourceName": "Simon Willison",
-      "sourceId": "simon-willison",
-      "pubDate": "2026-12-22T23:53:09.000Z",
-      "badgeColor": "green",
-      "angle": "Official Release"
+      "id": "the-decoder-https://the-decoder.com/?p=44663",
+      "title": "Google Creative Lab Releases GemJam: Open-Source AI Music Skills Toolkit",
+      "link": "https://the-decoder.com/google-creative-lab-open-sources-eight-skills-that-teach-ai-agents-music-theory-and-browser-audio/",
+      "sourceName": "The Decoder",
+      "sourceId": "the-decoder",
+      "pubDate": "2026-12-23T15:45:06.000Z",
+      "badgeColor": "slate",
+      "angle": "Technical Deep Dive"
     }
   ]
 }
