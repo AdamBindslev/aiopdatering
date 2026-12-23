@@ -1,8 +1,8 @@
 {
-  "headline": "Laptop-Sized Open Models Match Frontier Performance, Accelerating Local AI Agent Deployment",
-  "summary": "Laptop-sized open-source models have achieved performance levels comparable to industry frontiers, driving local AI agent deployment and reducing dependence on proprietary platforms. This trend is reshaping the AI landscape by broadening access and lowering costs.",
-  "whyItMatters": "It democratizes advanced AI capabilities, enabling more developers and organizations to leverage powerful models without the need for expensive cloud services or proprietary solutions.",
-  "synthesizedAt": "2026-12-23T09:21:18.205Z",
+  "headline": "Laptop-Sized Open Models Match Frontier Performance, Accelerating Local AI Deployment",
+  "summary": "Laptop-sized open-source AI models have achieved performance levels comparable to industry frontiers, marking a significant shift in the AI landscape. This development is accelerating local AI agent deployment and reducing reliance on large, proprietary systems.",
+  "whyItMatters": "It broadens access to advanced AI capabilities and reduces costs for developers and organizations, fostering innovation and competition.",
+  "synthesizedAt": "2026-12-23T12:29:00.574Z",
   "modelUsed": "qwen2.5:7b",
   "primaryArticle": {
     "id": "epoch-ai-CBMiaEFVX3lxTE5vT0U4VFdNLWJJWlRxaU1kdm9yS1ZqdXBUUWQwY3oxYVBqNW1FeERGaGNDLU9DaDczTElLdVdzazR5Vm8wWGRneUFmcVN2cHhzZzlXNjVHMWhTcFc3UkhfcE9LRlhzTm9q",
@@ -12,28 +12,37 @@
     "sourceId": "epoch-ai",
     "pubDate": "2026-12-22T20:40:09.000Z",
     "badgeColor": "violet",
-    "angle": "Industry Analysis"
+    "angle": "Technical Deep Dive"
   },
   "supportingStories": [
     {
-      "id": "the-decoder-https://the-decoder.com/?p=44657",
-      "title": "Stanford Researcher Unveils Flaw in AI Hypotheses via Formal Verification",
-      "link": "https://the-decoder.com/how-a-stanford-researcher-used-the-word-may-to-expose-a-flaw-in-ai-generated-hypotheses/",
-      "sourceName": "The Decoder",
-      "sourceId": "the-decoder",
-      "pubDate": "2026-12-23T08:35:56.000Z",
-      "badgeColor": "slate",
-      "angle": "Technical Deep Dive"
+      "id": "tech-policy-press-https://techpolicy.press/seven-lessons-from-2026-on-ai-deception-and-detection",
+      "title": "Seven Lessons From 2026 on AI Deception and Detection",
+      "link": "https://techpolicy.press/seven-lessons-from-2026-on-ai-deception-and-detection",
+      "sourceName": "Tech Policy Press",
+      "sourceId": "tech-policy-press",
+      "pubDate": "2026-12-23T12:16:00.000Z",
+      "badgeColor": "slate"
     },
     {
-      "id": "the-decoder-https://the-decoder.com/?p=44646",
-      "title": "Anthropic Reports AI Agents Now Handle Half of Its Research Work",
-      "link": "https://the-decoder.com/anthropic-says-ai-agents-now-handle-roughly-half-of-its-ai-research-work/",
-      "sourceName": "The Decoder",
-      "sourceId": "the-decoder",
-      "pubDate": "2026-12-22T19:28:55.000Z",
-      "badgeColor": "slate",
-      "angle": "Company Update"
+      "id": "simon-willison-https://simonwillison.net/2026/Dec/22/llm-anthropic/",
+      "title": "Anthropic Releases llm-anthropic 0.32 with Enhanced Claude Models",
+      "link": "https://simonwillison.net/2026/Dec/22/llm-anthropic/",
+      "sourceName": "Simon Willison",
+      "sourceId": "simon-willison",
+      "pubDate": "2026-12-22T23:53:09.000Z",
+      "badgeColor": "green",
+      "angle": "Official Release"
+    },
+    {
+      "id": "weights-and-biases-yt:video:uz2WtnrDw6o",
+      "title": "CoreWeave Forge Enables Serverless Inference for Open Models and Fine-Tuned LoRA Weights",
+      "link": "https://www.youtube.com/watch?v=uz2WtnrDw6o",
+      "sourceName": "Weights & Biases",
+      "sourceId": "weights-and-biases",
+      "pubDate": "2026-12-22T20:20:14.000Z",
+      "badgeColor": "yellow",
+      "angle": "Industry Analysis"
     }
   ]
 }
