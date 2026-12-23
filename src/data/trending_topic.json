@@ -1,48 +1,39 @@
 {
-  "headline": "Open-Source AI Models Challenge Proprietary Systems in Reasoning Tasks",
-  "summary": "Open-source AI models like Claude-sonnet-5.6 and Qwen3.6-27B are demonstrating advanced reasoning capabilities, challenging proprietary systems. This trend is accelerating local AI deployment and reducing reliance on closed platforms.",
-  "whyItMatters": "It broadens access to advanced reasoning capabilities and reduces developer dependence on expensive, proprietary AI solutions.",
-  "synthesizedAt": "2026-12-23T18:43:28.225Z",
+  "headline": "Anthropic's AI Agents Dominating Operations as Humans Struggle to Keep Pace",
+  "summary": "Anthropic has transitioned its workforce to a system where AI agents perform most tasks, with human employees struggling to keep up. This shift highlights the growing capabilities of AI agents and the potential for widespread adoption in various industries.",
+  "whyItMatters": "It underscores the rapid advancement of AI and its potential to transform work dynamics, raising questions about the future of human labor and the need for reskilling.",
+  "synthesizedAt": "2026-12-23T21:52:18.702Z",
   "modelUsed": "qwen2.5:7b",
   "primaryArticle": {
-    "id": "simon-willison-https://simonwillison.net/2026/Dec/22/llm-anthropic/",
-    "title": "Anthropic Releases llm-anthropic 0.32 with Enhanced Claude Models",
-    "link": "https://simonwillison.net/2026/Dec/22/llm-anthropic/",
-    "sourceName": "Simon Willison",
-    "sourceId": "simon-willison",
-    "pubDate": "2026-12-22T23:53:09.000Z",
-    "badgeColor": "green",
-    "angle": "Official Release"
+    "id": "techcrunch-ai-https://techcrunch.com/?p=3203045",
+    "title": "Anthropic's AI Agents Dominating Operations as Humans Struggle to Keep Pace",
+    "link": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+    "sourceName": "TechCrunch – AI",
+    "sourceId": "techcrunch-ai",
+    "pubDate": "2026-12-23T18:51:10.000Z",
+    "badgeColor": "emerald",
+    "angle": "Industry Analysis"
   },
   "supportingStories": [
     {
-      "id": "ars-technica-https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/",
-      "title": "UK Judge Urges Better Prompts to Address AI Overproduction Issues",
-      "link": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/",
-      "sourceName": "Ars Technica – AI",
-      "sourceId": "ars-technica",
-      "pubDate": "2026-12-23T18:30:32.000Z",
-      "badgeColor": "orange"
-    },
-    {
-      "id": "techcrunch-ai-https://techcrunch.com/?p=3203042",
-      "title": "Cloudflare Sees Dramatic Increase in Cyberattack Response Calls Amid AI-Driven Hacking Surge",
-      "link": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
-      "sourceName": "TechCrunch – AI",
-      "sourceId": "techcrunch-ai",
-      "pubDate": "2026-12-23T16:43:29.000Z",
-      "badgeColor": "emerald",
-      "angle": "Industry Analysis"
-    },
-    {
-      "id": "the-decoder-https://the-decoder.com/?p=44663",
-      "title": "Google Creative Lab Releases GemJam: Open-Source AI Music Skills Toolkit",
-      "link": "https://the-decoder.com/google-creative-lab-open-sources-eight-skills-that-teach-ai-agents-music-theory-and-browser-audio/",
+      "id": "the-decoder-https://the-decoder.com/?p=44696",
+      "title": "Anthropic's 'Shadow Company' of AI Agents Highlights Future Work Dynamics",
+      "link": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/",
       "sourceName": "The Decoder",
       "sourceId": "the-decoder",
-      "pubDate": "2026-12-23T15:45:06.000Z",
+      "pubDate": "2026-12-23T20:23:10.000Z",
       "badgeColor": "slate",
       "angle": "Technical Deep Dive"
+    },
+    {
+      "id": "simon-willison-https://simonwillison.net/2026/Dec/23/boris-cherny/",
+      "title": "Boris Cherny Highlights Claude Code's Rapid Evolution in Autonomous Coding",
+      "link": "https://simonwillison.net/2026/Dec/23/boris-cherny/",
+      "sourceName": "Simon Willison",
+      "sourceId": "simon-willison",
+      "pubDate": "2026-12-23T10:29:47.000Z",
+      "badgeColor": "green",
+      "angle": "Official Release"
     }
   ]
 }
