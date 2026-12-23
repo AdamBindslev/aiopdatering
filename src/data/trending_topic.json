@@ -1,8 +1,8 @@
 {
-  "headline": "Laptop-Sized Open Models Match Frontier Performance, Accelerating Local Deployment",
-  "summary": "Laptop-sized open-source AI models have achieved performance levels comparable to industry frontiers, driving local deployment and reducing dependence on closed proprietary platforms. This trend is reshaping the AI landscape by broadening access to advanced capabilities.",
-  "whyItMatters": "It democratizes advanced AI capabilities, reducing costs and increasing flexibility for developers and businesses.",
-  "synthesizedAt": "2026-12-23T00:06:05.358Z",
+  "headline": "Laptop-Sized Open Models Match Frontier Performance, Accelerating Local AI Deployment",
+  "summary": "Laptop-sized open-source AI models have achieved performance levels comparable to industry frontiers, as reported by Epoch AI. This trend is driving local AI agent deployment and reducing reliance on large, proprietary platforms.",
+  "whyItMatters": "It broadens access to advanced AI capabilities and reduces costs, fostering innovation and democratizing AI technology.",
+  "synthesizedAt": "2026-12-23T03:08:39.613Z",
   "modelUsed": "qwen2.5:7b",
   "primaryArticle": {
     "id": "epoch-ai-CBMiaEFVX3lxTE5vT0U4VFdNLWJJWlRxaU1kdm9yS1ZqdXBUUWQwY3oxYVBqNW1FeERGaGNDLU9DaDczTElLdVdzazR5Vm8wWGRneUFmcVN2cHhzZzlXNjVHMWhTcFc3UkhfcE9LRlhzTm9q",
@@ -12,28 +12,28 @@
     "sourceId": "epoch-ai",
     "pubDate": "2026-12-22T20:40:09.000Z",
     "badgeColor": "violet",
-    "angle": "Technical Breakthrough"
+    "angle": "Technical Deep Dive"
   },
   "supportingStories": [
     {
-      "id": "aws-ml-c555e402a3d99a45a136bd93eb21cb03724109c9",
-      "title": "Zuora Optimizes On-Call Incident-Triage Agent Using Amazon Bedrock AgentCore and Qwen3.6-27B Model",
-      "link": "https://aws.amazon.com/blogs/machine-learning/zuora-closes-the-agent-optimization-loop-turning-production-traces-for-agentic-rl-with-amazon-bedrock-agentcore-and-amazon-sagemaker-ai/",
-      "sourceName": "AWS Machine Learning",
-      "sourceId": "aws-ml",
-      "pubDate": "2026-12-22T23:26:22.000Z",
-      "badgeColor": "amber",
-      "angle": "Industry Impact"
+      "id": "the-zvi-https://thezvi.substack.com/p/claude-opus-56-and-sonnet-56-the",
+      "title": "Anthropic Unveils Updated Opus 5.6 and Sonnet 5.6 Models",
+      "link": "https://thezvi.substack.com/p/claude-opus-56-and-sonnet-56-the",
+      "sourceName": "Don't Worry About the Vase (Zvi)",
+      "sourceId": "the-zvi",
+      "pubDate": "2026-12-22T21:29:01.000Z",
+      "badgeColor": "emerald",
+      "angle": "Industry Analysis"
     },
     {
-      "id": "the-decoder-https://the-decoder.com/?p=44646",
-      "title": "Anthropic Reports AI Agents Now Handle Half of Its Research Work",
-      "link": "https://the-decoder.com/anthropic-says-ai-agents-now-handle-roughly-half-of-its-ai-research-work/",
-      "sourceName": "The Decoder",
-      "sourceId": "the-decoder",
-      "pubDate": "2026-12-22T19:28:55.000Z",
-      "badgeColor": "slate",
-      "angle": "Company Impact"
+      "id": "weights-and-biases-yt:video:uz2WtnrDw6o",
+      "title": "CoreWeave Forge Enables Serverless Inference for Open Models and Fine-Tuned LoRA Weights",
+      "link": "https://www.youtube.com/watch?v=uz2WtnrDw6o",
+      "sourceName": "Weights & Biases",
+      "sourceId": "weights-and-biases",
+      "pubDate": "2026-12-22T20:20:14.000Z",
+      "badgeColor": "yellow",
+      "angle": "Official Release"
     }
   ]
 }
