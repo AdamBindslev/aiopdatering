@@ -1,48 +1,58 @@
 {
-  "headline": "Anthropic's AI Agents Dominating Operations as Humans Struggle to Keep Pace",
-  "summary": "TechCrunch reports that Anthropic is now primarily managed by tens of thousands of AI agents, with human employees struggling to keep up. This shift highlights the increasing automation of AI operations and raises concerns about the future of human work in the industry.",
-  "whyItMatters": "It underscores the rapid advancement of AI in enterprise management and the potential displacement of human workers, sparking broader debates on AI ethics and workforce development.",
-  "synthesizedAt": "2026-12-24T16:29:29.369Z",
+  "headline": "OpenAI's GPT-6.3 Astra Paves Way for Enhanced AI Productivity",
+  "summary": "OpenAI has unveiled GPT-6.3 Astra, a new version of its language model designed to boost productivity in complex tasks. This release is generating significant industry attention due to its advanced capabilities and potential to transform how developers and businesses operate.",
+  "whyItMatters": "It underscores the ongoing evolution of AI tools and their increasing role in enhancing efficiency and productivity across various sectors.",
+  "synthesizedAt": "2026-12-24T19:36:33.673Z",
   "modelUsed": "qwen2.5:7b",
   "primaryArticle": {
-    "id": "techcrunch-ai-https://techcrunch.com/?p=3203045",
-    "title": "Anthropic's AI Agents Dominating Operations as Humans Struggle to Keep Pace",
-    "link": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
-    "sourceName": "TechCrunch – AI",
-    "sourceId": "techcrunch-ai",
-    "pubDate": "2026-12-23T18:51:10.000Z",
+    "id": "openai-channel-yt:video:0R96QvzoPfI",
+    "title": "OpenAI Unveils GPT-6.3 Astra: Enhancing Productivity Across Platforms",
+    "link": "https://www.youtube.com/watch?v=0R96QvzoPfI",
+    "sourceName": "OpenAI (YouTube)",
+    "sourceId": "openai-channel",
+    "pubDate": "2026-12-24T17:00:02.000Z",
     "badgeColor": "emerald",
-    "angle": "Industry Analysis"
+    "angle": "Official Release"
   },
   "supportingStories": [
     {
-      "id": "mit-tech-review-https://www.technologyreview.com/?p=1151655",
-      "title": "AI's Rapid Advancements Leaving Experts and Laypeople Alike in a State of 'Future Shock'",
-      "link": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
-      "sourceName": "MIT Technology Review",
-      "sourceId": "mit-tech-review",
-      "pubDate": "2026-12-24T10:00:00.000Z",
-      "badgeColor": "red",
-      "angle": "Expert Commentary"
+      "id": "latent-space-urn:latent-space:post:pod_ep_01a2a96e-0c78-7dbf-8d94-cdecf3eb5d89",
+      "title": "Greptile CEO Daksh Gupta Discusses Automation of Code Reviews",
+      "link": "https://latent.space/p/greptile/",
+      "sourceName": "Latent Space (Swyx & Alessio)",
+      "sourceId": "latent-space",
+      "pubDate": "2026-12-24T19:22:22.000Z",
+      "badgeColor": "pink"
     },
     {
-      "id": "the-decoder-https://the-decoder.com/?p=44696",
-      "title": "Anthropic's 'Shadow Company' of AI Agents Highlights Future Work Dynamics",
-      "link": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/",
+      "id": "the-decoder-https://the-decoder.com/?p=44769",
+      "title": "Boris Cherny, Claude Code Creator, Revolutionizes Workflow with Cloud-Based Automation",
+      "link": "https://the-decoder.com/how-claude-codes-creator-boris-cherny-changed-the-way-he-works-with-his-own-tool/",
       "sourceName": "The Decoder",
       "sourceId": "the-decoder",
-      "pubDate": "2026-12-23T20:23:10.000Z",
+      "pubDate": "2026-12-24T15:01:33.000Z",
       "badgeColor": "slate",
-      "angle": "Operational Shift"
+      "angle": "Hands-on Benchmark"
     },
     {
-      "id": "techcrunch-ai-https://techcrunch.com/?p=3203388",
-      "title": "Sam Altman Advocates for Federal AI Safety Agency Amid Growing Concerns",
-      "link": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+      "id": "techcrunch-ai-https://techcrunch.com/?p=3203144",
+      "title": "Popular To-Do App Things Integrates with AI Assistants ChatGPT and Claude",
+      "link": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
       "sourceName": "TechCrunch – AI",
       "sourceId": "techcrunch-ai",
-      "pubDate": "2026-12-23T22:19:38.000Z",
-      "badgeColor": "emerald"
+      "pubDate": "2026-12-24T15:00:00.000Z",
+      "badgeColor": "emerald",
+      "angle": "Industry Impact"
+    },
+    {
+      "id": "the-decoder-https://the-decoder.com/?p=44709",
+      "title": "OpenAI Advocates for Federal Oversight of Powerful AI Models",
+      "link": "https://the-decoder.com/openai-is-pushing-for-a-federal-agency-to-oversee-the-worlds-most-powerful-ai/",
+      "sourceName": "The Decoder",
+      "sourceId": "the-decoder",
+      "pubDate": "2026-12-24T09:55:58.000Z",
+      "badgeColor": "slate",
+      "angle": "Policy Implications"
     }
   ]
 }
