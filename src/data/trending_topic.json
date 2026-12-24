@@ -1,8 +1,8 @@
 {
   "headline": "Anthropic's AI Agents Dominating Operations as Humans Struggle to Keep Pace",
-  "summary": "TechCrunch reports that Anthropic has transitioned to an AI-driven workforce, with human employees struggling to keep up. This trend highlights the increasing reliance on AI agents for productivity and raises questions about future work dynamics.",
-  "whyItMatters": "It underscores the rapid advancement of AI in the workplace and the potential for significant changes in employment and productivity models.",
-  "synthesizedAt": "2026-12-24T07:08:51.137Z",
+  "summary": "TechCrunch reports that Anthropic is now primarily managed by tens of thousands of AI agents, with human employees struggling to keep up. This shift highlights the increasing automation of work and raises questions about future labor dynamics.",
+  "whyItMatters": "It underscores the rapid advancement of AI in the workplace and the potential for significant changes in employment and work structures.",
+  "synthesizedAt": "2026-12-24T10:16:08.457Z",
   "modelUsed": "qwen2.5:7b",
   "primaryArticle": {
     "id": "techcrunch-ai-https://techcrunch.com/?p=3203045",
@@ -12,9 +12,18 @@
     "sourceId": "techcrunch-ai",
     "pubDate": "2026-12-23T18:51:10.000Z",
     "badgeColor": "emerald",
-    "angle": "Industry Impact"
+    "angle": "Critical Debate"
   },
   "supportingStories": [
+    {
+      "id": "the-decoder-https://the-decoder.com/?p=44710",
+      "title": "Mathematicians Boycott Anthropic Researcher Over Controversial Code Submissions",
+      "link": "https://the-decoder.com/mathematicians-call-for-boycott-of-anthropic-researcher-over-millions-spent-on-supposedly-historic-proofs-they-dismiss-as-leanslop/",
+      "sourceName": "The Decoder",
+      "sourceId": "the-decoder",
+      "pubDate": "2026-12-24T09:45:30.000Z",
+      "badgeColor": "slate"
+    },
     {
       "id": "the-decoder-https://the-decoder.com/?p=44696",
       "title": "Anthropic's 'Shadow Company' of AI Agents Highlights Future Work Dynamics",
@@ -23,17 +32,7 @@
       "sourceId": "the-decoder",
       "pubDate": "2026-12-23T20:23:10.000Z",
       "badgeColor": "slate",
-      "angle": "Workforce Transformation"
-    },
-    {
-      "id": "ars-technica-https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/",
-      "title": "UK Judge Urges Better Prompts to Address AI Overproduction Issues",
-      "link": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/",
-      "sourceName": "Ars Technica – AI",
-      "sourceId": "ars-technica",
-      "pubDate": "2026-12-23T18:30:32.000Z",
-      "badgeColor": "orange",
-      "angle": "Ethical Implications"
+      "angle": "Industry Analysis"
     }
   ]
 }
