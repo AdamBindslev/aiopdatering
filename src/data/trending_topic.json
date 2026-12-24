@@ -1,8 +1,8 @@
 {
   "headline": "Anthropic's AI Agents Dominating Operations as Humans Struggle to Keep Pace",
-  "summary": "TechCrunch reports that Anthropic, a leading AI company, has transitioned to an AI agent-driven model, with human employees struggling to keep up. This shift highlights the growing capabilities and autonomy of AI agents in enterprise operations.",
-  "whyItMatters": "It underscores the rapid advancement of AI in workplace automation and raises questions about future labor dynamics and human-AI collaboration.",
-  "synthesizedAt": "2026-12-24T04:02:34.039Z",
+  "summary": "TechCrunch reports that Anthropic has transitioned to an AI-driven workforce, with human employees struggling to keep up. This trend highlights the increasing reliance on AI agents for productivity and raises questions about future work dynamics.",
+  "whyItMatters": "It underscores the rapid advancement of AI in the workplace and the potential for significant changes in employment and productivity models.",
+  "synthesizedAt": "2026-12-24T07:08:51.137Z",
   "modelUsed": "qwen2.5:7b",
   "primaryArticle": {
     "id": "techcrunch-ai-https://techcrunch.com/?p=3203045",
@@ -23,27 +23,17 @@
       "sourceId": "the-decoder",
       "pubDate": "2026-12-23T20:23:10.000Z",
       "badgeColor": "slate",
-      "angle": "Case Study"
+      "angle": "Workforce Transformation"
     },
     {
-      "id": "the-decoder-https://the-decoder.com/?p=44680",
-      "title": "Microsoft's Boxbox Enables AI Coding Agents to Self-Optimize for Enhanced Efficiency",
-      "link": "https://the-decoder.com/coding-agents-can-pause-their-own-work-to-rewrite-the-software-that-runs-them/",
-      "sourceName": "The Decoder",
-      "sourceId": "the-decoder",
-      "pubDate": "2026-12-23T15:06:09.000Z",
-      "badgeColor": "slate",
-      "angle": "AI Self-Optimization"
-    },
-    {
-      "id": "latent-space-urn:latent-space:post:post_ce6a9ef5-b132-4827-81b2-0a6c89ad89ea",
-      "title": "OpenAI Unveils Three New Modes for Enhanced Agentic Coding Interactions",
-      "link": "https://latent.space/p/openai-agentic-modes/",
-      "sourceName": "Latent Space (Swyx & Alessio)",
-      "sourceId": "latent-space",
-      "pubDate": "2026-12-23T15:00:00.000Z",
-      "badgeColor": "pink",
-      "angle": "Agentic Coding Interactions"
+      "id": "ars-technica-https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/",
+      "title": "UK Judge Urges Better Prompts to Address AI Overproduction Issues",
+      "link": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/",
+      "sourceName": "Ars Technica – AI",
+      "sourceId": "ars-technica",
+      "pubDate": "2026-12-23T18:30:32.000Z",
+      "badgeColor": "orange",
+      "angle": "Ethical Implications"
     }
   ]
 }
