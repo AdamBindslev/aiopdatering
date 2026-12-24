@@ -1,8 +1,8 @@
 {
   "headline": "Anthropic's AI Agents Dominating Operations as Humans Struggle to Keep Pace",
-  "summary": "Anthropic has transitioned its workforce to a system where AI agents perform most tasks, with human employees struggling to keep up. This shift highlights the growing capabilities of AI agents and the potential for widespread adoption in various industries.",
-  "whyItMatters": "It underscores the rapid advancement of AI and its potential to transform work dynamics, raising questions about the future of human labor and the need for reskilling.",
-  "synthesizedAt": "2026-12-23T21:52:18.702Z",
+  "summary": "Anthropic's AI agents are now managing most tasks, with human employees struggling to keep up. This shift highlights the growing capabilities of AI in enterprise settings and raises concerns about job displacement and human oversight.",
+  "whyItMatters": "It underscores the rapid advancement of AI in the workplace and the need for businesses to adapt to maintain competitiveness and ensure human value in the workforce.",
+  "synthesizedAt": "2026-12-24T00:56:18.932Z",
   "modelUsed": "qwen2.5:7b",
   "primaryArticle": {
     "id": "techcrunch-ai-https://techcrunch.com/?p=3203045",
@@ -16,6 +16,16 @@
   },
   "supportingStories": [
     {
+      "id": "techcrunch-ai-https://techcrunch.com/?p=3203388",
+      "title": "Sam Altman Advocates for Federal AI Safety Agency Amid Growing Concerns",
+      "link": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+      "sourceName": "TechCrunch – AI",
+      "sourceId": "techcrunch-ai",
+      "pubDate": "2026-12-23T22:19:38.000Z",
+      "badgeColor": "emerald",
+      "angle": "Industry Analysis"
+    },
+    {
       "id": "the-decoder-https://the-decoder.com/?p=44696",
       "title": "Anthropic's 'Shadow Company' of AI Agents Highlights Future Work Dynamics",
       "link": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/",
@@ -23,17 +33,7 @@
       "sourceId": "the-decoder",
       "pubDate": "2026-12-23T20:23:10.000Z",
       "badgeColor": "slate",
-      "angle": "Technical Deep Dive"
-    },
-    {
-      "id": "simon-willison-https://simonwillison.net/2026/Dec/23/boris-cherny/",
-      "title": "Boris Cherny Highlights Claude Code's Rapid Evolution in Autonomous Coding",
-      "link": "https://simonwillison.net/2026/Dec/23/boris-cherny/",
-      "sourceName": "Simon Willison",
-      "sourceId": "simon-willison",
-      "pubDate": "2026-12-23T10:29:47.000Z",
-      "badgeColor": "green",
-      "angle": "Official Release"
+      "angle": "Case Study"
     }
   ]
 }
