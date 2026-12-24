@@ -1,8 +1,8 @@
 {
   "headline": "Anthropic's AI Agents Dominating Operations as Humans Struggle to Keep Pace",
-  "summary": "Anthropic's AI agents are now managing most tasks, with human employees struggling to keep up. This shift highlights the growing capabilities of AI in enterprise settings and raises concerns about job displacement and human oversight.",
-  "whyItMatters": "It underscores the rapid advancement of AI in the workplace and the need for businesses to adapt to maintain competitiveness and ensure human value in the workforce.",
-  "synthesizedAt": "2026-12-24T00:56:18.932Z",
+  "summary": "TechCrunch reports that Anthropic, a leading AI company, has transitioned to an AI agent-driven model, with human employees struggling to keep up. This shift highlights the growing capabilities and autonomy of AI agents in enterprise operations.",
+  "whyItMatters": "It underscores the rapid advancement of AI in workplace automation and raises questions about future labor dynamics and human-AI collaboration.",
+  "synthesizedAt": "2026-12-24T04:02:34.039Z",
   "modelUsed": "qwen2.5:7b",
   "primaryArticle": {
     "id": "techcrunch-ai-https://techcrunch.com/?p=3203045",
@@ -12,19 +12,9 @@
     "sourceId": "techcrunch-ai",
     "pubDate": "2026-12-23T18:51:10.000Z",
     "badgeColor": "emerald",
-    "angle": "Industry Analysis"
+    "angle": "Industry Impact"
   },
   "supportingStories": [
-    {
-      "id": "techcrunch-ai-https://techcrunch.com/?p=3203388",
-      "title": "Sam Altman Advocates for Federal AI Safety Agency Amid Growing Concerns",
-      "link": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
-      "sourceName": "TechCrunch – AI",
-      "sourceId": "techcrunch-ai",
-      "pubDate": "2026-12-23T22:19:38.000Z",
-      "badgeColor": "emerald",
-      "angle": "Industry Analysis"
-    },
     {
       "id": "the-decoder-https://the-decoder.com/?p=44696",
       "title": "Anthropic's 'Shadow Company' of AI Agents Highlights Future Work Dynamics",
@@ -34,6 +24,26 @@
       "pubDate": "2026-12-23T20:23:10.000Z",
       "badgeColor": "slate",
       "angle": "Case Study"
+    },
+    {
+      "id": "the-decoder-https://the-decoder.com/?p=44680",
+      "title": "Microsoft's Boxbox Enables AI Coding Agents to Self-Optimize for Enhanced Efficiency",
+      "link": "https://the-decoder.com/coding-agents-can-pause-their-own-work-to-rewrite-the-software-that-runs-them/",
+      "sourceName": "The Decoder",
+      "sourceId": "the-decoder",
+      "pubDate": "2026-12-23T15:06:09.000Z",
+      "badgeColor": "slate",
+      "angle": "AI Self-Optimization"
+    },
+    {
+      "id": "latent-space-urn:latent-space:post:post_ce6a9ef5-b132-4827-81b2-0a6c89ad89ea",
+      "title": "OpenAI Unveils Three New Modes for Enhanced Agentic Coding Interactions",
+      "link": "https://latent.space/p/openai-agentic-modes/",
+      "sourceName": "Latent Space (Swyx & Alessio)",
+      "sourceId": "latent-space",
+      "pubDate": "2026-12-23T15:00:00.000Z",
+      "badgeColor": "pink",
+      "angle": "Agentic Coding Interactions"
     }
   ]
 }
