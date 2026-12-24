@@ -1,8 +1,8 @@
 {
   "headline": "Anthropic's AI Agents Dominating Operations as Humans Struggle to Keep Pace",
-  "summary": "TechCrunch reports that Anthropic is now primarily managed by tens of thousands of AI agents, with human employees struggling to keep up. This shift highlights the rapid advancement of agentic AI and its potential to transform workplace dynamics.",
-  "whyItMatters": "It underscores the growing capabilities of AI agents and the need for organizations to adapt to this new reality, potentially reshaping labor markets and corporate structures.",
-  "synthesizedAt": "2026-12-24T13:22:14.345Z",
+  "summary": "TechCrunch reports that Anthropic is now primarily managed by tens of thousands of AI agents, with human employees struggling to keep up. This shift highlights the increasing automation of AI operations and raises concerns about the future of human work in the industry.",
+  "whyItMatters": "It underscores the rapid advancement of AI in enterprise management and the potential displacement of human workers, sparking broader debates on AI ethics and workforce development.",
+  "synthesizedAt": "2026-12-24T16:29:29.369Z",
   "modelUsed": "qwen2.5:7b",
   "primaryArticle": {
     "id": "techcrunch-ai-https://techcrunch.com/?p=3203045",
@@ -12,18 +12,37 @@
     "sourceId": "techcrunch-ai",
     "pubDate": "2026-12-23T18:51:10.000Z",
     "badgeColor": "emerald",
-    "angle": "Critical Debate"
+    "angle": "Industry Analysis"
   },
   "supportingStories": [
     {
-      "id": "the-decoder-https://the-decoder.com/?p=44710",
-      "title": "Mathematicians Boycott Anthropic Researcher Over Controversial Code Submissions",
-      "link": "https://the-decoder.com/mathematicians-call-for-boycott-of-anthropic-researcher-over-millions-spent-on-supposedly-historic-proofs-they-dismiss-as-leanslop/",
+      "id": "mit-tech-review-https://www.technologyreview.com/?p=1151655",
+      "title": "AI's Rapid Advancements Leaving Experts and Laypeople Alike in a State of 'Future Shock'",
+      "link": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+      "sourceName": "MIT Technology Review",
+      "sourceId": "mit-tech-review",
+      "pubDate": "2026-12-24T10:00:00.000Z",
+      "badgeColor": "red",
+      "angle": "Expert Commentary"
+    },
+    {
+      "id": "the-decoder-https://the-decoder.com/?p=44696",
+      "title": "Anthropic's 'Shadow Company' of AI Agents Highlights Future Work Dynamics",
+      "link": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/",
       "sourceName": "The Decoder",
       "sourceId": "the-decoder",
-      "pubDate": "2026-12-24T09:45:30.000Z",
+      "pubDate": "2026-12-23T20:23:10.000Z",
       "badgeColor": "slate",
-      "angle": "Industry Analysis"
+      "angle": "Operational Shift"
+    },
+    {
+      "id": "techcrunch-ai-https://techcrunch.com/?p=3203388",
+      "title": "Sam Altman Advocates for Federal AI Safety Agency Amid Growing Concerns",
+      "link": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+      "sourceName": "TechCrunch – AI",
+      "sourceId": "techcrunch-ai",
+      "pubDate": "2026-12-23T22:19:38.000Z",
+      "badgeColor": "emerald"
     }
   ]
 }
