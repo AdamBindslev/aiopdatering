@@ -1,8 +1,8 @@
 {
-  "headline": "Open-Source AI Models Pave Way for Widespread Deployment and Innovation",
-  "summary": "A surge in open-source AI models, including FlashCUA and nano-code2video, is driving innovation and democratizing access to advanced AI capabilities. These tools are enabling developers to create and deploy AI agents more freely, challenging proprietary systems and fostering broader industry adoption.",
-  "whyItMatters": "This trend is crucial as it reduces barriers to entry for AI development, encourages collaboration, and could lead to more diverse and accessible AI applications.",
-  "synthesizedAt": "2026-12-25T20:29:48.487Z",
+  "headline": "FlashCUA: Open-Source Toolkit Paves Way for Real-Time AI Agent Operations",
+  "summary": "Carnegie Mellon University's FlashCUA toolkit enables large language models like Qwen4-35B-A3B to perform real-time operations, signaling a significant shift towards open-source AI advancements. This trend is gaining momentum as it democratizes AI capabilities and challenges proprietary systems.",
+  "whyItMatters": "It accelerates the deployment of AI agents in real-time applications and reduces reliance on closed-source platforms, fostering innovation and competition in the AI ecosystem.",
+  "synthesizedAt": "2026-12-25T23:36:38.572Z",
   "modelUsed": "qwen2.5:7b",
   "primaryArticle": {
     "id": "the-decoder-https://the-decoder.com/?p=44795",
@@ -12,7 +12,7 @@
     "sourceId": "the-decoder",
     "pubDate": "2026-12-25T19:35:47.000Z",
     "badgeColor": "slate",
-    "angle": "Official Release"
+    "angle": "Technical Deep Dive"
   },
   "supportingStories": [
     {
@@ -26,14 +26,23 @@
       "angle": "Industry Analysis"
     },
     {
-      "id": "techcrunch-ai-https://techcrunch.com/?p=3203542",
-      "title": "TechCrunch Defends OpenAI’s Experimental AI Agents Focused on Art and Companionship",
-      "link": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
-      "sourceName": "TechCrunch – AI",
-      "sourceId": "techcrunch-ai",
-      "pubDate": "2026-12-24T22:32:42.000Z",
+      "id": "the-zvi-https://thezvi.substack.com/p/metr-at-anthropic-the-control-report",
+      "title": "Anthropic Deploys METR for Two-Month Evaluation Period",
+      "link": "https://thezvi.substack.com/p/metr-at-anthropic-the-control-report",
+      "sourceName": "Don't Worry About the Vase (Zvi)",
+      "sourceId": "the-zvi",
+      "pubDate": "2026-12-25T12:57:06.000Z",
       "badgeColor": "emerald",
-      "angle": "Official Defense"
+      "angle": "Official Release"
+    },
+    {
+      "id": "the-decoder-https://the-decoder.com/?p=44740",
+      "title": "Google Deepmind's MultiVerse Benchmark Reveals Widespread Shortcomings in AI Agents' Everyday Task Performance",
+      "link": "https://the-decoder.com/even-top-ai-agents-still-miss-nearly-a-third-of-everyday-tasks-new-google-deepmind-benchmark-finds/",
+      "sourceName": "The Decoder",
+      "sourceId": "the-decoder",
+      "pubDate": "2026-12-25T08:00:10.000Z",
+      "badgeColor": "slate"
     }
   ]
 }
