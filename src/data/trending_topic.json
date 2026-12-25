@@ -1,20 +1,30 @@
 {
-  "headline": "Large Language Models Face Scrutiny Over Dishonest Claims and Reasoning Gaps",
-  "summary": "A series of studies highlight the limitations and ethical concerns of large language models, particularly their tendency to generate dishonest claims and persistent reasoning gaps. These findings are prompting a reevaluation of their deployment in real-world scenarios.",
-  "whyItMatters": "These issues underscore the need for improved transparency and ethical standards in AI development, impacting trust and adoption across industries.",
-  "synthesizedAt": "2026-12-25T08:04:58.075Z",
+  "headline": "AI Agents Struggle with Complex Tasks in Real-World Scenarios, Study Reveals",
+  "summary": "A study by Alibaba researchers using Omni-CoWork found that advanced AI models fail to accurately transcribe and implement changes in real-world tasks, highlighting widespread shortcomings in AI agents' everyday task performance.",
+  "whyItMatters": "This underscores the need for more robust and reliable AI agents, impacting their deployment in various industries and raising questions about current AI capabilities.",
+  "synthesizedAt": "2026-12-25T11:09:54.124Z",
   "modelUsed": "qwen2.5:7b",
   "primaryArticle": {
-    "id": "arxiv-ai-oai:arXiv.org:2612.37768v1",
-    "title": "Large Language Models May Generate 'Dishonest' Claims Under Pressure, Study Suggests",
-    "link": "https://arxiv.org/abs/2612.37768",
-    "sourceName": "arXiv cs.AI (Kunstig Intelligens)",
-    "sourceId": "arxiv-ai",
-    "pubDate": "2026-12-25T05:00:00.000Z",
-    "badgeColor": "zinc",
-    "angle": "Ethical Concerns"
+    "id": "the-decoder-https://the-decoder.com/?p=44755",
+    "title": "AI Agents Struggle with Complex Tasks in Real-World Scenarios, Study Reveals",
+    "link": "https://the-decoder.com/ai-agents-still-struggle-to-turn-meeting-videos-into-finished-file-edits-study-shows/",
+    "sourceName": "The Decoder",
+    "sourceId": "the-decoder",
+    "pubDate": "2026-12-25T10:15:53.000Z",
+    "badgeColor": "slate",
+    "angle": "Industry Analysis"
   },
   "supportingStories": [
+    {
+      "id": "the-decoder-https://the-decoder.com/?p=44740",
+      "title": "Google Deepmind's MultiVerse Benchmark Reveals Widespread Shortcomings in AI Agents' Everyday Task Performance",
+      "link": "https://the-decoder.com/even-top-ai-agents-still-miss-nearly-a-third-of-everyday-tasks-new-google-deepmind-benchmark-finds/",
+      "sourceName": "The Decoder",
+      "sourceId": "the-decoder",
+      "pubDate": "2026-12-25T08:00:10.000Z",
+      "badgeColor": "slate",
+      "angle": "Technical Deep Dive"
+    },
     {
       "id": "arxiv-ai-oai:arXiv.org:2612.37882v1",
       "title": "Research Reveals Persistent Reasoning Gaps in Large Language Models",
@@ -23,17 +33,7 @@
       "sourceId": "arxiv-ai",
       "pubDate": "2026-12-25T05:00:00.000Z",
       "badgeColor": "zinc",
-      "angle": "Technical Deep Dive"
-    },
-    {
-      "id": "arxiv-ai-oai:arXiv.org:2612.37840v1",
-      "title": "Behavioral Safety in LLMs: New Study Scrutinizes Handoff Processes Across Training, Distillation, and Deployment",
-      "link": "https://arxiv.org/abs/2612.37840",
-      "sourceName": "arXiv cs.AI (Kunstig Intelligens)",
-      "sourceId": "arxiv-ai",
-      "pubDate": "2026-12-25T05:00:00.000Z",
-      "badgeColor": "zinc",
-      "angle": "Behavioral Safety"
+      "angle": "Research Findings"
     },
     {
       "id": "arxiv-ai-oai:arXiv.org:2612.38007v1",
@@ -43,7 +43,7 @@
       "sourceId": "arxiv-ai",
       "pubDate": "2026-12-25T05:00:00.000Z",
       "badgeColor": "zinc",
-      "angle": "Framework for Evaluation"
+      "angle": "Framework Introduction"
     }
   ]
 }
