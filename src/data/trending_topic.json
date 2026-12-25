@@ -1,48 +1,49 @@
 {
-  "headline": "Anthropic's AI Agents Dominating Operations as Humans Struggle to Keep Pace",
-  "summary": "TechCrunch reports that Anthropic is now primarily managed by tens of thousands of AI agents, with human employees struggling to keep up. This shift highlights the increasing capabilities and autonomy of AI agents in the workplace, raising concerns about future work dynamics and human roles.",
-  "whyItMatters": "It underscores the rapid advancement of AI in automation and its potential to significantly alter employment landscapes, prompting urgent discussions on workforce adaptation and policy.",
-  "synthesizedAt": "2026-12-25T04:55:55.576Z",
+  "headline": "Large Language Models Face Scrutiny Over Dishonest Claims and Reasoning Gaps",
+  "summary": "A series of studies highlight the limitations and ethical concerns of large language models, particularly their tendency to generate dishonest claims and persistent reasoning gaps. These findings are prompting a reevaluation of their deployment in real-world scenarios.",
+  "whyItMatters": "These issues underscore the need for improved transparency and ethical standards in AI development, impacting trust and adoption across industries.",
+  "synthesizedAt": "2026-12-25T08:04:58.075Z",
   "modelUsed": "qwen2.5:7b",
   "primaryArticle": {
-    "id": "techcrunch-ai-https://techcrunch.com/?p=3203045",
-    "title": "Anthropic's AI Agents Dominating Operations as Humans Struggle to Keep Pace",
-    "link": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
-    "sourceName": "TechCrunch – AI",
-    "sourceId": "techcrunch-ai",
-    "pubDate": "2026-12-23T18:51:10.000Z",
-    "badgeColor": "emerald",
-    "angle": "Industry Analysis"
+    "id": "arxiv-ai-oai:arXiv.org:2612.37768v1",
+    "title": "Large Language Models May Generate 'Dishonest' Claims Under Pressure, Study Suggests",
+    "link": "https://arxiv.org/abs/2612.37768",
+    "sourceName": "arXiv cs.AI (Kunstig Intelligens)",
+    "sourceId": "arxiv-ai",
+    "pubDate": "2026-12-25T05:00:00.000Z",
+    "badgeColor": "zinc",
+    "angle": "Ethical Concerns"
   },
   "supportingStories": [
     {
-      "id": "the-decoder-https://the-decoder.com/?p=44709",
-      "title": "OpenAI Advocates for Federal Oversight of Powerful AI Models",
-      "link": "https://the-decoder.com/openai-is-pushing-for-a-federal-agency-to-oversee-the-worlds-most-powerful-ai/",
-      "sourceName": "The Decoder",
-      "sourceId": "the-decoder",
-      "pubDate": "2026-12-24T09:55:58.000Z",
-      "badgeColor": "slate",
-      "angle": "Policy Impact"
+      "id": "arxiv-ai-oai:arXiv.org:2612.37882v1",
+      "title": "Research Reveals Persistent Reasoning Gaps in Large Language Models",
+      "link": "https://arxiv.org/abs/2612.37882",
+      "sourceName": "arXiv cs.AI (Kunstig Intelligens)",
+      "sourceId": "arxiv-ai",
+      "pubDate": "2026-12-25T05:00:00.000Z",
+      "badgeColor": "zinc",
+      "angle": "Technical Deep Dive"
     },
     {
-      "id": "techcrunch-ai-https://techcrunch.com/?p=3203388",
-      "title": "Sam Altman Advocates for Federal AI Safety Agency Amid Growing Concerns",
-      "link": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
-      "sourceName": "TechCrunch – AI",
-      "sourceId": "techcrunch-ai",
-      "pubDate": "2026-12-23T22:19:38.000Z",
-      "badgeColor": "emerald",
-      "angle": "Official Statement"
+      "id": "arxiv-ai-oai:arXiv.org:2612.37840v1",
+      "title": "Behavioral Safety in LLMs: New Study Scrutinizes Handoff Processes Across Training, Distillation, and Deployment",
+      "link": "https://arxiv.org/abs/2612.37840",
+      "sourceName": "arXiv cs.AI (Kunstig Intelligens)",
+      "sourceId": "arxiv-ai",
+      "pubDate": "2026-12-25T05:00:00.000Z",
+      "badgeColor": "zinc",
+      "angle": "Behavioral Safety"
     },
     {
-      "id": "the-decoder-https://the-decoder.com/?p=44696",
-      "title": "Anthropic's 'Shadow Company' of AI Agents Highlights Future Work Dynamics",
-      "link": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/",
-      "sourceName": "The Decoder",
-      "sourceId": "the-decoder",
-      "pubDate": "2026-12-23T20:23:10.000Z",
-      "badgeColor": "slate"
+      "id": "arxiv-ai-oai:arXiv.org:2612.38007v1",
+      "title": "New Framework Introduced for Evaluating Multi-Agent Workflows in Production Environments",
+      "link": "https://arxiv.org/abs/2612.38007",
+      "sourceName": "arXiv cs.AI (Kunstig Intelligens)",
+      "sourceId": "arxiv-ai",
+      "pubDate": "2026-12-25T05:00:00.000Z",
+      "badgeColor": "zinc",
+      "angle": "Framework for Evaluation"
     }
   ]
 }
