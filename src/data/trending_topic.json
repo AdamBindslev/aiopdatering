@@ -1,49 +1,39 @@
 {
-  "headline": "AI Agents Struggle with Complex Tasks in Real-World Scenarios, Study Reveals",
-  "summary": "A study by Alibaba researchers using Omni-CoWork found that advanced AI models fail to accurately transcribe and implement changes in real-world tasks, highlighting widespread shortcomings in AI agents' everyday task performance.",
-  "whyItMatters": "This underscores the need for more robust and reliable AI agents, impacting their deployment in various industries and raising questions about current AI capabilities.",
-  "synthesizedAt": "2026-12-25T11:09:54.124Z",
+  "headline": "New AI Models Challenge Traditional Reasoning Benchmarks",
+  "summary": "Recent advancements in AI models, such as DeepSeek and GPT-6.3 Astra, are pushing the boundaries of reasoning capabilities, challenging traditional benchmarks and sparking an arms race in advanced reasoning tasks.",
+  "whyItMatters": "These developments are crucial for advancing AI's practical applications and could lead to more versatile and capable AI agents in various industries.",
+  "synthesizedAt": "2026-12-25T14:16:16.984Z",
   "modelUsed": "qwen2.5:7b",
   "primaryArticle": {
-    "id": "the-decoder-https://the-decoder.com/?p=44755",
-    "title": "AI Agents Struggle with Complex Tasks in Real-World Scenarios, Study Reveals",
-    "link": "https://the-decoder.com/ai-agents-still-struggle-to-turn-meeting-videos-into-finished-file-edits-study-shows/",
-    "sourceName": "The Decoder",
-    "sourceId": "the-decoder",
-    "pubDate": "2026-12-25T10:15:53.000Z",
-    "badgeColor": "slate",
-    "angle": "Industry Analysis"
+    "id": "two-minute-papers-yt:video:0m_ksWy_J9c",
+    "title": "DeepSeek Unveils Revolutionary AI Model for Advanced Reasoning Tasks",
+    "link": "https://www.youtube.com/shorts/0m_ksWy_J9c",
+    "sourceName": "Two Minute Papers",
+    "sourceId": "two-minute-papers",
+    "pubDate": "2026-12-24T19:59:42.000Z",
+    "badgeColor": "amber",
+    "angle": "Official Release"
   },
   "supportingStories": [
     {
-      "id": "the-decoder-https://the-decoder.com/?p=44740",
-      "title": "Google Deepmind's MultiVerse Benchmark Reveals Widespread Shortcomings in AI Agents' Everyday Task Performance",
-      "link": "https://the-decoder.com/even-top-ai-agents-still-miss-nearly-a-third-of-everyday-tasks-new-google-deepmind-benchmark-finds/",
-      "sourceName": "The Decoder",
-      "sourceId": "the-decoder",
-      "pubDate": "2026-12-25T08:00:10.000Z",
-      "badgeColor": "slate",
+      "id": "openai-channel-yt:video:0R96QvzoPfI",
+      "title": "OpenAI Unveils GPT-6.3 Astra: Enhancing Productivity Across Platforms",
+      "link": "https://www.youtube.com/watch?v=0R96QvzoPfI",
+      "sourceName": "OpenAI (YouTube)",
+      "sourceId": "openai-channel",
+      "pubDate": "2026-12-24T17:00:02.000Z",
+      "badgeColor": "emerald",
       "angle": "Technical Deep Dive"
     },
     {
-      "id": "arxiv-ai-oai:arXiv.org:2612.37882v1",
-      "title": "Research Reveals Persistent Reasoning Gaps in Large Language Models",
-      "link": "https://arxiv.org/abs/2612.37882",
-      "sourceName": "arXiv cs.AI (Kunstig Intelligens)",
-      "sourceId": "arxiv-ai",
-      "pubDate": "2026-12-25T05:00:00.000Z",
-      "badgeColor": "zinc",
-      "angle": "Research Findings"
-    },
-    {
-      "id": "arxiv-ai-oai:arXiv.org:2612.38007v1",
-      "title": "New Framework Introduced for Evaluating Multi-Agent Workflows in Production Environments",
-      "link": "https://arxiv.org/abs/2612.38007",
-      "sourceName": "arXiv cs.AI (Kunstig Intelligens)",
-      "sourceId": "arxiv-ai",
-      "pubDate": "2026-12-25T05:00:00.000Z",
-      "badgeColor": "zinc",
-      "angle": "Framework Introduction"
+      "id": "two-minute-papers-yt:video:sv32lXG0BRQ",
+      "title": "OpenAI's AI Solves Million Dollar Math Problem, Demonstrating Advanced Mathematical Reasoning",
+      "link": "https://www.youtube.com/shorts/sv32lXG0BRQ",
+      "sourceName": "Two Minute Papers",
+      "sourceId": "two-minute-papers",
+      "pubDate": "2026-12-24T16:44:59.000Z",
+      "badgeColor": "amber",
+      "angle": "Hands-on Benchmark"
     }
   ]
 }
