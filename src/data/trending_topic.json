@@ -1,30 +1,20 @@
 {
-  "headline": "Open-Source AI Models Gain Ground in Reasoning and Productivity",
-  "summary": "A surge in open-source AI models, such as Anthropic's METR and Alibaba's Qwen, is demonstrating advanced reasoning capabilities and productivity improvements, challenging proprietary models and expanding AI access.",
-  "whyItMatters": "This trend democratizes advanced AI capabilities, reducing costs and increasing developer autonomy, which could significantly impact the AI industry's landscape.",
-  "synthesizedAt": "2026-12-26T18:19:32.636Z",
+  "headline": "Open-Source Models Challenge Proprietary AI Leadership",
+  "summary": "A surge in open-source AI models, such as Anthropic's Model 7 and Alibaba's HappyShrimp 2.0, is pushing the boundaries of reasoning and voice synthesis, challenging the dominance of proprietary systems like Deepseek and GPT-6.1 Sol. This shift is fostering broader access and innovation.",
+  "whyItMatters": "It democratizes advanced AI capabilities, reducing costs and increasing competition in the AI market, which could lead to faster innovation and more diverse applications.",
+  "synthesizedAt": "2026-12-26T21:26:45.564Z",
   "modelUsed": "qwen2.5:7b",
   "primaryArticle": {
-    "id": "the-zvi-https://thezvi.substack.com/p/metr-at-anthropic-the-misalignment",
-    "title": "Anthropic Deploys METR for Two-Month Misalignment Evaluation",
-    "link": "https://thezvi.substack.com/p/metr-at-anthropic-the-misalignment",
-    "sourceName": "Don't Worry About the Vase (Zvi)",
-    "sourceId": "the-zvi",
-    "pubDate": "2026-12-26T17:48:47.000Z",
-    "badgeColor": "emerald",
+    "id": "the-decoder-https://the-decoder.com/?p=44846",
+    "title": "Anthropic's Unreleased Model 7 Solves Complex Problems Without Revealing Its Reasoning",
+    "link": "https://the-decoder.com/anthropics-internal-model-7-can-solve-complex-problems-without-showing-its-work/",
+    "sourceName": "The Decoder",
+    "sourceId": "the-decoder",
+    "pubDate": "2026-12-26T19:10:36.000Z",
+    "badgeColor": "slate",
     "angle": "Official Release"
   },
   "supportingStories": [
-    {
-      "id": "the-decoder-https://the-decoder.com/?p=44608",
-      "title": "Researchers Reduce Alibaba's Qwen Model by 97% Neurons, Preserving Core Reasoning Capabilities",
-      "link": "https://the-decoder.com/researchers-strip-97-of-neurons-from-alibabas-qwen-model-and-find-its-reasoning-core-still-intact/",
-      "sourceName": "The Decoder",
-      "sourceId": "the-decoder",
-      "pubDate": "2026-12-26T08:00:06.000Z",
-      "badgeColor": "slate",
-      "angle": "Technical Deep Dive"
-    },
     {
       "id": "the-decoder-https://the-decoder.com/?p=44825",
       "title": "Tencent Introduces Hy4.1 Flash, Competing with Deepseek for Cost-Effective Office Work",
@@ -32,6 +22,16 @@
       "sourceName": "The Decoder",
       "sourceId": "the-decoder",
       "pubDate": "2026-12-26T09:48:43.000Z",
+      "badgeColor": "slate",
+      "angle": "Technical Deep Dive"
+    },
+    {
+      "id": "the-decoder-https://the-decoder.com/?p=44608",
+      "title": "Researchers Reduce Alibaba's Qwen Model by 97% Neurons, Preserving Core Reasoning Capabilities",
+      "link": "https://the-decoder.com/researchers-strip-97-of-neurons-from-alibabas-qwen-model-and-find-its-reasoning-core-still-intact/",
+      "sourceName": "The Decoder",
+      "sourceId": "the-decoder",
+      "pubDate": "2026-12-26T08:00:06.000Z",
       "badgeColor": "slate",
       "angle": "Industry Analysis"
     }
