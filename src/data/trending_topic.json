@@ -1,27 +1,27 @@
 {
-  "headline": "Open-Source AI Models Challenge Proprietary Systems, Boosting Local Deployment",
-  "summary": "Researchers have evaluated several open-source AI models, including Claude Sonnet 5.5 and GPT-6.1 Sol, in a challenge to clone popular open-source applications, demonstrating that open-source models can rival proprietary systems. This trend is accelerating local AI agent deployment and reducing dependence on closed platforms.",
-  "whyItMatters": "It broadens access to advanced AI capabilities and reduces costs, fostering innovation and competition in the AI industry.",
-  "synthesizedAt": "2026-12-26T09:01:44.106Z",
+  "headline": "AI-Generated Fake Citations Plague Scientific Literature",
+  "summary": "A study published in Nature revealed that AI-generated fake citations have infiltrated scientific papers, evading peer review and potentially distorting research integrity. This issue is gaining significant attention as it challenges the reliability of academic publishing.",
+  "whyItMatters": "This trend underscores the need for robust verification mechanisms and highlights the broader implications of AI's impact on academic integrity and research credibility.",
+  "synthesizedAt": "2026-12-26T12:07:05.546Z",
   "modelUsed": "qwen2.5:7b",
   "primaryArticle": {
-    "id": "the-decoder-https://the-decoder.com/?p=44803",
-    "title": "AI Models Tested for Open-Source Software Cloning Without Source Code",
-    "link": "https://the-decoder.com/researchers-test-ai-agents-on-cloning-popular-open-source-software-without-source-code/",
+    "id": "the-decoder-https://the-decoder.com/?p=44765",
+    "title": "AI-Generated Fake Citations Plague Scientific Literature, Evading Peer Review",
+    "link": "https://the-decoder.com/ai-generated-more-than-100000-fake-citations-in-scientific-papers-last-year-and-peer-review-missed-nearly-half/",
     "sourceName": "The Decoder",
     "sourceId": "the-decoder",
-    "pubDate": "2026-12-26T08:12:33.000Z",
+    "pubDate": "2026-12-26T11:32:50.000Z",
     "badgeColor": "slate",
-    "angle": "Industry Analysis"
+    "angle": "Critical Debate"
   },
   "supportingStories": [
     {
-      "id": "the-decoder-https://the-decoder.com/?p=44608",
-      "title": "Researchers Reduce Alibaba's Qwen Model by 97% Neurons, Preserving Core Reasoning Capabilities",
-      "link": "https://the-decoder.com/researchers-strip-97-of-neurons-from-alibabas-qwen-model-and-find-its-reasoning-core-still-intact/",
+      "id": "the-decoder-https://the-decoder.com/?p=44803",
+      "title": "AI Models Tested for Open-Source Software Cloning Without Source Code",
+      "link": "https://the-decoder.com/researchers-test-ai-agents-on-cloning-popular-open-source-software-without-source-code/",
       "sourceName": "The Decoder",
       "sourceId": "the-decoder",
-      "pubDate": "2026-12-26T08:00:06.000Z",
+      "pubDate": "2026-12-26T08:12:33.000Z",
       "badgeColor": "slate",
       "angle": "Technical Deep Dive"
     },
@@ -33,7 +33,7 @@
       "sourceId": "arxiv-cl",
       "pubDate": "2026-12-26T05:00:00.000Z",
       "badgeColor": "zinc",
-      "angle": "Policy Impact"
+      "angle": "Industry Analysis"
     }
   ]
 }
