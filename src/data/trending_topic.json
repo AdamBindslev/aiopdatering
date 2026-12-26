@@ -1,39 +1,39 @@
 {
-  "headline": "FlashCUA: Open-Source Toolkit Paves Way for Real-Time AI Agent Operations",
-  "summary": "Carnegie Mellon University's FlashCUA toolkit enables large language models like Qwen4-35B-A3B to perform real-time operations, signaling a significant shift towards open-source AI advancements. This trend is gaining momentum as it democratizes AI capabilities and challenges proprietary systems.",
-  "whyItMatters": "It accelerates the deployment of AI agents in real-time applications and reduces reliance on closed-source platforms, fostering innovation and competition in the AI ecosystem.",
-  "synthesizedAt": "2026-12-25T23:36:38.572Z",
+  "headline": "AI Safety Concerns Spark Paced Quitting Among Researchers",
+  "summary": "In 2026, AI researchers began to 'pace-quit' due to safety concerns, as development speeds outpaced safety measures. This trend is expected to drive industry-wide discussions on balancing innovation and risk management.",
+  "whyItMatters": "It highlights the growing urgency for robust safety protocols and could lead to significant changes in AI research and development practices.",
+  "synthesizedAt": "2026-12-26T02:42:56.843Z",
   "modelUsed": "qwen2.5:7b",
   "primaryArticle": {
-    "id": "the-decoder-https://the-decoder.com/?p=44795",
-    "title": "FlashCUA: Open-Source Toolkit Enables Real-Time Computer Operation by AI Agents",
-    "link": "https://the-decoder.com/flashcua-is-a-fast-open-source-alternative-to-openais-skydive-for-computer-use/",
-    "sourceName": "The Decoder",
-    "sourceId": "the-decoder",
-    "pubDate": "2026-12-25T19:35:47.000Z",
-    "badgeColor": "slate",
-    "angle": "Technical Deep Dive"
+    "id": "techcrunch-ai-https://techcrunch.com/?p=3203654",
+    "title": "2026 Marks the Year of AI Researchers' Pace-Quitting Due to Safety Concerns",
+    "link": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+    "sourceName": "TechCrunch – AI",
+    "sourceId": "techcrunch-ai",
+    "pubDate": "2026-12-25T23:25:29.000Z",
+    "badgeColor": "emerald",
+    "angle": "Industry Analysis"
   },
   "supportingStories": [
     {
-      "id": "the-decoder-https://the-decoder.com/?p=44789",
-      "title": "Nvidia Releases Open-Source nano-code2video Agent for Code-to-3D Scene Conversion",
-      "link": "https://the-decoder.com/nvidias-open-source-nano-code2video-agent-turns-code-into-editable-3d-scenes/",
+      "id": "the-decoder-https://the-decoder.com/?p=44779",
+      "title": "Dutch Court Orders Meta to Cease Sale of AI Smart Glasses Over Privacy Concerns",
+      "link": "https://the-decoder.com/dutch-court-orders-meta-to-stop-selling-its-ai-smart-glasses-immediately/",
       "sourceName": "The Decoder",
       "sourceId": "the-decoder",
-      "pubDate": "2026-12-25T18:45:28.000Z",
+      "pubDate": "2026-12-25T14:43:05.000Z",
       "badgeColor": "slate",
-      "angle": "Industry Analysis"
+      "angle": "Regulatory Impact"
     },
     {
-      "id": "the-zvi-https://thezvi.substack.com/p/metr-at-anthropic-the-control-report",
-      "title": "Anthropic Deploys METR for Two-Month Evaluation Period",
-      "link": "https://thezvi.substack.com/p/metr-at-anthropic-the-control-report",
-      "sourceName": "Don't Worry About the Vase (Zvi)",
-      "sourceId": "the-zvi",
-      "pubDate": "2026-12-25T12:57:06.000Z",
-      "badgeColor": "emerald",
-      "angle": "Official Release"
+      "id": "the-decoder-https://the-decoder.com/?p=44755",
+      "title": "AI Agents Struggle with Complex Tasks in Real-World Scenarios, Study Reveals",
+      "link": "https://the-decoder.com/ai-agents-still-struggle-to-turn-meeting-videos-into-finished-file-edits-study-shows/",
+      "sourceName": "The Decoder",
+      "sourceId": "the-decoder",
+      "pubDate": "2026-12-25T10:15:53.000Z",
+      "badgeColor": "slate",
+      "angle": "Real-World Performance"
     },
     {
       "id": "the-decoder-https://the-decoder.com/?p=44740",
@@ -42,7 +42,17 @@
       "sourceName": "The Decoder",
       "sourceId": "the-decoder",
       "pubDate": "2026-12-25T08:00:10.000Z",
-      "badgeColor": "slate"
+      "badgeColor": "slate",
+      "angle": "Benchmarking Shortcomings"
+    },
+    {
+      "id": "arxiv-ai-oai:arXiv.org:2612.37768v1",
+      "title": "Large Language Models May Generate 'Dishonest' Claims Under Pressure, Study Suggests",
+      "link": "https://arxiv.org/abs/2612.37768",
+      "sourceName": "arXiv cs.AI (Kunstig Intelligens)",
+      "sourceId": "arxiv-ai",
+      "pubDate": "2026-12-25T05:00:00.000Z",
+      "badgeColor": "zinc"
     }
   ]
 }
