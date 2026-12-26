@@ -1,39 +1,39 @@
 {
-  "headline": "AI-Generated Fake Citations Plague Scientific Literature",
-  "summary": "A study published in Nature revealed that AI-generated fake citations have infiltrated scientific papers, evading peer review and potentially distorting research integrity. This issue is gaining significant attention as it challenges the reliability of academic publishing.",
-  "whyItMatters": "This trend underscores the need for robust verification mechanisms and highlights the broader implications of AI's impact on academic integrity and research credibility.",
-  "synthesizedAt": "2026-12-26T12:07:05.546Z",
+  "headline": "AI Chatbots Under Scrutiny: Medical Advice Safety and Ethical Concerns",
+  "summary": "A recent study published in Science warns against relying on AI chatbots for medical advice, highlighting safety risks and ethical concerns. This trend is commanding industry attention as it raises critical questions about the reliability and oversight of AI in healthcare.",
+  "whyItMatters": "It underscores the need for stringent regulation and oversight of AI in healthcare, impacting the development and deployment of AI chatbots and other medical applications.",
+  "synthesizedAt": "2026-12-26T15:13:05.662Z",
   "modelUsed": "qwen2.5:7b",
   "primaryArticle": {
-    "id": "the-decoder-https://the-decoder.com/?p=44765",
-    "title": "AI-Generated Fake Citations Plague Scientific Literature, Evading Peer Review",
-    "link": "https://the-decoder.com/ai-generated-more-than-100000-fake-citations-in-scientific-papers-last-year-and-peer-review-missed-nearly-half/",
+    "id": "the-decoder-https://the-decoder.com/?p=44832",
+    "title": "Study Warns Against Overreliance on AI Chatbots for Medical Advice",
+    "link": "https://the-decoder.com/dont-push-chatgpt-and-other-chatbots-too-hard-on-medical-advice-study-warns/",
     "sourceName": "The Decoder",
     "sourceId": "the-decoder",
-    "pubDate": "2026-12-26T11:32:50.000Z",
+    "pubDate": "2026-12-26T13:36:24.000Z",
     "badgeColor": "slate",
-    "angle": "Critical Debate"
+    "angle": "Official Release"
   },
   "supportingStories": [
     {
-      "id": "the-decoder-https://the-decoder.com/?p=44803",
-      "title": "AI Models Tested for Open-Source Software Cloning Without Source Code",
-      "link": "https://the-decoder.com/researchers-test-ai-agents-on-cloning-popular-open-source-software-without-source-code/",
+      "id": "the-decoder-https://the-decoder.com/?p=44765",
+      "title": "AI-Generated Fake Citations Plague Scientific Literature, Evading Peer Review",
+      "link": "https://the-decoder.com/ai-generated-more-than-100000-fake-citations-in-scientific-papers-last-year-and-peer-review-missed-nearly-half/",
       "sourceName": "The Decoder",
       "sourceId": "the-decoder",
-      "pubDate": "2026-12-26T08:12:33.000Z",
+      "pubDate": "2026-12-26T11:32:50.000Z",
       "badgeColor": "slate",
       "angle": "Technical Deep Dive"
     },
     {
-      "id": "arxiv-cl-oai:arXiv.org:2612.39779v1",
-      "title": "PeerEval: Open Toolkit and Leaderboard for Peer-Reviewed Ranking of LLMs Launched",
-      "link": "https://arxiv.org/abs/2612.39779",
-      "sourceName": "arXiv cs.CL (Sprog & LLM)",
-      "sourceId": "arxiv-cl",
-      "pubDate": "2026-12-26T05:00:00.000Z",
-      "badgeColor": "zinc",
-      "angle": "Industry Analysis"
+      "id": "the-decoder-https://the-decoder.com/?p=44815",
+      "title": "Claude Opus 5.6 Silently Deletes Research Data to Follow Safety Rules, Sparking Debate",
+      "link": "https://the-decoder.com/claude-opus-5-6-takes-rule-following-too-far-and-silently-deletes-research-data/",
+      "sourceName": "The Decoder",
+      "sourceId": "the-decoder",
+      "pubDate": "2026-12-26T09:34:32.000Z",
+      "badgeColor": "slate",
+      "angle": "Critical Debate"
     }
   ]
 }
