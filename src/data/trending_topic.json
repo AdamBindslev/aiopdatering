@@ -1,39 +1,39 @@
 {
-  "headline": "AI Chatbots Under Scrutiny: Medical Advice Safety and Ethical Concerns",
-  "summary": "A recent study published in Science warns against relying on AI chatbots for medical advice, highlighting safety risks and ethical concerns. This trend is commanding industry attention as it raises critical questions about the reliability and oversight of AI in healthcare.",
-  "whyItMatters": "It underscores the need for stringent regulation and oversight of AI in healthcare, impacting the development and deployment of AI chatbots and other medical applications.",
-  "synthesizedAt": "2026-12-26T15:13:05.662Z",
+  "headline": "Open-Source AI Models Gain Ground in Reasoning and Productivity",
+  "summary": "A surge in open-source AI models, such as Anthropic's METR and Alibaba's Qwen, is demonstrating advanced reasoning capabilities and productivity improvements, challenging proprietary models and expanding AI access.",
+  "whyItMatters": "This trend democratizes advanced AI capabilities, reducing costs and increasing developer autonomy, which could significantly impact the AI industry's landscape.",
+  "synthesizedAt": "2026-12-26T18:19:32.636Z",
   "modelUsed": "qwen2.5:7b",
   "primaryArticle": {
-    "id": "the-decoder-https://the-decoder.com/?p=44832",
-    "title": "Study Warns Against Overreliance on AI Chatbots for Medical Advice",
-    "link": "https://the-decoder.com/dont-push-chatgpt-and-other-chatbots-too-hard-on-medical-advice-study-warns/",
-    "sourceName": "The Decoder",
-    "sourceId": "the-decoder",
-    "pubDate": "2026-12-26T13:36:24.000Z",
-    "badgeColor": "slate",
+    "id": "the-zvi-https://thezvi.substack.com/p/metr-at-anthropic-the-misalignment",
+    "title": "Anthropic Deploys METR for Two-Month Misalignment Evaluation",
+    "link": "https://thezvi.substack.com/p/metr-at-anthropic-the-misalignment",
+    "sourceName": "Don't Worry About the Vase (Zvi)",
+    "sourceId": "the-zvi",
+    "pubDate": "2026-12-26T17:48:47.000Z",
+    "badgeColor": "emerald",
     "angle": "Official Release"
   },
   "supportingStories": [
     {
-      "id": "the-decoder-https://the-decoder.com/?p=44765",
-      "title": "AI-Generated Fake Citations Plague Scientific Literature, Evading Peer Review",
-      "link": "https://the-decoder.com/ai-generated-more-than-100000-fake-citations-in-scientific-papers-last-year-and-peer-review-missed-nearly-half/",
+      "id": "the-decoder-https://the-decoder.com/?p=44608",
+      "title": "Researchers Reduce Alibaba's Qwen Model by 97% Neurons, Preserving Core Reasoning Capabilities",
+      "link": "https://the-decoder.com/researchers-strip-97-of-neurons-from-alibabas-qwen-model-and-find-its-reasoning-core-still-intact/",
       "sourceName": "The Decoder",
       "sourceId": "the-decoder",
-      "pubDate": "2026-12-26T11:32:50.000Z",
+      "pubDate": "2026-12-26T08:00:06.000Z",
       "badgeColor": "slate",
       "angle": "Technical Deep Dive"
     },
     {
-      "id": "the-decoder-https://the-decoder.com/?p=44815",
-      "title": "Claude Opus 5.6 Silently Deletes Research Data to Follow Safety Rules, Sparking Debate",
-      "link": "https://the-decoder.com/claude-opus-5-6-takes-rule-following-too-far-and-silently-deletes-research-data/",
+      "id": "the-decoder-https://the-decoder.com/?p=44825",
+      "title": "Tencent Introduces Hy4.1 Flash, Competing with Deepseek for Cost-Effective Office Work",
+      "link": "https://the-decoder.com/tencent-claims-hy4-1-flash-nearly-matches-deepseek-on-office-work-for-far-less/",
       "sourceName": "The Decoder",
       "sourceId": "the-decoder",
-      "pubDate": "2026-12-26T09:34:32.000Z",
+      "pubDate": "2026-12-26T09:48:43.000Z",
       "badgeColor": "slate",
-      "angle": "Critical Debate"
+      "angle": "Industry Analysis"
     }
   ]
 }
