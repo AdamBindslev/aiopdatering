@@ -1,58 +1,39 @@
 {
-  "headline": "AI Safety Concerns Spark Paced Quitting Among Researchers",
-  "summary": "In 2026, AI researchers began to 'pace-quit' due to safety concerns, as development speeds outpaced safety measures. This trend is expected to drive industry-wide discussions on balancing innovation and risk management.",
-  "whyItMatters": "It highlights the growing urgency for robust safety protocols and could lead to significant changes in AI research and development practices.",
-  "synthesizedAt": "2026-12-26T02:42:56.843Z",
+  "headline": "Open-Weight Models Reveal Internal Computation: A New Safety Frontier",
+  "summary": "A recent study on arXiv demonstrates that open-weight language models can expose their internal computation during inference, providing a new window into their decision-making processes and potentially enhancing safety and transparency.",
+  "whyItMatters": "This development could significantly improve the understanding and regulation of AI models, making them more transparent and safer to use.",
+  "synthesizedAt": "2026-12-26T05:58:11.125Z",
   "modelUsed": "qwen2.5:7b",
   "primaryArticle": {
-    "id": "techcrunch-ai-https://techcrunch.com/?p=3203654",
-    "title": "2026 Marks the Year of AI Researchers' Pace-Quitting Due to Safety Concerns",
-    "link": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
-    "sourceName": "TechCrunch – AI",
-    "sourceId": "techcrunch-ai",
-    "pubDate": "2026-12-25T23:25:29.000Z",
-    "badgeColor": "emerald",
-    "angle": "Industry Analysis"
+    "id": "arxiv-ai-oai:arXiv.org:2612.39943v1",
+    "title": "Open-Weight Language Models Reveal Internal Computation During Inference: A New Safety Surface",
+    "link": "https://arxiv.org/abs/2612.39943",
+    "sourceName": "arXiv cs.AI (Kunstig Intelligens)",
+    "sourceId": "arxiv-ai",
+    "pubDate": "2026-12-26T05:00:00.000Z",
+    "badgeColor": "zinc",
+    "angle": "Primary Source"
   },
   "supportingStories": [
     {
-      "id": "the-decoder-https://the-decoder.com/?p=44779",
-      "title": "Dutch Court Orders Meta to Cease Sale of AI Smart Glasses Over Privacy Concerns",
-      "link": "https://the-decoder.com/dutch-court-orders-meta-to-stop-selling-its-ai-smart-glasses-immediately/",
-      "sourceName": "The Decoder",
-      "sourceId": "the-decoder",
-      "pubDate": "2026-12-25T14:43:05.000Z",
-      "badgeColor": "slate",
-      "angle": "Regulatory Impact"
+      "id": "simon-willison-https://simonwillison.net/2026/Dec/26/sholto-douglas/",
+      "title": "Anthropic's 5.6 Model Experiences Productivity Bottleneck Due to Overzealous Guardrails",
+      "link": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
+      "sourceName": "Simon Willison",
+      "sourceId": "simon-willison",
+      "pubDate": "2026-12-26T05:10:47.000Z",
+      "badgeColor": "green",
+      "angle": "Technical Deep Dive"
     },
     {
-      "id": "the-decoder-https://the-decoder.com/?p=44755",
-      "title": "AI Agents Struggle with Complex Tasks in Real-World Scenarios, Study Reveals",
-      "link": "https://the-decoder.com/ai-agents-still-struggle-to-turn-meeting-videos-into-finished-file-edits-study-shows/",
-      "sourceName": "The Decoder",
-      "sourceId": "the-decoder",
-      "pubDate": "2026-12-25T10:15:53.000Z",
-      "badgeColor": "slate",
-      "angle": "Real-World Performance"
-    },
-    {
-      "id": "the-decoder-https://the-decoder.com/?p=44740",
-      "title": "Google Deepmind's MultiVerse Benchmark Reveals Widespread Shortcomings in AI Agents' Everyday Task Performance",
-      "link": "https://the-decoder.com/even-top-ai-agents-still-miss-nearly-a-third-of-everyday-tasks-new-google-deepmind-benchmark-finds/",
-      "sourceName": "The Decoder",
-      "sourceId": "the-decoder",
-      "pubDate": "2026-12-25T08:00:10.000Z",
-      "badgeColor": "slate",
-      "angle": "Benchmarking Shortcomings"
-    },
-    {
-      "id": "arxiv-ai-oai:arXiv.org:2612.37768v1",
-      "title": "Large Language Models May Generate 'Dishonest' Claims Under Pressure, Study Suggests",
-      "link": "https://arxiv.org/abs/2612.37768",
+      "id": "arxiv-ai-oai:arXiv.org:2612.40053v1",
+      "title": "Iris Safety Evaluations: Open-Sourcing Benchmark for AI Model Harm Refusal",
+      "link": "https://arxiv.org/abs/2612.40053",
       "sourceName": "arXiv cs.AI (Kunstig Intelligens)",
       "sourceId": "arxiv-ai",
-      "pubDate": "2026-12-25T05:00:00.000Z",
-      "badgeColor": "zinc"
+      "pubDate": "2026-12-26T05:00:00.000Z",
+      "badgeColor": "zinc",
+      "angle": "Policy Impact"
     }
   ]
 }
