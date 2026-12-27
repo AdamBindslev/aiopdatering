@@ -1,49 +1,48 @@
 {
-  "headline": "OpenAI's AI Solves Stronger Version of Millennium Prize Problem, Revealing New Theories",
-  "summary": "OpenAI's AI has solved the stronger version of the Birch and Swinnerton-Dyer conjecture, a Millennium Prize Problem, highlighting the potential of AI in mathematical research and its impact on the broader scientific community.",
-  "whyItMatters": "This breakthrough underscores AI's capability to solve complex mathematical problems, potentially leading to new theories and methodologies in mathematics and other scientific fields.",
-  "synthesizedAt": "2026-12-27T13:02:01.079Z",
+  "headline": "AI Models Struggle to Match Human Wit in Humor: GPT-6.2 Astra Falls Short",
+  "summary": "A study by Mercor found that AI model GPT-6.2 Astra underperformed in a New Yorker cartoon caption contest, highlighting the limitations of current AI in understanding and generating humor, a complex human trait.",
+  "whyItMatters": "This trend underscores the ongoing challenges AI faces in mimicking human cognitive abilities, particularly in nuanced areas like humor, which could impact the development and application of AI in creative and social contexts.",
+  "synthesizedAt": "2026-12-27T16:07:30.759Z",
   "modelUsed": "qwen2.5:7b",
   "primaryArticle": {
-    "id": "the-decoder-https://the-decoder.com/?p=44867",
-    "title": "OpenAI's AI Solves Stronger Version of Millennium Prize Problem, Revealing New Theories",
-    "link": "https://the-decoder.com/openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-problem/",
+    "id": "the-decoder-https://the-decoder.com/?p=44880",
+    "title": "AI Models Struggle to Match Human Wit in Humor: GPT-6.2 Astra Falls Short in Cartoon Caption Contest",
+    "link": "https://the-decoder.com/ai-models-think-gpt-6-2-astra-is-hilarious-humans-dont/",
     "sourceName": "The Decoder",
     "sourceId": "the-decoder",
-    "pubDate": "2026-12-27T10:45:24.000Z",
+    "pubDate": "2026-12-27T15:09:44.000Z",
     "badgeColor": "slate",
-    "angle": "Official Release"
+    "angle": "Technical Deep Dive"
   },
   "supportingStories": [
     {
-      "id": "simon-willison-https://simonwillison.net/2026/Dec/27/git-repos-static/",
-      "title": "Developer Alex Chan Migrates Public Projects to Self-Hosted Static Sites Using Git's Dumb Protocol",
-      "link": "https://simonwillison.net/2026/Dec/27/git-repos-static/",
-      "sourceName": "Simon Willison",
-      "sourceId": "simon-willison",
-      "pubDate": "2026-12-27T12:25:25.000Z",
-      "badgeColor": "green",
-      "angle": "Industry Analysis"
+      "id": "the-decoder-https://the-decoder.com/?p=44872",
+      "title": "Poisonless Poisoning Enables Subtle Backdoor Insertion in AI Models",
+      "link": "https://the-decoder.com/poisonless-poisoning-lets-researchers-plant-backdoors-in-ai-models-with-tiny-tweaks-to-training-prompts/",
+      "sourceName": "The Decoder",
+      "sourceId": "the-decoder",
+      "pubDate": "2026-12-27T14:19:17.000Z",
+      "badgeColor": "slate",
+      "angle": "Backdoor Insertion"
     },
     {
-      "id": "version2-https://ing.dk/holdning/vi-bliver-ikke-misundelige-paa-ai-og-det-kan-blive-farligt",
-      "title": "Danish Perspective on AI Skepticism: When the Best in the Room Is a Machine, What Keeps Us from Being Skeptical?",
-      "link": "https://ing.dk/holdning/vi-bliver-ikke-misundelige-paa-ai-og-det-kan-blive-farligt",
-      "sourceName": "Version2 (Ingeniøren)",
-      "sourceId": "version2",
-      "pubDate": "2026-12-27T11:19:58.000Z",
-      "badgeColor": "red",
-      "angle": "Skepticism and Trust"
+      "id": "the-decoder-https://the-decoder.com/?p=44867",
+      "title": "OpenAI's AI Solves Stronger Version of Millennium Prize Problem, Revealing New Theories",
+      "link": "https://the-decoder.com/openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-problem/",
+      "sourceName": "The Decoder",
+      "sourceId": "the-decoder",
+      "pubDate": "2026-12-27T10:45:24.000Z",
+      "badgeColor": "slate",
+      "angle": "Mathematical Breakthrough"
     },
     {
-      "id": "ml-street-talk-yt:video:p-Sp1aQmIc0",
-      "title": "AI Risk Not in Killer Robots, But in Economic Irrelevance and Neglect, Argues Expert",
-      "link": "https://www.youtube.com/shorts/p-Sp1aQmIc0",
-      "sourceName": "Machine Learning Street Talk",
-      "sourceId": "ml-street-talk",
-      "pubDate": "2026-12-27T09:59:59.000Z",
-      "badgeColor": "violet",
-      "angle": "AI Risk"
+      "id": "the-decoder-https://the-decoder.com/?p=44855",
+      "title": "Pangram's AI Detector Found Inaccurate in Recent Testing",
+      "link": "https://the-decoder.com/pangrams-ai-detector-isnt-nearly-as-trustworthy-as-some-people-think-new-testing-shows/",
+      "sourceName": "The Decoder",
+      "sourceId": "the-decoder",
+      "pubDate": "2026-12-27T09:50:42.000Z",
+      "badgeColor": "slate"
     }
   ]
 }
