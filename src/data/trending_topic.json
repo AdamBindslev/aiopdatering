@@ -1,39 +1,49 @@
 {
-  "headline": "Open-Source AI Models Challenge Proprietary Systems in Performance and Accessibility",
-  "summary": "A surge in open-source AI models, such as Anthropic's Model 7 and Alibaba's HappyShrimp 2.0, is outperforming and outcompeting proprietary systems. This trend is democratizing access to advanced AI capabilities and driving innovation through increased transparency and collaboration.",
-  "whyItMatters": "It reduces barriers to entry for developers and researchers, fostering a more competitive and collaborative AI ecosystem.",
-  "synthesizedAt": "2026-12-27T09:53:38.270Z",
+  "headline": "OpenAI's AI Solves Stronger Version of Millennium Prize Problem, Revealing New Theories",
+  "summary": "OpenAI's AI has solved the stronger version of the Birch and Swinnerton-Dyer conjecture, a Millennium Prize Problem, highlighting the potential of AI in mathematical research and its impact on the broader scientific community.",
+  "whyItMatters": "This breakthrough underscores AI's capability to solve complex mathematical problems, potentially leading to new theories and methodologies in mathematics and other scientific fields.",
+  "synthesizedAt": "2026-12-27T13:02:01.079Z",
   "modelUsed": "qwen2.5:7b",
   "primaryArticle": {
-    "id": "the-decoder-https://the-decoder.com/?p=44846",
-    "title": "Anthropic's Unreleased Model 7 Solves Complex Problems Without Revealing Its Reasoning",
-    "link": "https://the-decoder.com/anthropics-internal-model-7-can-solve-complex-problems-without-showing-its-work/",
+    "id": "the-decoder-https://the-decoder.com/?p=44867",
+    "title": "OpenAI's AI Solves Stronger Version of Millennium Prize Problem, Revealing New Theories",
+    "link": "https://the-decoder.com/openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-problem/",
     "sourceName": "The Decoder",
     "sourceId": "the-decoder",
-    "pubDate": "2026-12-26T19:10:36.000Z",
+    "pubDate": "2026-12-27T10:45:24.000Z",
     "badgeColor": "slate",
     "angle": "Official Release"
   },
   "supportingStories": [
     {
-      "id": "the-decoder-https://the-decoder.com/?p=44825",
-      "title": "Tencent Introduces Hy4.1 Flash, Competing with Deepseek for Cost-Effective Office Work",
-      "link": "https://the-decoder.com/tencent-claims-hy4-1-flash-nearly-matches-deepseek-on-office-work-for-far-less/",
-      "sourceName": "The Decoder",
-      "sourceId": "the-decoder",
-      "pubDate": "2026-12-26T09:48:43.000Z",
-      "badgeColor": "slate",
-      "angle": "Competitive Benchmark"
+      "id": "simon-willison-https://simonwillison.net/2026/Dec/27/git-repos-static/",
+      "title": "Developer Alex Chan Migrates Public Projects to Self-Hosted Static Sites Using Git's Dumb Protocol",
+      "link": "https://simonwillison.net/2026/Dec/27/git-repos-static/",
+      "sourceName": "Simon Willison",
+      "sourceId": "simon-willison",
+      "pubDate": "2026-12-27T12:25:25.000Z",
+      "badgeColor": "green",
+      "angle": "Industry Analysis"
     },
     {
-      "id": "the-decoder-https://the-decoder.com/?p=44608",
-      "title": "Researchers Reduce Alibaba's Qwen Model by 97% Neurons, Preserving Core Reasoning Capabilities",
-      "link": "https://the-decoder.com/researchers-strip-97-of-neurons-from-alibabas-qwen-model-and-find-its-reasoning-core-still-intact/",
-      "sourceName": "The Decoder",
-      "sourceId": "the-decoder",
-      "pubDate": "2026-12-26T08:00:06.000Z",
-      "badgeColor": "slate",
-      "angle": "Technical Deep Dive"
+      "id": "version2-https://ing.dk/holdning/vi-bliver-ikke-misundelige-paa-ai-og-det-kan-blive-farligt",
+      "title": "Danish Perspective on AI Skepticism: When the Best in the Room Is a Machine, What Keeps Us from Being Skeptical?",
+      "link": "https://ing.dk/holdning/vi-bliver-ikke-misundelige-paa-ai-og-det-kan-blive-farligt",
+      "sourceName": "Version2 (Ingeniøren)",
+      "sourceId": "version2",
+      "pubDate": "2026-12-27T11:19:58.000Z",
+      "badgeColor": "red",
+      "angle": "Skepticism and Trust"
+    },
+    {
+      "id": "ml-street-talk-yt:video:p-Sp1aQmIc0",
+      "title": "AI Risk Not in Killer Robots, But in Economic Irrelevance and Neglect, Argues Expert",
+      "link": "https://www.youtube.com/shorts/p-Sp1aQmIc0",
+      "sourceName": "Machine Learning Street Talk",
+      "sourceId": "ml-street-talk",
+      "pubDate": "2026-12-27T09:59:59.000Z",
+      "badgeColor": "violet",
+      "angle": "AI Risk"
     }
   ]
 }
