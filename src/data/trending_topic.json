@@ -1,8 +1,8 @@
 {
-  "headline": "AI Models Struggle to Match Human Wit in Humor: GPT-6.2 Astra Falls Short",
-  "summary": "A study by Mercor found that AI model GPT-6.2 Astra was less successful than human finalists in a New Yorker cartoon caption contest, highlighting the ongoing challenges AI faces in understanding and generating humor.",
-  "whyItMatters": "This underscores the limitations of current AI in complex cognitive tasks and the need for continued research and development in natural language processing.",
-  "synthesizedAt": "2026-12-27T19:14:51.276Z",
+  "headline": "AI Models Struggle to Match Human Wit in Humor: GPT-6.2 Astra Falls Short in Cartoon Caption Contest",
+  "summary": "A recent study found that AI model GPT-6.2 Astra struggled to match human creativity in generating humorous captions for New Yorker cartoons, highlighting the limitations of current AI in understanding and producing nuanced human humor.",
+  "whyItMatters": "This underscores the ongoing challenges in developing AI that can match human creativity and emotional intelligence, impacting applications in content creation and entertainment.",
+  "synthesizedAt": "2026-12-27T22:20:33.272Z",
   "modelUsed": "qwen2.5:7b",
   "primaryArticle": {
     "id": "the-decoder-https://the-decoder.com/?p=44880",
@@ -12,47 +12,37 @@
     "sourceId": "the-decoder",
     "pubDate": "2026-12-27T15:09:44.000Z",
     "badgeColor": "slate",
-    "angle": "Critical Debate"
+    "angle": "Hands-on Benchmark"
   },
   "supportingStories": [
     {
-      "id": "the-decoder-https://the-decoder.com/?p=44892",
-      "title": "Google DeepMind Introduces Enhanced Safeguards to Mitigate AI-Driven Encryption Risks",
-      "link": "https://the-decoder.com/google-deepmind-rolls-out-new-safeguards-to-stop-gemini-from-helping-break-encryption/",
-      "sourceName": "The Decoder",
-      "sourceId": "the-decoder",
-      "pubDate": "2026-12-27T18:35:03.000Z",
-      "badgeColor": "slate",
-      "angle": "Official Release"
+      "id": "dwarkesh-podcast-yt:video:Fmz0Fp_j188",
+      "title": "Sergey Levine Predicts Ubiquitous AI Robots in Future Technology Podcast",
+      "link": "https://www.youtube.com/shorts/Fmz0Fp_j188",
+      "sourceName": "Dwarkesh Podcast",
+      "sourceId": "dwarkesh-podcast",
+      "pubDate": "2026-12-27T18:24:46.000Z",
+      "badgeColor": "indigo"
     },
     {
-      "id": "the-decoder-https://the-decoder.com/?p=44872",
-      "title": "Poisonless Poisoning Enables Subtle Backdoor Insertion in AI Models",
-      "link": "https://the-decoder.com/poisonless-poisoning-lets-researchers-plant-backdoors-in-ai-models-with-tiny-tweaks-to-training-prompts/",
-      "sourceName": "The Decoder",
-      "sourceId": "the-decoder",
-      "pubDate": "2026-12-27T14:19:17.000Z",
-      "badgeColor": "slate",
-      "angle": "Technical Deep Dive"
+      "id": "ml-street-talk-yt:video:khu_OA3xfX0",
+      "title": "AI Expert Warns Superintelligence May Not Prioritize Human Survival",
+      "link": "https://www.youtube.com/shorts/khu_OA3xfX0",
+      "sourceName": "Machine Learning Street Talk",
+      "sourceId": "ml-street-talk",
+      "pubDate": "2026-12-27T12:56:07.000Z",
+      "badgeColor": "violet",
+      "angle": "Critical Debate"
     },
     {
-      "id": "the-decoder-https://the-decoder.com/?p=44855",
-      "title": "Pangram's AI Detector Found Inaccurate in Recent Testing",
-      "link": "https://the-decoder.com/pangrams-ai-detector-isnt-nearly-as-trustworthy-as-some-people-think-new-testing-shows/",
-      "sourceName": "The Decoder",
-      "sourceId": "the-decoder",
-      "pubDate": "2026-12-27T09:50:42.000Z",
-      "badgeColor": "slate",
+      "id": "ml-street-talk-yt:video:4OuLwo9PbBI",
+      "title": "Lucas Beyer Argues for Early AI Deployment to Leverage User Diversity for Safety",
+      "link": "https://www.youtube.com/shorts/4OuLwo9PbBI",
+      "sourceName": "Machine Learning Street Talk",
+      "sourceId": "ml-street-talk",
+      "pubDate": "2026-12-27T10:15:33.000Z",
+      "badgeColor": "violet",
       "angle": "Industry Analysis"
-    },
-    {
-      "id": "the-decoder-https://the-decoder.com/?p=44832",
-      "title": "Study Warns Against Overreliance on AI Chatbots for Medical Advice",
-      "link": "https://the-decoder.com/dont-push-chatgpt-and-other-chatbots-too-hard-on-medical-advice-study-warns/",
-      "sourceName": "The Decoder",
-      "sourceId": "the-decoder",
-      "pubDate": "2026-12-26T13:36:24.000Z",
-      "badgeColor": "slate"
     }
   ]
 }
