@@ -1,8 +1,8 @@
 {
   "headline": "AI Models Struggle to Match Human Wit in Humor: GPT-6.2 Astra Falls Short",
-  "summary": "A study by Mercor found that AI model GPT-6.2 Astra underperformed in a New Yorker cartoon caption contest, highlighting the limitations of current AI in understanding and generating humor, a complex human trait.",
-  "whyItMatters": "This trend underscores the ongoing challenges AI faces in mimicking human cognitive abilities, particularly in nuanced areas like humor, which could impact the development and application of AI in creative and social contexts.",
-  "synthesizedAt": "2026-12-27T16:07:30.759Z",
+  "summary": "A study by Mercor found that AI model GPT-6.2 Astra was less successful than human finalists in a New Yorker cartoon caption contest, highlighting the ongoing challenges AI faces in understanding and generating humor.",
+  "whyItMatters": "This underscores the limitations of current AI in complex cognitive tasks and the need for continued research and development in natural language processing.",
+  "synthesizedAt": "2026-12-27T19:14:51.276Z",
   "modelUsed": "qwen2.5:7b",
   "primaryArticle": {
     "id": "the-decoder-https://the-decoder.com/?p=44880",
@@ -12,9 +12,19 @@
     "sourceId": "the-decoder",
     "pubDate": "2026-12-27T15:09:44.000Z",
     "badgeColor": "slate",
-    "angle": "Technical Deep Dive"
+    "angle": "Critical Debate"
   },
   "supportingStories": [
+    {
+      "id": "the-decoder-https://the-decoder.com/?p=44892",
+      "title": "Google DeepMind Introduces Enhanced Safeguards to Mitigate AI-Driven Encryption Risks",
+      "link": "https://the-decoder.com/google-deepmind-rolls-out-new-safeguards-to-stop-gemini-from-helping-break-encryption/",
+      "sourceName": "The Decoder",
+      "sourceId": "the-decoder",
+      "pubDate": "2026-12-27T18:35:03.000Z",
+      "badgeColor": "slate",
+      "angle": "Official Release"
+    },
     {
       "id": "the-decoder-https://the-decoder.com/?p=44872",
       "title": "Poisonless Poisoning Enables Subtle Backdoor Insertion in AI Models",
@@ -23,17 +33,7 @@
       "sourceId": "the-decoder",
       "pubDate": "2026-12-27T14:19:17.000Z",
       "badgeColor": "slate",
-      "angle": "Backdoor Insertion"
-    },
-    {
-      "id": "the-decoder-https://the-decoder.com/?p=44867",
-      "title": "OpenAI's AI Solves Stronger Version of Millennium Prize Problem, Revealing New Theories",
-      "link": "https://the-decoder.com/openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-problem/",
-      "sourceName": "The Decoder",
-      "sourceId": "the-decoder",
-      "pubDate": "2026-12-27T10:45:24.000Z",
-      "badgeColor": "slate",
-      "angle": "Mathematical Breakthrough"
+      "angle": "Technical Deep Dive"
     },
     {
       "id": "the-decoder-https://the-decoder.com/?p=44855",
@@ -42,6 +42,16 @@
       "sourceName": "The Decoder",
       "sourceId": "the-decoder",
       "pubDate": "2026-12-27T09:50:42.000Z",
+      "badgeColor": "slate",
+      "angle": "Industry Analysis"
+    },
+    {
+      "id": "the-decoder-https://the-decoder.com/?p=44832",
+      "title": "Study Warns Against Overreliance on AI Chatbots for Medical Advice",
+      "link": "https://the-decoder.com/dont-push-chatgpt-and-other-chatbots-too-hard-on-medical-advice-study-warns/",
+      "sourceName": "The Decoder",
+      "sourceId": "the-decoder",
+      "pubDate": "2026-12-26T13:36:24.000Z",
       "badgeColor": "slate"
     }
   ]
