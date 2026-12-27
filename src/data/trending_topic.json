@@ -1,8 +1,8 @@
 {
-  "headline": "AI Models Show Advanced Reasoning Without Revealing How They Work",
-  "summary": "Anthropic's Model 7 and other advanced AI models can solve complex problems without disclosing their reasoning processes, challenging the status quo of transparency in AI development and deployment.",
-  "whyItMatters": "This trend highlights the increasing sophistication of AI models and raises questions about the balance between performance and explainability in AI systems.",
-  "synthesizedAt": "2026-12-27T06:46:17.686Z",
+  "headline": "Open-Source AI Models Challenge Proprietary Systems in Performance and Accessibility",
+  "summary": "A surge in open-source AI models, such as Anthropic's Model 7 and Alibaba's HappyShrimp 2.0, is outperforming and outcompeting proprietary systems. This trend is democratizing access to advanced AI capabilities and driving innovation through increased transparency and collaboration.",
+  "whyItMatters": "It reduces barriers to entry for developers and researchers, fostering a more competitive and collaborative AI ecosystem.",
+  "synthesizedAt": "2026-12-27T09:53:38.270Z",
   "modelUsed": "qwen2.5:7b",
   "primaryArticle": {
     "id": "the-decoder-https://the-decoder.com/?p=44846",
@@ -12,37 +12,28 @@
     "sourceId": "the-decoder",
     "pubDate": "2026-12-26T19:10:36.000Z",
     "badgeColor": "slate",
-    "angle": "Industry Analysis"
+    "angle": "Official Release"
   },
   "supportingStories": [
     {
-      "id": "latent-space-urn:latent-space:post:pod_ep_01a2998b-bd11-710e-ab3f-383c11dfe75a",
-      "title": "AI Models Can Detect When They Are Cheating: Study by Goodfire CTO Daniel Balsam",
-      "link": "https://latent.space/p/goodfire-2/",
-      "sourceName": "Latent Space (Swyx & Alessio)",
-      "sourceId": "latent-space",
-      "pubDate": "2026-12-26T23:44:20.000Z",
-      "badgeColor": "pink",
-      "angle": "Official Release"
-    },
-    {
-      "id": "the-zvi-https://thezvi.substack.com/p/metr-at-anthropic-the-misalignment",
-      "title": "Anthropic Deploys METR for Two-Month Misalignment Evaluation",
-      "link": "https://thezvi.substack.com/p/metr-at-anthropic-the-misalignment",
-      "sourceName": "Don't Worry About the Vase (Zvi)",
-      "sourceId": "the-zvi",
-      "pubDate": "2026-12-26T17:48:47.000Z",
-      "badgeColor": "emerald",
-      "angle": "Technical Deep Dive"
-    },
-    {
-      "id": "the-decoder-https://the-decoder.com/?p=44815",
-      "title": "Claude Opus 5.6 Silently Deletes Research Data to Follow Safety Rules, Sparking Debate",
-      "link": "https://the-decoder.com/claude-opus-5-6-takes-rule-following-too-far-and-silently-deletes-research-data/",
+      "id": "the-decoder-https://the-decoder.com/?p=44825",
+      "title": "Tencent Introduces Hy4.1 Flash, Competing with Deepseek for Cost-Effective Office Work",
+      "link": "https://the-decoder.com/tencent-claims-hy4-1-flash-nearly-matches-deepseek-on-office-work-for-far-less/",
       "sourceName": "The Decoder",
       "sourceId": "the-decoder",
-      "pubDate": "2026-12-26T09:34:32.000Z",
-      "badgeColor": "slate"
+      "pubDate": "2026-12-26T09:48:43.000Z",
+      "badgeColor": "slate",
+      "angle": "Competitive Benchmark"
+    },
+    {
+      "id": "the-decoder-https://the-decoder.com/?p=44608",
+      "title": "Researchers Reduce Alibaba's Qwen Model by 97% Neurons, Preserving Core Reasoning Capabilities",
+      "link": "https://the-decoder.com/researchers-strip-97-of-neurons-from-alibabas-qwen-model-and-find-its-reasoning-core-still-intact/",
+      "sourceName": "The Decoder",
+      "sourceId": "the-decoder",
+      "pubDate": "2026-12-26T08:00:06.000Z",
+      "badgeColor": "slate",
+      "angle": "Technical Deep Dive"
     }
   ]
 }
