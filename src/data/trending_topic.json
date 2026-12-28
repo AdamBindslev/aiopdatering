@@ -1,39 +1,20 @@
 {
-  "headline": "Open-Source AI Agents Erode Proprietary Models' Dominance",
-  "summary": "A surge of open-source AI agents, such as those from Anthropic and others, is outperforming commercial models in various tasks, leading to increased local deployment and reduced reliance on proprietary platforms. This shift is challenging established players and democratizing access to advanced AI capabilities.",
-  "whyItMatters": "It broadens access to advanced AI capabilities and reduces developer dependence on expensive, closed platforms, potentially reshaping the AI industry landscape.",
-  "synthesizedAt": "2026-12-28T20:08:36.203Z",
+  "headline": "AI's Growing Role in Cybersecurity Raises Concerns",
+  "summary": "TechCrunch reports that AI is increasingly being used in cybersecurity, but this trend may create more vulnerabilities for workers. While AI has not led to widespread job losses, it is automating tasks, including those of junior professionals, which could pose new risks.",
+  "whyItMatters": "This highlights the dual-edged nature of AI in security, where it can both enhance and potentially undermine human capabilities, necessitating a balanced approach to its deployment.",
+  "synthesizedAt": "2026-12-28T23:15:03.961Z",
   "modelUsed": "qwen2.5:7b",
   "primaryArticle": {
-    "id": "the-decoder-https://the-decoder.com/?p=44923",
-    "title": "Anthropic Faces Criticism Over Hidden Data Collection in Claude Desktop",
-    "link": "https://the-decoder.com/anthropic-faces-criticism-over-hidden-data-collection-in-claude-apps/",
-    "sourceName": "The Decoder",
-    "sourceId": "the-decoder",
-    "pubDate": "2026-12-28T15:38:17.000Z",
-    "badgeColor": "slate",
-    "angle": "Critical Debate"
+    "id": "techcrunch-ai-https://techcrunch.com/?p=3203814",
+    "title": "AI's Growing Role in Cybersecurity May Create More Vulnerabilities for Workers",
+    "link": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+    "sourceName": "TechCrunch – AI",
+    "sourceId": "techcrunch-ai",
+    "pubDate": "2026-12-28T22:30:28.000Z",
+    "badgeColor": "emerald",
+    "angle": "Industry Analysis"
   },
   "supportingStories": [
-    {
-      "id": "assembly-ai-yt:video:0mu-Z4aOC8o",
-      "title": "Full Duplex Technology Puts Turn Detectors at Risk of Obsolescence",
-      "link": "https://www.youtube.com/watch?v=0mu-Z4aOC8o",
-      "sourceName": "AssemblyAI",
-      "sourceId": "assembly-ai",
-      "pubDate": "2026-12-28T19:00:01.000Z",
-      "badgeColor": "blue",
-      "angle": "Industry Analysis"
-    },
-    {
-      "id": "the-decoder-https://the-decoder.com/?p=44927",
-      "title": "New Benchmark Reveals Limitations of AI Coding Agents with Vague Prompts",
-      "link": "https://the-decoder.com/vague-prompts-are-holding-your-ai-coding-agent-back-new-benchmark-shows/",
-      "sourceName": "The Decoder",
-      "sourceId": "the-decoder",
-      "pubDate": "2026-12-28T18:41:12.000Z",
-      "badgeColor": "slate"
-    },
     {
       "id": "aws-ml-c12ad4cab0d4df674a3a43c01495e2e58ae33d59",
       "title": "Amazon Launches Managed Agents for OpenAI on Amazon Bedrock",
@@ -42,7 +23,17 @@
       "sourceId": "aws-ml",
       "pubDate": "2026-12-28T17:08:11.000Z",
       "badgeColor": "amber",
-      "angle": "Official Release"
+      "angle": "Technical Implementation"
+    },
+    {
+      "id": "nvidia-developer-yt:video:OUFOFBEn4Cc",
+      "title": "NVIDIA Urges Integration of Security in AI Agents to Ensure Safe Deployment",
+      "link": "https://www.youtube.com/shorts/OUFOFBEn4Cc",
+      "sourceName": "NVIDIA Developer",
+      "sourceId": "nvidia-developer",
+      "pubDate": "2026-12-28T15:42:10.000Z",
+      "badgeColor": "green",
+      "angle": "Security Implications"
     },
     {
       "id": "the-decoder-https://the-decoder.com/?p=44365",
@@ -52,7 +43,7 @@
       "sourceId": "the-decoder",
       "pubDate": "2026-12-28T11:45:23.000Z",
       "badgeColor": "slate",
-      "angle": "Policy Impact"
+      "angle": "Regulatory Response"
     }
   ]
 }
