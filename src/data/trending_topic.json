@@ -1,48 +1,48 @@
 {
-  "headline": "AI Security and Compliance Gains Momentum as Key Industry Concern",
-  "summary": "Multiple sources highlight the growing importance of security and compliance in AI, with Google, NVIDIA, and DeepMind emphasizing the need for robust security measures, while Anthropic faces criticism over data collection practices. This trend underscores the critical nature of protecting AI systems and ensuring user safety.",
-  "whyItMatters": "As AI systems become more integrated into daily life, robust security measures are essential to prevent vulnerabilities and ensure user trust, impacting both developers and users.",
-  "synthesizedAt": "2026-12-28T17:01:43.411Z",
+  "headline": "Open-Source AI Agents Erode Proprietary Models' Dominance",
+  "summary": "A surge of open-source AI agents, such as those from Anthropic and others, is outperforming commercial models in various tasks, leading to increased local deployment and reduced reliance on proprietary platforms. This shift is challenging established players and democratizing access to advanced AI capabilities.",
+  "whyItMatters": "It broadens access to advanced AI capabilities and reduces developer dependence on expensive, closed platforms, potentially reshaping the AI industry landscape.",
+  "synthesizedAt": "2026-12-28T20:08:36.203Z",
   "modelUsed": "qwen2.5:7b",
   "primaryArticle": {
-    "id": "nvidia-developer-yt:video:OUFOFBEn4Cc",
-    "title": "NVIDIA Urges Integration of Security in AI Agents to Ensure Safe Deployment",
-    "link": "https://www.youtube.com/shorts/OUFOFBEn4Cc",
-    "sourceName": "NVIDIA Developer",
-    "sourceId": "nvidia-developer",
-    "pubDate": "2026-12-28T15:42:10.000Z",
-    "badgeColor": "green",
-    "angle": "Industry Analysis"
+    "id": "the-decoder-https://the-decoder.com/?p=44923",
+    "title": "Anthropic Faces Criticism Over Hidden Data Collection in Claude Desktop",
+    "link": "https://the-decoder.com/anthropic-faces-criticism-over-hidden-data-collection-in-claude-apps/",
+    "sourceName": "The Decoder",
+    "sourceId": "the-decoder",
+    "pubDate": "2026-12-28T15:38:17.000Z",
+    "badgeColor": "slate",
+    "angle": "Critical Debate"
   },
   "supportingStories": [
     {
-      "id": "aws-ml-31e0c91479e54bf1b6601c502e423e77f7c7cd9d",
-      "title": "Guide to Managing Foundation Model Lifecycle on Amazon Bedrock",
-      "link": "https://aws.amazon.com/blogs/machine-learning/design-for-fast-changing-models-managing-foundation-model-end-of-life-on-amazon-bedrock/",
+      "id": "assembly-ai-yt:video:0mu-Z4aOC8o",
+      "title": "Full Duplex Technology Puts Turn Detectors at Risk of Obsolescence",
+      "link": "https://www.youtube.com/watch?v=0mu-Z4aOC8o",
+      "sourceName": "AssemblyAI",
+      "sourceId": "assembly-ai",
+      "pubDate": "2026-12-28T19:00:01.000Z",
+      "badgeColor": "blue",
+      "angle": "Industry Analysis"
+    },
+    {
+      "id": "the-decoder-https://the-decoder.com/?p=44927",
+      "title": "New Benchmark Reveals Limitations of AI Coding Agents with Vague Prompts",
+      "link": "https://the-decoder.com/vague-prompts-are-holding-your-ai-coding-agent-back-new-benchmark-shows/",
+      "sourceName": "The Decoder",
+      "sourceId": "the-decoder",
+      "pubDate": "2026-12-28T18:41:12.000Z",
+      "badgeColor": "slate"
+    },
+    {
+      "id": "aws-ml-c12ad4cab0d4df674a3a43c01495e2e58ae33d59",
+      "title": "Amazon Launches Managed Agents for OpenAI on Amazon Bedrock",
+      "link": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/",
       "sourceName": "AWS Machine Learning",
       "sourceId": "aws-ml",
-      "pubDate": "2026-12-28T16:30:45.000Z",
-      "badgeColor": "amber"
-    },
-    {
-      "id": "the-decoder-https://the-decoder.com/?p=44923",
-      "title": "Anthropic Faces Criticism Over Hidden Data Collection in Claude Desktop",
-      "link": "https://the-decoder.com/anthropic-faces-criticism-over-hidden-data-collection-in-claude-apps/",
-      "sourceName": "The Decoder",
-      "sourceId": "the-decoder",
-      "pubDate": "2026-12-28T15:38:17.000Z",
-      "badgeColor": "slate",
-      "angle": "Critical Debate"
-    },
-    {
-      "id": "the-decoder-https://the-decoder.com/?p=44917",
-      "title": "AI Liability Shift: Users May Face Legal Consequences Despite Limited Control",
-      "link": "https://the-decoder.com/users-could-be-liable-for-what-ai-agents-do-even-when-they-have-little-control-over-them/",
-      "sourceName": "The Decoder",
-      "sourceId": "the-decoder",
-      "pubDate": "2026-12-28T15:14:57.000Z",
-      "badgeColor": "slate",
-      "angle": "Legal and Ethical Implications"
+      "pubDate": "2026-12-28T17:08:11.000Z",
+      "badgeColor": "amber",
+      "angle": "Official Release"
     },
     {
       "id": "the-decoder-https://the-decoder.com/?p=44365",
@@ -52,7 +52,7 @@
       "sourceId": "the-decoder",
       "pubDate": "2026-12-28T11:45:23.000Z",
       "badgeColor": "slate",
-      "angle": "Regulatory Impact"
+      "angle": "Policy Impact"
     }
   ]
 }
