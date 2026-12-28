@@ -1,29 +1,39 @@
 {
-  "headline": "OpenAI's AI Solves Millennium Prize Problem, Shaking Up Mathematical Community",
-  "summary": "OpenAI's AI has solved the stronger version of the Birch and Swinnerton-Dyer conjecture, a Millennium Prize Problem, demonstrating advanced mathematical reasoning. This breakthrough is commanding attention as it showcases AI's potential to solve complex problems and could have significant implications for the future of mathematics.",
-  "whyItMatters": "It highlights the potential of AI in solving complex mathematical problems, potentially revolutionizing the field and opening new avenues for research and innovation.",
-  "synthesizedAt": "2026-12-28T07:40:16.066Z",
+  "headline": "AI Models Surpass Human Wit in Humor: GPT-6.2 Astra Falls Short",
+  "summary": "A study by Mercor found that AI model GPT-6.2 Astra underperformed in a New Yorker cartoon caption contest, highlighting the limitations of current AI in generating humor. This trend underscores the ongoing challenges in training AI to understand and produce human-like creativity.",
+  "whyItMatters": "It emphasizes the gap between AI's capabilities and human creativity, prompting developers to focus on improving AI's understanding of complex human emotions and expressions.",
+  "synthesizedAt": "2026-12-28T10:48:14.355Z",
   "modelUsed": "qwen2.5:7b",
   "primaryArticle": {
-    "id": "the-decoder-https://the-decoder.com/?p=44867",
-    "title": "OpenAI's AI Solves Stronger Version of Millennium Prize Problem, Revealing New Theories",
-    "link": "https://the-decoder.com/openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-problem/",
+    "id": "the-decoder-https://the-decoder.com/?p=44880",
+    "title": "AI Models Struggle to Match Human Wit in Humor: GPT-6.2 Astra Falls Short in Cartoon Caption Contest",
+    "link": "https://the-decoder.com/ai-models-think-gpt-6-2-astra-is-hilarious-humans-dont/",
     "sourceName": "The Decoder",
     "sourceId": "the-decoder",
-    "pubDate": "2026-12-27T10:45:24.000Z",
+    "pubDate": "2026-12-27T15:09:44.000Z",
     "badgeColor": "slate",
-    "angle": "Technical Breakthrough"
+    "angle": "Critical Analysis"
   },
   "supportingStories": [
     {
-      "id": "the-decoder-https://the-decoder.com/?p=44846",
-      "title": "Anthropic's Unreleased Model 7 Solves Complex Problems Without Revealing Its Reasoning",
-      "link": "https://the-decoder.com/anthropics-internal-model-7-can-solve-complex-problems-without-showing-its-work/",
+      "id": "the-zvi-https://thezvi.substack.com/p/ode-to-a-wedding",
+      "title": "OpenAI's Experimental Agents Surprisingly Diversify Creative Outputs During Software Optimization Task",
+      "link": "https://thezvi.substack.com/p/ode-to-a-wedding",
+      "sourceName": "Don't Worry About the Vase (Zvi)",
+      "sourceId": "the-zvi",
+      "pubDate": "2026-12-27T18:14:08.000Z",
+      "badgeColor": "emerald",
+      "angle": "Experimental Insights"
+    },
+    {
+      "id": "the-decoder-https://the-decoder.com/?p=44867",
+      "title": "OpenAI's AI Solves Stronger Version of Millennium Prize Problem, Revealing New Theories",
+      "link": "https://the-decoder.com/openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-problem/",
       "sourceName": "The Decoder",
       "sourceId": "the-decoder",
-      "pubDate": "2026-12-26T19:10:36.000Z",
+      "pubDate": "2026-12-27T10:45:24.000Z",
       "badgeColor": "slate",
-      "angle": "Internal Development"
+      "angle": "AI Breakthroughs"
     }
   ]
 }
