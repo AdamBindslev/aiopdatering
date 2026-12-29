@@ -1,8 +1,8 @@
 {
-  "headline": "OpenAI's Perplexity Metric Pioneers New AI Model Regulation",
-  "summary": "OpenAI is exploring the use of perplexity as a metric to better understand and potentially limit the capabilities of advanced AI models, signaling a shift in how the industry regulates AI model outputs and capabilities.",
-  "whyItMatters": "This approach could set a new standard for AI model transparency and regulation, impacting the development and deployment of AI systems across various industries.",
-  "synthesizedAt": "2026-12-29T05:27:41.040Z",
+  "headline": "AI Model Capabilities and Security Concerns Gain Momentum",
+  "summary": "Recent articles highlight the growing capabilities of AI models, particularly in reasoning and security, while also raising concerns about data collection practices and potential legal liabilities. These trends are commanding industry attention due to their strategic and ethical implications.",
+  "whyItMatters": "These issues are critical for developers, policymakers, and users, as they shape the future of AI deployment and regulation.",
+  "synthesizedAt": "2026-12-29T08:34:32.691Z",
   "modelUsed": "qwen2.5:7b",
   "primaryArticle": {
     "id": "techcrunch-ai-https://techcrunch.com/?p=3201834",
@@ -12,37 +12,47 @@
     "sourceId": "techcrunch-ai",
     "pubDate": "2026-12-28T21:27:00.000Z",
     "badgeColor": "emerald",
-    "angle": "Official Release"
+    "angle": "Technical Innovation"
   },
   "supportingStories": [
     {
-      "id": "lesswrong-ai-AwcyR5TEF4xHRZRNa",
-      "title": "LessWrong Reflects on Stable AI Practices Amidst Industry Evolution",
-      "link": "https://www.lesswrong.com/posts/AwcyR5TEF4xHRZRNa/dec-20-23-2026-business-as-usual",
-      "sourceName": "LessWrong (Curated AI)",
-      "sourceId": "lesswrong-ai",
-      "pubDate": "2026-12-29T00:54:13.000Z",
-      "badgeColor": "emerald"
+      "id": "latent-space-urn:latent-space:post:post_466a7d84-52c2-4272-bff5-069fb623ffea",
+      "title": "Developer Sentiment Toward Anthropic Plummets as Claude Desktop Usage Drops",
+      "link": "https://latent.space/p/ainews-declaude/",
+      "sourceName": "Latent Space (Swyx & Alessio)",
+      "sourceId": "latent-space",
+      "pubDate": "2026-12-29T06:27:20.000Z",
+      "badgeColor": "pink",
+      "angle": "Developer Sentiment"
     },
     {
-      "id": "the-decoder-https://the-decoder.com/?p=44927",
-      "title": "New Benchmark Reveals Limitations of AI Coding Agents with Vague Prompts",
-      "link": "https://the-decoder.com/vague-prompts-are-holding-your-ai-coding-agent-back-new-benchmark-shows/",
+      "id": "the-decoder-https://the-decoder.com/?p=44923",
+      "title": "Anthropic Faces Criticism Over Hidden Data Collection in Claude Desktop",
+      "link": "https://the-decoder.com/anthropic-faces-criticism-over-hidden-data-collection-in-claude-apps/",
       "sourceName": "The Decoder",
       "sourceId": "the-decoder",
-      "pubDate": "2026-12-28T18:41:12.000Z",
+      "pubDate": "2026-12-28T15:38:17.000Z",
       "badgeColor": "slate",
-      "angle": "Technical Deep Dive"
+      "angle": "Data Privacy"
     },
     {
-      "id": "aws-ml-c12ad4cab0d4df674a3a43c01495e2e58ae33d59",
-      "title": "Amazon Launches Managed Agents for OpenAI on Amazon Bedrock",
-      "link": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/",
-      "sourceName": "AWS Machine Learning",
-      "sourceId": "aws-ml",
-      "pubDate": "2026-12-28T17:08:11.000Z",
-      "badgeColor": "amber",
-      "angle": "Industry Implementation"
+      "id": "the-decoder-https://the-decoder.com/?p=44365",
+      "title": "Google Announces Ban on AI Agents from Accessing Ad Platforms Starting in 2027",
+      "link": "https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/",
+      "sourceName": "The Decoder",
+      "sourceId": "the-decoder",
+      "pubDate": "2026-12-28T11:45:23.000Z",
+      "badgeColor": "slate",
+      "angle": "Regulatory Impact"
+    },
+    {
+      "id": "ml-street-talk-yt:video:c_40MUJu67Q",
+      "title": "ChatGPT's Refusal of Bad Requests Does Not Equate to AI Safety",
+      "link": "https://www.youtube.com/shorts/c_40MUJu67Q",
+      "sourceName": "Machine Learning Street Talk",
+      "sourceId": "ml-street-talk",
+      "pubDate": "2026-12-28T06:36:18.000Z",
+      "badgeColor": "violet"
     }
   ]
 }
