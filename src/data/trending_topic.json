@@ -1,48 +1,49 @@
 {
-  "headline": "AI Security Breaches and Data Privacy Concerns Emerge as Top Industry Concerns",
-  "summary": "Recent security breaches and data privacy issues, including code theft from Google's Gemini models and data collection from Anthropic's Claude, highlight growing concerns about AI security and data privacy. These incidents are prompting developers and companies to reassess their AI practices and security measures.",
-  "whyItMatters": "These issues underscore the need for enhanced security protocols and transparency in AI development, affecting trust and adoption rates among users and developers.",
-  "synthesizedAt": "2026-12-29T17:55:46.141Z",
+  "headline": "OpenAI's Codex Cloud Pioneers Browser-Based AI App Development",
+  "summary": "OpenAI has launched Codex Cloud, enabling developers to create and test iPhone and iPad apps directly in web browsers. This innovation could revolutionize app development by reducing barriers to entry and streamlining the process.",
+  "whyItMatters": "Codex Cloud democratizes access to advanced AI capabilities, potentially lowering development costs and accelerating app innovation.",
+  "synthesizedAt": "2026-12-29T21:02:51.532Z",
   "modelUsed": "qwen2.5:7b",
   "primaryArticle": {
-    "id": "the-decoder-https://the-decoder.com/?p=44968",
-    "title": "Hacker Steals Code from Google's Gemini 4 Hydrogen and Carbon Models",
-    "link": "https://the-decoder.com/hacker-steals-code-from-two-of-googles-gemini-ai-models/",
+    "id": "the-decoder-https://the-decoder.com/?p=44934",
+    "title": "OpenAI's Codex Cloud Enables Browser-Based App Development for iOS",
+    "link": "https://the-decoder.com/openais-codex-cloud-brings-live-previews-of-iphone-and-ipad-apps-to-your-browser/",
     "sourceName": "The Decoder",
     "sourceId": "the-decoder",
-    "pubDate": "2026-12-29T17:35:23.000Z",
+    "pubDate": "2026-12-29T09:35:14.000Z",
     "badgeColor": "slate",
-    "angle": "Security Breach"
+    "angle": "Official Launch"
   },
   "supportingStories": [
     {
-      "id": "the-decoder-https://the-decoder.com/?p=44953",
-      "title": "Anthropic Apologizes for Secretly Collecting Claude Users' Device Data, Vows to Delete",
-      "link": "https://the-decoder.com/anthropic-apologizes-for-secretly-collecting-claude-users-device-data-and-says-its-deleting-it/",
+      "id": "techcrunch-ai-https://techcrunch.com/?p=2942343",
+      "title": "Nvidia Expands AI Empire with Strategic Startup Investments",
+      "link": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+      "sourceName": "TechCrunch – AI",
+      "sourceId": "techcrunch-ai",
+      "pubDate": "2026-12-29T16:05:00.000Z",
+      "badgeColor": "emerald",
+      "angle": "Industry Analysis"
+    },
+    {
+      "id": "techcrunch-ai-https://techcrunch.com/?p=3202869",
+      "title": "AI Costs Forecast to Shift in 2027: Cheaper to Use, Costlier to Build",
+      "link": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+      "sourceName": "TechCrunch – AI",
+      "sourceId": "techcrunch-ai",
+      "pubDate": "2026-12-29T15:45:00.000Z",
+      "badgeColor": "emerald",
+      "angle": "Cost Trends"
+    },
+    {
+      "id": "the-decoder-https://the-decoder.com/?p=44936",
+      "title": "Microsoft Tests Show AI Coding Agents Perform Better and Cost Less Without Centralized Management",
+      "link": "https://the-decoder.com/ai-coding-agents-work-better-and-cheaper-when-you-fire-their-boss-microsoft-tests-suggest/",
       "sourceName": "The Decoder",
       "sourceId": "the-decoder",
-      "pubDate": "2026-12-29T14:02:07.000Z",
+      "pubDate": "2026-12-29T10:16:13.000Z",
       "badgeColor": "slate",
-      "angle": "Data Privacy Controversy"
-    },
-    {
-      "id": "version2-https://ing.dk/artikel/anthropic-erkender-hoestede-data-om-claude-bruger-med-skjult-modul",
-      "title": "Anthropic Acknowledges Harvested Data on Claude Users with Hidden Module",
-      "link": "https://ing.dk/artikel/anthropic-erkender-hoestede-data-om-claude-bruger-med-skjult-modul",
-      "sourceName": "Version2 (Ingeniøren)",
-      "sourceId": "version2",
-      "pubDate": "2026-12-29T12:58:00.000Z",
-      "badgeColor": "red",
       "angle": "Developer Sentiment"
-    },
-    {
-      "id": "latent-space-urn:latent-space:post:post_466a7d84-52c2-4272-bff5-069fb623ffea",
-      "title": "Developer Sentiment Toward Anthropic Plummets as Claude Desktop Usage Drops",
-      "link": "https://latent.space/p/ainews-declaude/",
-      "sourceName": "Latent Space (Swyx & Alessio)",
-      "sourceId": "latent-space",
-      "pubDate": "2026-12-29T06:27:20.000Z",
-      "badgeColor": "pink"
     }
   ]
 }
