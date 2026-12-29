@@ -1,20 +1,30 @@
 {
-  "headline": "AI's Growing Role in Cybersecurity Raises Concerns",
-  "summary": "TechCrunch reports that AI is increasingly being used in cybersecurity, but this trend may create more vulnerabilities for workers. While AI has not led to widespread job losses, it is automating tasks, including those of junior professionals, which could pose new risks.",
-  "whyItMatters": "This highlights the dual-edged nature of AI in security, where it can both enhance and potentially undermine human capabilities, necessitating a balanced approach to its deployment.",
-  "synthesizedAt": "2026-12-28T23:15:03.961Z",
+  "headline": "AI Agents and Assisted Peer Reviews Standardizing Statistical Methods in Science",
+  "summary": "A study of 1.4 million preprints on arXiv reveals that AI agents and AI-assisted peer reviews are increasingly influencing the selection of statistical methods in scientific research, standardizing practices and potentially improving the rigor of scientific studies.",
+  "whyItMatters": "This trend highlights the growing integration of AI in scientific workflows, potentially enhancing research quality and transparency while also raising questions about the role of human oversight.",
+  "synthesizedAt": "2026-12-29T02:21:22.765Z",
   "modelUsed": "qwen2.5:7b",
   "primaryArticle": {
-    "id": "techcrunch-ai-https://techcrunch.com/?p=3203814",
-    "title": "AI's Growing Role in Cybersecurity May Create More Vulnerabilities for Workers",
-    "link": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
-    "sourceName": "TechCrunch – AI",
-    "sourceId": "techcrunch-ai",
-    "pubDate": "2026-12-28T22:30:28.000Z",
-    "badgeColor": "emerald",
-    "angle": "Industry Analysis"
+    "id": "the-decoder-https://the-decoder.com/?p=44901",
+    "title": "AI Agents and Assisted Peer Reviews Standardizing Statistical Methods in Science",
+    "link": "https://the-decoder.com/ai-agents-and-ai-assisted-peer-reviews-are-standardizing-statistical-methods-across-science/",
+    "sourceName": "The Decoder",
+    "sourceId": "the-decoder",
+    "pubDate": "2026-12-28T10:24:36.000Z",
+    "badgeColor": "slate",
+    "angle": "Industry Impact"
   },
   "supportingStories": [
+    {
+      "id": "the-decoder-https://the-decoder.com/?p=44927",
+      "title": "New Benchmark Reveals Limitations of AI Coding Agents with Vague Prompts",
+      "link": "https://the-decoder.com/vague-prompts-are-holding-your-ai-coding-agent-back-new-benchmark-shows/",
+      "sourceName": "The Decoder",
+      "sourceId": "the-decoder",
+      "pubDate": "2026-12-28T18:41:12.000Z",
+      "badgeColor": "slate",
+      "angle": "Technical Deep Dive"
+    },
     {
       "id": "aws-ml-c12ad4cab0d4df674a3a43c01495e2e58ae33d59",
       "title": "Amazon Launches Managed Agents for OpenAI on Amazon Bedrock",
@@ -23,7 +33,7 @@
       "sourceId": "aws-ml",
       "pubDate": "2026-12-28T17:08:11.000Z",
       "badgeColor": "amber",
-      "angle": "Technical Implementation"
+      "angle": "Managed Services"
     },
     {
       "id": "nvidia-developer-yt:video:OUFOFBEn4Cc",
@@ -32,18 +42,7 @@
       "sourceName": "NVIDIA Developer",
       "sourceId": "nvidia-developer",
       "pubDate": "2026-12-28T15:42:10.000Z",
-      "badgeColor": "green",
-      "angle": "Security Implications"
-    },
-    {
-      "id": "the-decoder-https://the-decoder.com/?p=44365",
-      "title": "Google Announces Ban on AI Agents from Accessing Ad Platforms Starting in 2027",
-      "link": "https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/",
-      "sourceName": "The Decoder",
-      "sourceId": "the-decoder",
-      "pubDate": "2026-12-28T11:45:23.000Z",
-      "badgeColor": "slate",
-      "angle": "Regulatory Response"
+      "badgeColor": "green"
     }
   ]
 }
