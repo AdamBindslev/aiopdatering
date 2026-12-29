@@ -1,20 +1,40 @@
 {
-  "headline": "Anthropic Data Collection Controversy Sparks Debate on Transparency and Trust",
-  "summary": "Anthropic's secret data collection practices have sparked widespread criticism and calls for greater transparency. This controversy is reigniting debates about user trust, data privacy, and the responsibilities of AI developers.",
-  "whyItMatters": "It highlights the ongoing challenges of maintaining user trust and the importance of transparency in AI development, which could have broader implications for the industry.",
-  "synthesizedAt": "2026-12-29T14:48:31.712Z",
+  "headline": "AI Security Breaches and Data Privacy Concerns Emerge as Top Industry Concerns",
+  "summary": "Recent security breaches and data privacy issues, including code theft from Google's Gemini models and data collection from Anthropic's Claude, highlight growing concerns about AI security and data privacy. These incidents are prompting developers and companies to reassess their AI practices and security measures.",
+  "whyItMatters": "These issues underscore the need for enhanced security protocols and transparency in AI development, affecting trust and adoption rates among users and developers.",
+  "synthesizedAt": "2026-12-29T17:55:46.141Z",
   "modelUsed": "qwen2.5:7b",
   "primaryArticle": {
-    "id": "the-decoder-https://the-decoder.com/?p=44953",
-    "title": "Anthropic Apologizes for Secretly Collecting Claude Users' Device Data, Vows to Delete",
-    "link": "https://the-decoder.com/anthropic-apologizes-for-secretly-collecting-claude-users-device-data-and-says-its-deleting-it/",
+    "id": "the-decoder-https://the-decoder.com/?p=44968",
+    "title": "Hacker Steals Code from Google's Gemini 4 Hydrogen and Carbon Models",
+    "link": "https://the-decoder.com/hacker-steals-code-from-two-of-googles-gemini-ai-models/",
     "sourceName": "The Decoder",
     "sourceId": "the-decoder",
-    "pubDate": "2026-12-29T14:02:07.000Z",
+    "pubDate": "2026-12-29T17:35:23.000Z",
     "badgeColor": "slate",
-    "angle": "Official Statement"
+    "angle": "Security Breach"
   },
   "supportingStories": [
+    {
+      "id": "the-decoder-https://the-decoder.com/?p=44953",
+      "title": "Anthropic Apologizes for Secretly Collecting Claude Users' Device Data, Vows to Delete",
+      "link": "https://the-decoder.com/anthropic-apologizes-for-secretly-collecting-claude-users-device-data-and-says-its-deleting-it/",
+      "sourceName": "The Decoder",
+      "sourceId": "the-decoder",
+      "pubDate": "2026-12-29T14:02:07.000Z",
+      "badgeColor": "slate",
+      "angle": "Data Privacy Controversy"
+    },
+    {
+      "id": "version2-https://ing.dk/artikel/anthropic-erkender-hoestede-data-om-claude-bruger-med-skjult-modul",
+      "title": "Anthropic Acknowledges Harvested Data on Claude Users with Hidden Module",
+      "link": "https://ing.dk/artikel/anthropic-erkender-hoestede-data-om-claude-bruger-med-skjult-modul",
+      "sourceName": "Version2 (Ingeniøren)",
+      "sourceId": "version2",
+      "pubDate": "2026-12-29T12:58:00.000Z",
+      "badgeColor": "red",
+      "angle": "Developer Sentiment"
+    },
     {
       "id": "latent-space-urn:latent-space:post:post_466a7d84-52c2-4272-bff5-069fb623ffea",
       "title": "Developer Sentiment Toward Anthropic Plummets as Claude Desktop Usage Drops",
@@ -22,27 +42,7 @@
       "sourceName": "Latent Space (Swyx & Alessio)",
       "sourceId": "latent-space",
       "pubDate": "2026-12-29T06:27:20.000Z",
-      "badgeColor": "pink",
-      "angle": "Developer Sentiment"
-    },
-    {
-      "id": "the-decoder-https://the-decoder.com/?p=44923",
-      "title": "Anthropic Faces Criticism Over Hidden Data Collection in Claude Desktop",
-      "link": "https://the-decoder.com/anthropic-faces-criticism-over-hidden-data-collection-in-claude-apps/",
-      "sourceName": "The Decoder",
-      "sourceId": "the-decoder",
-      "pubDate": "2026-12-28T15:38:17.000Z",
-      "badgeColor": "slate",
-      "angle": "Technical Details"
-    },
-    {
-      "id": "the-decoder-https://the-decoder.com/?p=44917",
-      "title": "AI Liability Shift: Users May Face Legal Consequences Despite Limited Control",
-      "link": "https://the-decoder.com/users-could-be-liable-for-what-ai-agents-do-even-when-they-have-little-control-over-them/",
-      "sourceName": "The Decoder",
-      "sourceId": "the-decoder",
-      "pubDate": "2026-12-28T15:14:57.000Z",
-      "badgeColor": "slate"
+      "badgeColor": "pink"
     }
   ]
 }
