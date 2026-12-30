@@ -1,39 +1,49 @@
 {
-  "headline": "AI Coding Agents Gain Autonomy, Boosting Efficiency and Security",
-  "summary": "Research and updates from Microsoft and Amazon highlight the growing trend of autonomous AI coding agents, which are performing better and are more cost-effective when allowed to operate without centralized management. This shift is reshaping developer workflows and security practices.",
-  "whyItMatters": "Autonomous AI coding agents can significantly enhance productivity and security by reducing human oversight and identifying potential vulnerabilities more effectively.",
-  "synthesizedAt": "2026-12-30T06:25:22.862Z",
+  "headline": "Gemini 4 Security Breach Sparks AI Code Transparency Debate",
+  "summary": "Google disclosed a significant security breach where an attacker accessed and stole code from its advanced Gemini 4 AI models. This incident has sparked a broader debate about the need for increased transparency and accountability in AI research and development.",
+  "whyItMatters": "It highlights the security risks associated with AI models and underscores the importance of transparency in AI practices to build trust and ensure ethical development.",
+  "synthesizedAt": "2026-12-30T09:28:34.523Z",
   "modelUsed": "qwen2.5:7b",
   "primaryArticle": {
-    "id": "the-decoder-https://the-decoder.com/?p=44936",
-    "title": "Microsoft Tests Show AI Coding Agents Perform Better and Cost Less Without Centralized Management",
-    "link": "https://the-decoder.com/ai-coding-agents-work-better-and-cheaper-when-you-fire-their-boss-microsoft-tests-suggest/",
+    "id": "the-decoder-https://the-decoder.com/?p=44968",
+    "title": "Hacker Steals Code from Google's Gemini 4 Hydrogen and Carbon Models",
+    "link": "https://the-decoder.com/hacker-steals-code-from-two-of-googles-gemini-ai-models/",
     "sourceName": "The Decoder",
     "sourceId": "the-decoder",
-    "pubDate": "2026-12-29T10:16:13.000Z",
+    "pubDate": "2026-12-29T17:35:23.000Z",
     "badgeColor": "slate",
-    "angle": "Research Findings"
+    "angle": "Official Release"
   },
   "supportingStories": [
     {
-      "id": "aws-ml-907b5b344824c3998f5f8f64a1fc9e72213679da",
-      "title": "Amazon Bedrock AgentCore Enables Unattended Coding Agents with Short-Lived, Revocable Access",
-      "link": "https://aws.amazon.com/blogs/machine-learning/no-human-no-browser-no-problem-governed-model-access-with-amazon-bedrock-agentcore/",
-      "sourceName": "AWS Machine Learning",
-      "sourceId": "aws-ml",
-      "pubDate": "2026-12-29T16:50:05.000Z",
-      "badgeColor": "amber",
-      "angle": "Product Launch"
+      "id": "wes-roth-yt:video:nawYK1_mJ4g",
+      "title": "Alphabet Accuses Unknown Attacker of Stealing Gemini 4 AI Code",
+      "link": "https://www.youtube.com/watch?v=nawYK1_mJ4g",
+      "sourceName": "Wes Roth",
+      "sourceId": "wes-roth",
+      "pubDate": "2026-12-30T02:07:31.000Z",
+      "badgeColor": "emerald",
+      "angle": "Industry Analysis"
     },
     {
-      "id": "latent-space-urn:latent-space:post:post_466a7d84-52c2-4272-bff5-069fb623ffea",
-      "title": "Developer Sentiment Toward Anthropic Plummets as Claude Desktop Usage Drops",
-      "link": "https://latent.space/p/ainews-declaude/",
-      "sourceName": "Latent Space (Swyx & Alessio)",
-      "sourceId": "latent-space",
-      "pubDate": "2026-12-29T06:27:20.000Z",
-      "badgeColor": "pink",
-      "angle": "Developer Sentiment"
+      "id": "the-decoder-https://the-decoder.com/?p=44953",
+      "title": "Anthropic Apologizes for Secretly Collecting Claude Users' Device Data, Vows to Delete",
+      "link": "https://the-decoder.com/anthropic-apologizes-for-secretly-collecting-claude-users-device-data-and-says-its-deleting-it/",
+      "sourceName": "The Decoder",
+      "sourceId": "the-decoder",
+      "pubDate": "2026-12-29T14:02:07.000Z",
+      "badgeColor": "slate",
+      "angle": "Critical Debate"
+    },
+    {
+      "id": "version2-https://ing.dk/artikel/anthropic-erkender-hoestede-data-om-claude-bruger-med-skjult-modul",
+      "title": "Anthropic Acknowledges Harvested Data on Claude Users with Hidden Module",
+      "link": "https://ing.dk/artikel/anthropic-erkender-hoestede-data-om-claude-bruger-med-skjult-modul",
+      "sourceName": "Version2 (Ingeniøren)",
+      "sourceId": "version2",
+      "pubDate": "2026-12-29T12:58:00.000Z",
+      "badgeColor": "red",
+      "angle": "Industry Analysis"
     }
   ]
 }
