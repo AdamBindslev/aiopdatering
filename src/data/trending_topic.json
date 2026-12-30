@@ -1,48 +1,48 @@
 {
-  "headline": "AI Model Theft Sparks Security Concerns and Industry Scrutiny",
-  "summary": "A series of security breaches, including the theft of code from Google's Gemini 4 models, has raised significant concerns about AI model security and prompted industry-wide scrutiny. These incidents highlight the vulnerabilities in AI model development and deployment.",
-  "whyItMatters": "These incidents underscore the critical need for robust security measures in AI development and could lead to stricter regulations and industry standards.",
-  "synthesizedAt": "2026-12-30T15:42:24.197Z",
+  "headline": "AI in the AM: METR Reports on Anthropic's Agent Monitoring and New Developments",
+  "summary": "METR's latest report on Anthropic highlights new developments in AI agent monitoring and training methods, signaling significant advancements in AI alignment and transparency. This trend is commanding attention as it impacts the broader AI industry's approach to safety and ethics.",
+  "whyItMatters": "It underscores the growing emphasis on transparency and safety in AI development, which could influence regulatory frameworks and industry standards.",
+  "synthesizedAt": "2026-12-30T18:50:10.109Z",
   "modelUsed": "qwen2.5:7b",
   "primaryArticle": {
-    "id": "the-decoder-https://the-decoder.com/?p=44968",
-    "title": "Hacker Steals Code from Google's Gemini 4 Hydrogen and Carbon Models",
-    "link": "https://the-decoder.com/alphabet-calls-the-gemini-code-theft-material-but-wont-say-whether-model-weights-were-stolen-too/",
-    "sourceName": "The Decoder",
-    "sourceId": "the-decoder",
-    "pubDate": "2026-12-30T10:08:23.000Z",
-    "badgeColor": "slate",
-    "angle": "Security Breach"
+    "id": "cognitive-revolution-yt:video:CQEJ4wqBpVs",
+    "title": "AI in the AM: METR Reports on Anthropic's Agent Monitoring and New Developments",
+    "link": "https://www.youtube.com/watch?v=CQEJ4wqBpVs",
+    "sourceName": "The Cognitive Revolution",
+    "sourceId": "cognitive-revolution",
+    "pubDate": "2026-12-30T16:48:05.000Z",
+    "badgeColor": "teal",
+    "angle": "Technical Deep Dive"
   },
   "supportingStories": [
     {
-      "id": "wes-roth-yt:video:nawYK1_mJ4g",
-      "title": "Alphabet Accuses Unknown Attacker of Stealing Gemini 4 AI Code",
-      "link": "https://www.youtube.com/watch?v=nawYK1_mJ4g",
-      "sourceName": "Wes Roth",
-      "sourceId": "wes-roth",
-      "pubDate": "2026-12-30T02:07:31.000Z",
-      "badgeColor": "emerald",
-      "angle": "Industry Response"
-    },
-    {
-      "id": "the-decoder-https://the-decoder.com/?p=45009",
-      "title": "ByteDance Unveils SeedWorld: A Programmable 4D World Model for Interactive Content Creation",
-      "link": "https://the-decoder.com/bytedance-launches-seedworld-a-programmable-world-model-for-creating-interactive-4d-worlds/",
+      "id": "the-decoder-https://the-decoder.com/?p=44961",
+      "title": "NEJM AI Introduces AI-Assisted Peer Review to Streamline Process",
+      "link": "https://the-decoder.com/medical-journal-nejm-ai-makes-ai-checks-a-standard-part-of-peer-review/",
       "sourceName": "The Decoder",
       "sourceId": "the-decoder",
-      "pubDate": "2026-12-30T14:46:24.000Z",
+      "pubDate": "2026-12-30T18:17:47.000Z",
       "badgeColor": "slate"
     },
     {
-      "id": "simon-willison-https://simonwillison.net/2026/Dec/30/helen-toner/",
-      "title": "Expert Calls for Clarity on Alleged Theft of Google Model Weights",
-      "link": "https://simonwillison.net/2026/Dec/30/helen-toner/",
-      "sourceName": "Simon Willison",
-      "sourceId": "simon-willison",
-      "pubDate": "2026-12-30T12:44:22.000Z",
-      "badgeColor": "green",
-      "angle": "Expert Analysis"
+      "id": "the-zvi-https://thezvi.substack.com/p/anthropic-and-alignment",
+      "title": "Anthropic Publishes Technical Reports on AI Alignment Strategies and Evaluations",
+      "link": "https://thezvi.substack.com/p/anthropic-and-alignment",
+      "sourceName": "Don't Worry About the Vase (Zvi)",
+      "sourceId": "the-zvi",
+      "pubDate": "2026-12-30T16:40:53.000Z",
+      "badgeColor": "emerald",
+      "angle": "Industry Analysis"
+    },
+    {
+      "id": "the-decoder-https://the-decoder.com/?p=44983",
+      "title": "Anthropic Enforces 30-Day Data Retention for Claude Opus 5.6 Despite Zero Data Retention Agreements",
+      "link": "https://the-decoder.com/anthropic-limits-zero-data-retention-for-businesses-using-claude-opus-5-6/",
+      "sourceName": "The Decoder",
+      "sourceId": "the-decoder",
+      "pubDate": "2026-12-30T11:21:33.000Z",
+      "badgeColor": "slate",
+      "angle": "Policy Impact"
     }
   ]
 }
