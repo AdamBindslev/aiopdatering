@@ -1,8 +1,8 @@
 {
-  "headline": "AI Coding Agents Outperform and Automate with Autonomous Access",
-  "summary": "Microsoft's research shows AI coding agents perform better and are more cost-effective when operating autonomously, while AWS introduces a Reuse Layer to preserve knowledge. These trends indicate a shift towards decentralized AI development and deployment.",
-  "whyItMatters": "This shift enhances developer autonomy and reduces costs, potentially redefining how AI models are built and managed in the industry.",
-  "synthesizedAt": "2026-12-30T03:15:26.213Z",
+  "headline": "AI Coding Agents Gain Autonomy, Boosting Efficiency and Security",
+  "summary": "Research and updates from Microsoft and Amazon highlight the growing trend of autonomous AI coding agents, which are performing better and are more cost-effective when allowed to operate without centralized management. This shift is reshaping developer workflows and security practices.",
+  "whyItMatters": "Autonomous AI coding agents can significantly enhance productivity and security by reducing human oversight and identifying potential vulnerabilities more effectively.",
+  "synthesizedAt": "2026-12-30T06:25:22.862Z",
   "modelUsed": "qwen2.5:7b",
   "primaryArticle": {
     "id": "the-decoder-https://the-decoder.com/?p=44936",
@@ -16,16 +16,6 @@
   },
   "supportingStories": [
     {
-      "id": "aws-ml-1f49902c3d3bfeaab846ce7daf8585d99b8d23a4",
-      "title": "AWS Introduces Reuse Layer to Mitigate Knowledge Loss in AI Projects",
-      "link": "https://aws.amazon.com/blogs/machine-learning/reuse-layer-what-compounds-when-ai-engineers-leave-the-room/",
-      "sourceName": "AWS Machine Learning",
-      "sourceId": "aws-ml",
-      "pubDate": "2026-12-29T16:52:04.000Z",
-      "badgeColor": "amber",
-      "angle": "Industry Innovation"
-    },
-    {
       "id": "aws-ml-907b5b344824c3998f5f8f64a1fc9e72213679da",
       "title": "Amazon Bedrock AgentCore Enables Unattended Coding Agents with Short-Lived, Revocable Access",
       "link": "https://aws.amazon.com/blogs/machine-learning/no-human-no-browser-no-problem-governed-model-access-with-amazon-bedrock-agentcore/",
@@ -34,6 +24,16 @@
       "pubDate": "2026-12-29T16:50:05.000Z",
       "badgeColor": "amber",
       "angle": "Product Launch"
+    },
+    {
+      "id": "latent-space-urn:latent-space:post:post_466a7d84-52c2-4272-bff5-069fb623ffea",
+      "title": "Developer Sentiment Toward Anthropic Plummets as Claude Desktop Usage Drops",
+      "link": "https://latent.space/p/ainews-declaude/",
+      "sourceName": "Latent Space (Swyx & Alessio)",
+      "sourceId": "latent-space",
+      "pubDate": "2026-12-29T06:27:20.000Z",
+      "badgeColor": "pink",
+      "angle": "Developer Sentiment"
     }
   ]
 }
