@@ -1,48 +1,39 @@
 {
-  "headline": "AI in the AM: METR Reports on Anthropic's Agent Monitoring and New Developments",
-  "summary": "METR's latest report on Anthropic highlights new developments in AI agent monitoring and training methods, signaling significant advancements in AI alignment and transparency. This trend is commanding attention as it impacts the broader AI industry's approach to safety and ethics.",
-  "whyItMatters": "It underscores the growing emphasis on transparency and safety in AI development, which could influence regulatory frameworks and industry standards.",
-  "synthesizedAt": "2026-12-30T18:50:10.109Z",
+  "headline": "AI-Driven Automation and Agent Deployment Gain Momentum",
+  "summary": "Senpex and Dropbox are among several companies deploying AI agents to streamline operations, showcasing the growing trend of automation and agent-based systems. This shift is driving industry adoption and setting new standards for efficiency.",
+  "whyItMatters": "It highlights the increasing reliance on AI agents for operational efficiency, which could transform how businesses and services are managed.",
+  "synthesizedAt": "2026-12-30T21:55:48.639Z",
   "modelUsed": "qwen2.5:7b",
   "primaryArticle": {
-    "id": "cognitive-revolution-yt:video:CQEJ4wqBpVs",
-    "title": "AI in the AM: METR Reports on Anthropic's Agent Monitoring and New Developments",
-    "link": "https://www.youtube.com/watch?v=CQEJ4wqBpVs",
-    "sourceName": "The Cognitive Revolution",
-    "sourceId": "cognitive-revolution",
-    "pubDate": "2026-12-30T16:48:05.000Z",
-    "badgeColor": "teal",
-    "angle": "Technical Deep Dive"
+    "id": "aws-ml-212f2d7e3a9d27d0fc3e653e97c0a37c6a0b06bc",
+    "title": "Senpex Deploys Self-Service Logistics Agent on Amazon Bedrock AgentCore",
+    "link": "https://aws.amazon.com/blogs/machine-learning/how-senpex-built-a-logistics-mcp-server-on-amazon-bedrock-agentcore/",
+    "sourceName": "AWS Machine Learning",
+    "sourceId": "aws-ml",
+    "pubDate": "2026-12-30T19:26:23.000Z",
+    "badgeColor": "amber",
+    "angle": "Industry Adoption"
   },
   "supportingStories": [
     {
-      "id": "the-decoder-https://the-decoder.com/?p=44961",
-      "title": "NEJM AI Introduces AI-Assisted Peer Review to Streamline Process",
-      "link": "https://the-decoder.com/medical-journal-nejm-ai-makes-ai-checks-a-standard-part-of-peer-review/",
-      "sourceName": "The Decoder",
-      "sourceId": "the-decoder",
-      "pubDate": "2026-12-30T18:17:47.000Z",
-      "badgeColor": "slate"
+      "id": "aws-ml-d648ddeb83fbe3c5786c464d7e5c9f1eb1217d2e",
+      "title": "Dropbox Automates Product Launch Readiness with AWS Quick",
+      "link": "https://aws.amazon.com/blogs/machine-learning/dropbox-transforms-product-launch-process-with-aws-quick/",
+      "sourceName": "AWS Machine Learning",
+      "sourceId": "aws-ml",
+      "pubDate": "2026-12-30T16:32:47.000Z",
+      "badgeColor": "amber",
+      "angle": "Case Study"
     },
     {
-      "id": "the-zvi-https://thezvi.substack.com/p/anthropic-and-alignment",
-      "title": "Anthropic Publishes Technical Reports on AI Alignment Strategies and Evaluations",
-      "link": "https://thezvi.substack.com/p/anthropic-and-alignment",
-      "sourceName": "Don't Worry About the Vase (Zvi)",
-      "sourceId": "the-zvi",
-      "pubDate": "2026-12-30T16:40:53.000Z",
-      "badgeColor": "emerald",
-      "angle": "Industry Analysis"
-    },
-    {
-      "id": "the-decoder-https://the-decoder.com/?p=44983",
-      "title": "Anthropic Enforces 30-Day Data Retention for Claude Opus 5.6 Despite Zero Data Retention Agreements",
-      "link": "https://the-decoder.com/anthropic-limits-zero-data-retention-for-businesses-using-claude-opus-5-6/",
-      "sourceName": "The Decoder",
-      "sourceId": "the-decoder",
-      "pubDate": "2026-12-30T11:21:33.000Z",
-      "badgeColor": "slate",
-      "angle": "Policy Impact"
+      "id": "aws-ml-e6f6b605727709f33d22e0a1f7cd0edffde60c4a",
+      "title": "AWS Quick User Group in Bengaluru: Ninety-Nine Attendees Rapidly Develop Working AI Apps",
+      "link": "https://aws.amazon.com/blogs/machine-learning/from-first-sign-in-to-working-app-aws-quick-user-group-bengaluru/",
+      "sourceName": "AWS Machine Learning",
+      "sourceId": "aws-ml",
+      "pubDate": "2026-12-30T16:30:52.000Z",
+      "badgeColor": "amber",
+      "angle": "User Group Impact"
     }
   ]
 }
