@@ -1,39 +1,39 @@
 {
-  "headline": "AI Transparency and Accountability Gain Momentum",
-  "summary": "Podcaster Dwarkesh and Meta's AI chief Alexandr Wang both advocate for increased transparency in AI models, reflecting a growing industry push for accountability and ethical practices. This trend is critical as AI systems become more pervasive.",
-  "whyItMatters": "Enhancing transparency and accountability is essential for building trust in AI technologies and ensuring they are developed and deployed responsibly.",
-  "synthesizedAt": "2026-12-30T00:09:28.456Z",
+  "headline": "AI Coding Agents Outperform and Automate with Autonomous Access",
+  "summary": "Microsoft's research shows AI coding agents perform better and are more cost-effective when operating autonomously, while AWS introduces a Reuse Layer to preserve knowledge. These trends indicate a shift towards decentralized AI development and deployment.",
+  "whyItMatters": "This shift enhances developer autonomy and reduces costs, potentially redefining how AI models are built and managed in the industry.",
+  "synthesizedAt": "2026-12-30T03:15:26.213Z",
   "modelUsed": "qwen2.5:7b",
   "primaryArticle": {
-    "id": "dwarkesh-podcast-yt:video:e6GHlIMnPZ4",
-    "title": "Podcaster Calls for Compulsory Model Transparency in AI Labs",
-    "link": "https://www.youtube.com/shorts/e6GHlIMnPZ4",
-    "sourceName": "Dwarkesh Podcast",
-    "sourceId": "dwarkesh-podcast",
-    "pubDate": "2026-12-29T23:10:53.000Z",
-    "badgeColor": "indigo",
-    "angle": "Call for Transparency"
+    "id": "the-decoder-https://the-decoder.com/?p=44936",
+    "title": "Microsoft Tests Show AI Coding Agents Perform Better and Cost Less Without Centralized Management",
+    "link": "https://the-decoder.com/ai-coding-agents-work-better-and-cheaper-when-you-fire-their-boss-microsoft-tests-suggest/",
+    "sourceName": "The Decoder",
+    "sourceId": "the-decoder",
+    "pubDate": "2026-12-29T10:16:13.000Z",
+    "badgeColor": "slate",
+    "angle": "Research Findings"
   },
   "supportingStories": [
     {
-      "id": "techcrunch-ai-https://techcrunch.com/?p=3203884",
-      "title": "Meta's Chief AI Officer Reveals Darker Reality Behind Public Optimism",
-      "link": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
-      "sourceName": "TechCrunch – AI",
-      "sourceId": "techcrunch-ai",
-      "pubDate": "2026-12-30T00:02:26.000Z",
-      "badgeColor": "emerald",
-      "angle": "Industry Concerns"
+      "id": "aws-ml-1f49902c3d3bfeaab846ce7daf8585d99b8d23a4",
+      "title": "AWS Introduces Reuse Layer to Mitigate Knowledge Loss in AI Projects",
+      "link": "https://aws.amazon.com/blogs/machine-learning/reuse-layer-what-compounds-when-ai-engineers-leave-the-room/",
+      "sourceName": "AWS Machine Learning",
+      "sourceId": "aws-ml",
+      "pubDate": "2026-12-29T16:52:04.000Z",
+      "badgeColor": "amber",
+      "angle": "Industry Innovation"
     },
     {
-      "id": "the-decoder-https://the-decoder.com/?p=44971",
-      "title": "Anonymous Author Posts AI-Assisted Proof of Part of the Langlands Program on GitHub",
-      "link": "https://the-decoder.com/someone-may-have-proved-part-of-the-grand-unified-theory-of-mathematics-with-ai/",
-      "sourceName": "The Decoder",
-      "sourceId": "the-decoder",
-      "pubDate": "2026-12-29T19:06:07.000Z",
-      "badgeColor": "slate",
-      "angle": "AI-Assisted Research"
+      "id": "aws-ml-907b5b344824c3998f5f8f64a1fc9e72213679da",
+      "title": "Amazon Bedrock AgentCore Enables Unattended Coding Agents with Short-Lived, Revocable Access",
+      "link": "https://aws.amazon.com/blogs/machine-learning/no-human-no-browser-no-problem-governed-model-access-with-amazon-bedrock-agentcore/",
+      "sourceName": "AWS Machine Learning",
+      "sourceId": "aws-ml",
+      "pubDate": "2026-12-29T16:50:05.000Z",
+      "badgeColor": "amber",
+      "angle": "Product Launch"
     }
   ]
 }
