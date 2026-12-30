@@ -1,39 +1,48 @@
 {
-  "headline": "Anthropic Data Collection Controversy Rocks AI Community",
-  "summary": "Anthropic has faced significant backlash after secretly collecting device data from Claude users through a hidden module, leading to an apology and data deletion. This incident highlights concerns over user privacy and data security in AI development.",
-  "whyItMatters": "The controversy underscores the importance of transparency and user consent in AI development, potentially setting new standards for data handling practices.",
-  "synthesizedAt": "2026-12-30T12:36:01.457Z",
+  "headline": "AI Model Theft Sparks Security Concerns and Industry Scrutiny",
+  "summary": "A series of security breaches, including the theft of code from Google's Gemini 4 models, has raised significant concerns about AI model security and prompted industry-wide scrutiny. These incidents highlight the vulnerabilities in AI model development and deployment.",
+  "whyItMatters": "These incidents underscore the critical need for robust security measures in AI development and could lead to stricter regulations and industry standards.",
+  "synthesizedAt": "2026-12-30T15:42:24.197Z",
   "modelUsed": "qwen2.5:7b",
   "primaryArticle": {
-    "id": "the-decoder-https://the-decoder.com/?p=44983",
-    "title": "Anthropic Enforces 30-Day Data Retention for Claude Opus 5.6 Despite Zero Data Retention Agreements",
-    "link": "https://the-decoder.com/anthropic-limits-zero-data-retention-for-businesses-using-claude-opus-5-6/",
+    "id": "the-decoder-https://the-decoder.com/?p=44968",
+    "title": "Hacker Steals Code from Google's Gemini 4 Hydrogen and Carbon Models",
+    "link": "https://the-decoder.com/alphabet-calls-the-gemini-code-theft-material-but-wont-say-whether-model-weights-were-stolen-too/",
     "sourceName": "The Decoder",
     "sourceId": "the-decoder",
-    "pubDate": "2026-12-30T11:21:33.000Z",
+    "pubDate": "2026-12-30T10:08:23.000Z",
     "badgeColor": "slate",
-    "angle": "Data Privacy Breach"
+    "angle": "Security Breach"
   },
   "supportingStories": [
     {
-      "id": "the-decoder-https://the-decoder.com/?p=44953",
-      "title": "Anthropic Apologizes for Secretly Collecting Claude Users' Device Data, Vows to Delete",
-      "link": "https://the-decoder.com/anthropic-apologizes-for-secretly-collecting-claude-users-device-data-and-says-its-deleting-it/",
-      "sourceName": "The Decoder",
-      "sourceId": "the-decoder",
-      "pubDate": "2026-12-29T14:02:07.000Z",
-      "badgeColor": "slate",
-      "angle": "Official Response"
+      "id": "wes-roth-yt:video:nawYK1_mJ4g",
+      "title": "Alphabet Accuses Unknown Attacker of Stealing Gemini 4 AI Code",
+      "link": "https://www.youtube.com/watch?v=nawYK1_mJ4g",
+      "sourceName": "Wes Roth",
+      "sourceId": "wes-roth",
+      "pubDate": "2026-12-30T02:07:31.000Z",
+      "badgeColor": "emerald",
+      "angle": "Industry Response"
     },
     {
-      "id": "version2-https://ing.dk/artikel/anthropic-erkender-hoestede-data-om-claude-bruger-med-skjult-modul",
-      "title": "Anthropic Acknowledges Harvested Data on Claude Users with Hidden Module",
-      "link": "https://ing.dk/artikel/anthropic-erkender-hoestede-data-om-claude-bruger-med-skjult-modul",
-      "sourceName": "Version2 (Ingeniøren)",
-      "sourceId": "version2",
-      "pubDate": "2026-12-29T12:58:00.000Z",
-      "badgeColor": "red",
-      "angle": "Industry Reaction"
+      "id": "the-decoder-https://the-decoder.com/?p=45009",
+      "title": "ByteDance Unveils SeedWorld: A Programmable 4D World Model for Interactive Content Creation",
+      "link": "https://the-decoder.com/bytedance-launches-seedworld-a-programmable-world-model-for-creating-interactive-4d-worlds/",
+      "sourceName": "The Decoder",
+      "sourceId": "the-decoder",
+      "pubDate": "2026-12-30T14:46:24.000Z",
+      "badgeColor": "slate"
+    },
+    {
+      "id": "simon-willison-https://simonwillison.net/2026/Dec/30/helen-toner/",
+      "title": "Expert Calls for Clarity on Alleged Theft of Google Model Weights",
+      "link": "https://simonwillison.net/2026/Dec/30/helen-toner/",
+      "sourceName": "Simon Willison",
+      "sourceId": "simon-willison",
+      "pubDate": "2026-12-30T12:44:22.000Z",
+      "badgeColor": "green",
+      "angle": "Expert Analysis"
     }
   ]
 }
