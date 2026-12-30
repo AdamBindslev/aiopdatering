@@ -1,30 +1,20 @@
 {
-  "headline": "Gemini 4 Security Breach Sparks AI Code Transparency Debate",
-  "summary": "Google disclosed a significant security breach where an attacker accessed and stole code from its advanced Gemini 4 AI models. This incident has sparked a broader debate about the need for increased transparency and accountability in AI research and development.",
-  "whyItMatters": "It highlights the security risks associated with AI models and underscores the importance of transparency in AI practices to build trust and ensure ethical development.",
-  "synthesizedAt": "2026-12-30T09:28:34.523Z",
+  "headline": "Anthropic Data Collection Controversy Rocks AI Community",
+  "summary": "Anthropic has faced significant backlash after secretly collecting device data from Claude users through a hidden module, leading to an apology and data deletion. This incident highlights concerns over user privacy and data security in AI development.",
+  "whyItMatters": "The controversy underscores the importance of transparency and user consent in AI development, potentially setting new standards for data handling practices.",
+  "synthesizedAt": "2026-12-30T12:36:01.457Z",
   "modelUsed": "qwen2.5:7b",
   "primaryArticle": {
-    "id": "the-decoder-https://the-decoder.com/?p=44968",
-    "title": "Hacker Steals Code from Google's Gemini 4 Hydrogen and Carbon Models",
-    "link": "https://the-decoder.com/hacker-steals-code-from-two-of-googles-gemini-ai-models/",
+    "id": "the-decoder-https://the-decoder.com/?p=44983",
+    "title": "Anthropic Enforces 30-Day Data Retention for Claude Opus 5.6 Despite Zero Data Retention Agreements",
+    "link": "https://the-decoder.com/anthropic-limits-zero-data-retention-for-businesses-using-claude-opus-5-6/",
     "sourceName": "The Decoder",
     "sourceId": "the-decoder",
-    "pubDate": "2026-12-29T17:35:23.000Z",
+    "pubDate": "2026-12-30T11:21:33.000Z",
     "badgeColor": "slate",
-    "angle": "Official Release"
+    "angle": "Data Privacy Breach"
   },
   "supportingStories": [
-    {
-      "id": "wes-roth-yt:video:nawYK1_mJ4g",
-      "title": "Alphabet Accuses Unknown Attacker of Stealing Gemini 4 AI Code",
-      "link": "https://www.youtube.com/watch?v=nawYK1_mJ4g",
-      "sourceName": "Wes Roth",
-      "sourceId": "wes-roth",
-      "pubDate": "2026-12-30T02:07:31.000Z",
-      "badgeColor": "emerald",
-      "angle": "Industry Analysis"
-    },
     {
       "id": "the-decoder-https://the-decoder.com/?p=44953",
       "title": "Anthropic Apologizes for Secretly Collecting Claude Users' Device Data, Vows to Delete",
@@ -33,7 +23,7 @@
       "sourceId": "the-decoder",
       "pubDate": "2026-12-29T14:02:07.000Z",
       "badgeColor": "slate",
-      "angle": "Critical Debate"
+      "angle": "Official Response"
     },
     {
       "id": "version2-https://ing.dk/artikel/anthropic-erkender-hoestede-data-om-claude-bruger-med-skjult-modul",
@@ -43,7 +33,7 @@
       "sourceId": "version2",
       "pubDate": "2026-12-29T12:58:00.000Z",
       "badgeColor": "red",
-      "angle": "Industry Analysis"
+      "angle": "Industry Reaction"
     }
   ]
 }
