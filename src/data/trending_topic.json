@@ -1,49 +1,39 @@
 {
-  "headline": "AI Security Breaches and Vulnerabilities Spark Widespread Concern",
-  "summary": "Recent security breaches and vulnerabilities in AI models, including code theft and data retention policy changes, have raised significant concerns across the industry. These incidents highlight the urgent need for enhanced security measures and transparency in AI development.",
-  "whyItMatters": "These issues underscore the critical need for robust security practices and transparent data handling policies, which are essential for maintaining user trust and ensuring the safe deployment of AI technologies.",
-  "synthesizedAt": "2026-12-31T13:29:49.304Z",
+  "headline": "Open-Source AI Models Gain Momentum, Challenge Proprietary Systems",
+  "summary": "A surge in open-source AI models, such as Anthropic's Claude and Alibaba's Qwen, is demonstrating competitive capabilities with proprietary systems. This trend is driving local AI agent deployment and potentially reducing reliance on closed platforms.",
+  "whyItMatters": "It broadens access to advanced AI capabilities and could disrupt the market by offering more affordable alternatives to proprietary solutions.",
+  "synthesizedAt": "2026-12-31T16:36:52.214Z",
   "modelUsed": "qwen2.5:7b",
   "primaryArticle": {
-    "id": "the-decoder-https://the-decoder.com/?p=44968",
-    "title": "Hacker Steals Code from Google's Gemini 4 Hydrogen and Carbon Models",
-    "link": "https://the-decoder.com/alphabet-calls-the-gemini-code-theft-material-but-wont-say-whether-model-weights-were-stolen-too/",
+    "id": "the-decoder-https://the-decoder.com/?p=44781",
+    "title": "Anthropic Mathematician Levent Alpöge Proves Riemann Hypothesis with Claude, Reflecting on the Implications of AI in Mathematical Proofs",
+    "link": "https://the-decoder.com/thinking-in-the-age-of-its-technological-reproducibility/",
     "sourceName": "The Decoder",
     "sourceId": "the-decoder",
-    "pubDate": "2026-12-30T10:08:23.000Z",
+    "pubDate": "2026-12-31T13:59:56.000Z",
     "badgeColor": "slate",
-    "angle": "Primary Source"
+    "angle": "Official Release"
   },
   "supportingStories": [
     {
-      "id": "the-decoder-https://the-decoder.com/?p=45060",
-      "title": "Single Word Change Reveals AI Detection Vulnerabilities in Pangram",
-      "link": "https://the-decoder.com/changing-one-word-flips-ai-detector-pangrams-verdict-from-100-percent-ai-to-fully-human/",
-      "sourceName": "The Decoder",
-      "sourceId": "the-decoder",
-      "pubDate": "2026-12-31T12:33:29.000Z",
-      "badgeColor": "slate",
-      "angle": "Security Breach"
+      "id": "latent-space-urn:latent-space:post:post_1e406239-0572-45de-b54d-de140114b2f0",
+      "title": "Alibaba Releases Advanced Qwen Image 3.5 and Qwen Audio 4 TTS Models, Closing Open Access",
+      "link": "https://latent.space/p/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-5-and-qwen-audio-4-but-no-lo/",
+      "sourceName": "Latent Space (Swyx & Alessio)",
+      "sourceId": "latent-space",
+      "pubDate": "2026-12-31T06:33:49.000Z",
+      "badgeColor": "pink",
+      "angle": "Technical Deep Dive"
     },
     {
-      "id": "the-decoder-https://the-decoder.com/?p=44983",
-      "title": "Anthropic Enforces 30-Day Data Retention for Claude Opus 5.6 Despite Zero Data Retention Agreements",
-      "link": "https://the-decoder.com/anthropic-limits-zero-data-retention-for-businesses-using-claude-opus-5-6/",
+      "id": "the-decoder-https://the-decoder.com/?p=44990",
+      "title": "Alibaba Unveils Qwen-Image-3.5: Enhanced AI Model for Robust Image Editing",
+      "link": "https://the-decoder.com/alibaba-says-qwen-image-3-5-can-preserve-image-details-through-hundreds-of-edits/",
       "sourceName": "The Decoder",
       "sourceId": "the-decoder",
-      "pubDate": "2026-12-30T11:21:33.000Z",
+      "pubDate": "2026-12-30T13:26:54.000Z",
       "badgeColor": "slate",
-      "angle": "Data Retention Policy"
-    },
-    {
-      "id": "wes-roth-yt:video:nawYK1_mJ4g",
-      "title": "Alphabet Accuses Unknown Attacker of Stealing Gemini 4 AI Code",
-      "link": "https://www.youtube.com/watch?v=nawYK1_mJ4g",
-      "sourceName": "Wes Roth",
-      "sourceId": "wes-roth",
-      "pubDate": "2026-12-30T02:07:31.000Z",
-      "badgeColor": "emerald",
-      "angle": "Industry Response"
+      "angle": "Industry Analysis"
     }
   ]
 }
