@@ -1,39 +1,29 @@
 {
-  "headline": "AI Agents Automate Healthcare Billing, Highlighting Industry Transformation",
-  "summary": "General Catalyst has acquired a hospital system to test AI agents in healthcare, automating billing processes. This move signals a significant shift towards AI-driven automation in the healthcare sector, potentially reducing costs and improving efficiency.",
-  "whyItMatters": "It underscores the growing importance of AI in healthcare and the potential for AI agents to transform traditional business processes, driving innovation and cost savings.",
-  "synthesizedAt": "2026-12-31T04:08:58.084Z",
+  "headline": "Alibaba's Open-Access AI Models Spark Global Industry Shift",
+  "summary": "Alibaba has released advanced AI models, Qwen Image 3.5 and Qwen Audio 4, which are challenging proprietary models and opening up advanced AI capabilities to a broader audience. This move is driving a significant shift towards more accessible AI technologies.",
+  "whyItMatters": "It broadens access to cutting-edge AI technologies, potentially reducing the dominance of closed proprietary platforms and fostering innovation across various sectors.",
+  "synthesizedAt": "2026-12-31T07:16:16.473Z",
   "modelUsed": "qwen2.5:7b",
   "primaryArticle": {
-    "id": "latent-space-urn:latent-space:post:post_79227297-35fe-49ad-b0bc-d6cc34b3744a",
-    "title": "AI Agents Revolutionize Healthcare Billing: A Test Bed for General Catalyst",
-    "link": "https://latent.space/p/how-ai-agents-are-transforming-healthcare-dhruv-parthasarathy-commure/",
+    "id": "latent-space-urn:latent-space:post:post_1e406239-0572-45de-b54d-de140114b2f0",
+    "title": "Alibaba Releases Advanced Qwen Image 3.5 and Qwen Audio 4 TTS Models, Closing Open Access",
+    "link": "https://latent.space/p/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-5-and-qwen-audio-4-but-no-lo/",
     "sourceName": "Latent Space (Swyx & Alessio)",
     "sourceId": "latent-space",
-    "pubDate": "2026-12-30T22:45:31.000Z",
+    "pubDate": "2026-12-31T06:33:49.000Z",
     "badgeColor": "pink",
-    "angle": "Industry Analysis"
+    "angle": "Official Release"
   },
   "supportingStories": [
     {
-      "id": "aws-ml-0910bd8fd98f74d154e7cdaa2e648b43947fcea8",
-      "title": "Amazon SageMaker Launches Optimized Generative AI Inference Recommendations for HyperPod Clusters",
-      "link": "https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-optimized-generative-ai-inference-recommendations-are-now-available-on-your-amazon-sagemaker-hyperpod-clusters/",
-      "sourceName": "AWS Machine Learning",
-      "sourceId": "aws-ml",
-      "pubDate": "2026-12-30T23:30:18.000Z",
-      "badgeColor": "amber",
-      "angle": "Official Release"
-    },
-    {
-      "id": "aws-ml-212f2d7e3a9d27d0fc3e653e97c0a37c6a0b06bc",
-      "title": "Senpex Deploys Self-Service Logistics Agent on Amazon Bedrock AgentCore",
-      "link": "https://aws.amazon.com/blogs/machine-learning/how-senpex-built-a-logistics-mcp-server-on-amazon-bedrock-agentcore/",
-      "sourceName": "AWS Machine Learning",
-      "sourceId": "aws-ml",
-      "pubDate": "2026-12-30T19:26:23.000Z",
-      "badgeColor": "amber",
-      "angle": "Case Study"
+      "id": "the-decoder-https://the-decoder.com/?p=44990",
+      "title": "Alibaba Unveils Qwen-Image-3.5: Enhanced AI Model for Robust Image Editing",
+      "link": "https://the-decoder.com/alibaba-says-qwen-image-3-5-can-preserve-image-details-through-hundreds-of-edits/",
+      "sourceName": "The Decoder",
+      "sourceId": "the-decoder",
+      "pubDate": "2026-12-30T13:26:54.000Z",
+      "badgeColor": "slate",
+      "angle": "Technical Deep Dive"
     },
     {
       "id": "the-decoder-https://the-decoder.com/?p=45029",
@@ -43,7 +33,7 @@
       "sourceId": "the-decoder",
       "pubDate": "2026-12-30T16:38:56.000Z",
       "badgeColor": "slate",
-      "angle": "Policy Impact"
+      "angle": "Industry Impact"
     }
   ]
 }
