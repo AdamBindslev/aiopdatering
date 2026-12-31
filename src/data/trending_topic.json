@@ -1,8 +1,8 @@
 {
-  "headline": "AI Model Security Breaches Spark Widespread Concern",
-  "summary": "Recent security breaches at Google and Anthropic have raised significant concerns about the safety and integrity of AI models. These incidents have sparked debates on data privacy and the need for stronger security measures in the AI industry.",
-  "whyItMatters": "These breaches highlight the vulnerabilities in AI model security and could lead to stricter regulations and increased investment in cybersecurity measures.",
-  "synthesizedAt": "2026-12-31T10:23:23.230Z",
+  "headline": "AI Security Breaches and Vulnerabilities Spark Widespread Concern",
+  "summary": "Recent security breaches and vulnerabilities in AI models, including code theft and data retention policy changes, have raised significant concerns across the industry. These incidents highlight the urgent need for enhanced security measures and transparency in AI development.",
+  "whyItMatters": "These issues underscore the critical need for robust security practices and transparent data handling policies, which are essential for maintaining user trust and ensuring the safe deployment of AI technologies.",
+  "synthesizedAt": "2026-12-31T13:29:49.304Z",
   "modelUsed": "qwen2.5:7b",
   "primaryArticle": {
     "id": "the-decoder-https://the-decoder.com/?p=44968",
@@ -12,28 +12,18 @@
     "sourceId": "the-decoder",
     "pubDate": "2026-12-30T10:08:23.000Z",
     "badgeColor": "slate",
-    "angle": "Security Breach"
+    "angle": "Primary Source"
   },
   "supportingStories": [
     {
-      "id": "the-decoder-https://the-decoder.com/?p=45038",
-      "title": "SpaceXSI Allegedly Trained Grok Using Anthropic's Models Despite Access Cuts",
-      "link": "https://the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers/",
+      "id": "the-decoder-https://the-decoder.com/?p=45060",
+      "title": "Single Word Change Reveals AI Detection Vulnerabilities in Pangram",
+      "link": "https://the-decoder.com/changing-one-word-flips-ai-detector-pangrams-verdict-from-100-percent-ai-to-fully-human/",
       "sourceName": "The Decoder",
       "sourceId": "the-decoder",
-      "pubDate": "2026-12-30T17:35:15.000Z",
+      "pubDate": "2026-12-31T12:33:29.000Z",
       "badgeColor": "slate",
-      "angle": "Alleged Misuse"
-    },
-    {
-      "id": "simon-willison-https://simonwillison.net/2026/Dec/30/helen-toner/",
-      "title": "Expert Calls for Clarity on Alleged Theft of Google Model Weights",
-      "link": "https://simonwillison.net/2026/Dec/30/helen-toner/",
-      "sourceName": "Simon Willison",
-      "sourceId": "simon-willison",
-      "pubDate": "2026-12-30T12:44:22.000Z",
-      "badgeColor": "green",
-      "angle": "Industry Reaction"
+      "angle": "Security Breach"
     },
     {
       "id": "the-decoder-https://the-decoder.com/?p=44983",
@@ -43,7 +33,7 @@
       "sourceId": "the-decoder",
       "pubDate": "2026-12-30T11:21:33.000Z",
       "badgeColor": "slate",
-      "angle": "Company Policy"
+      "angle": "Data Retention Policy"
     },
     {
       "id": "wes-roth-yt:video:nawYK1_mJ4g",
@@ -52,7 +42,8 @@
       "sourceName": "Wes Roth",
       "sourceId": "wes-roth",
       "pubDate": "2026-12-30T02:07:31.000Z",
-      "badgeColor": "emerald"
+      "badgeColor": "emerald",
+      "angle": "Industry Response"
     }
   ]
 }
