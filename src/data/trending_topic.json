@@ -1,39 +1,48 @@
 {
-  "headline": "AI Agents Transform Healthcare Billing and Operational Efficiency",
-  "summary": "AI agents are revolutionizing healthcare billing processes through automation, as seen in General Catalyst's acquisition of a hospital system to test these agents. This trend highlights the growing importance of AI in streamlining operations and reducing costs across industries.",
-  "whyItMatters": "It underscores the potential of AI agents to significantly enhance operational efficiency and reduce human labor in complex, high-volume processes like healthcare billing.",
-  "synthesizedAt": "2026-12-31T19:43:23.454Z",
+  "headline": "AI-Driven Mathematical Proofs and Hypotheses Challenge Traditional Boundaries",
+  "summary": "Mathematicians and AI are collaborating to prove long-standing conjectures and generate novel hypotheses, pushing the boundaries of traditional mathematical research. This trend is gaining significant attention as it demonstrates the potential of AI in advancing mathematical knowledge.",
+  "whyItMatters": "It highlights the growing importance of AI in scientific research and could lead to new methodologies and tools for mathematicians and researchers.",
+  "synthesizedAt": "2026-12-31T22:49:40.086Z",
   "modelUsed": "qwen2.5:7b",
   "primaryArticle": {
-    "id": "latent-space-urn:latent-space:post:post_79227297-35fe-49ad-b0bc-d6cc34b3744a",
-    "title": "AI Agents Revolutionize Healthcare Billing: A Test Bed for General Catalyst",
-    "link": "https://latent.space/p/how-ai-agents-are-transforming-healthcare-dhruv-parthasarathy-commure/",
-    "sourceName": "Latent Space (Swyx & Alessio)",
-    "sourceId": "latent-space",
-    "pubDate": "2026-12-30T22:45:31.000Z",
-    "badgeColor": "pink",
-    "angle": "Industry Impact"
+    "id": "the-decoder-https://the-decoder.com/?p=44781",
+    "title": "Anthropic Mathematician Levent Alpöge Proves Riemann Hypothesis with Claude, Reflecting on the Implications of AI in Mathematical Proofs",
+    "link": "https://the-decoder.com/thinking-in-the-age-of-its-technological-reproducibility/",
+    "sourceName": "The Decoder",
+    "sourceId": "the-decoder",
+    "pubDate": "2026-12-31T13:59:56.000Z",
+    "badgeColor": "slate",
+    "angle": "Proof Breakthrough"
   },
   "supportingStories": [
     {
-      "id": "aws-ml-212f2d7e3a9d27d0fc3e653e97c0a37c6a0b06bc",
-      "title": "Senpex Deploys Self-Service Logistics Agent on Amazon Bedrock AgentCore",
-      "link": "https://aws.amazon.com/blogs/machine-learning/how-senpex-built-a-logistics-mcp-server-on-amazon-bedrock-agentcore/",
-      "sourceName": "AWS Machine Learning",
-      "sourceId": "aws-ml",
-      "pubDate": "2026-12-30T19:26:23.000Z",
-      "badgeColor": "amber",
-      "angle": "Case Study"
+      "id": "latent-space-urn:latent-space:post:pod_ep_01a2ce05-ad66-75b9-b1f7-30f7b7935193",
+      "title": "JavaScript Expert Reflects on Year in Review, Shares Insights on Luck and Viral Success",
+      "link": "https://latent.space/p/2026-recap/",
+      "sourceName": "Latent Space (Swyx & Alessio)",
+      "sourceId": "latent-space",
+      "pubDate": "2026-12-31T21:37:40.000Z",
+      "badgeColor": "pink"
     },
     {
-      "id": "the-decoder-https://the-decoder.com/?p=45029",
-      "title": "South Korea Allows Government Employees to Disregard AI Agents Amid Rising Usage",
-      "link": "https://the-decoder.com/when-ai-agents-call-south-korea-says-its-ok-to-hang-up/",
+      "id": "the-decoder-https://the-decoder.com/?p=44690",
+      "title": "Critics Question AI-Generated Hypothesis in Biological Research",
+      "link": "https://the-decoder.com/claude-made-a-biology-problem-more-complicated-than-it-needed-to-be-critics-say/",
       "sourceName": "The Decoder",
       "sourceId": "the-decoder",
-      "pubDate": "2026-12-30T16:38:56.000Z",
+      "pubDate": "2026-12-31T13:31:12.000Z",
       "badgeColor": "slate",
-      "angle": "Regulatory Response"
+      "angle": "Critical Debate"
+    },
+    {
+      "id": "ml-street-talk-yt:video:o7fdin8w5jw",
+      "title": "Subbarao Kambhampati Explores Deliberately Wrong Reasoning in AI Models",
+      "link": "https://www.youtube.com/shorts/o7fdin8w5jw",
+      "sourceName": "Machine Learning Street Talk",
+      "sourceId": "ml-street-talk",
+      "pubDate": "2026-12-31T07:31:49.000Z",
+      "badgeColor": "violet",
+      "angle": "Methodological Experimentation"
     }
   ]
 }
