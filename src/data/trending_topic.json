@@ -1,18 +1,18 @@
 {
-  "headline": "Grok 5 Dominates AI Rankings, Reshaping Industry Landscape",
-  "summary": "Grok 5 has surpassed Neon in the FrontierRSI rankings, securing the top spot overall and leading in knowledge work and AI research. This performance highlights the growing competitiveness of open-source models and their potential to disrupt the AI market.",
-  "whyItMatters": "It underscores the increasing importance of open-source AI models and their impact on industry standards and developer choices.",
-  "synthesizedAt": "2027-01-01T08:10:01.220Z",
+  "headline": "OpenAI Desktop App Continues to Transmit Local Code Despite Privacy Settings",
+  "summary": "Despite users opting out of analytics, OpenAI's desktop application for ChatGPT and Codex has been sending local code changes and project files to an unknown server. This privacy breach is causing significant backlash and raising concerns about data security and user trust.",
+  "whyItMatters": "This incident highlights critical privacy and security issues in AI applications, potentially leading to regulatory scrutiny and changes in user trust and adoption.",
+  "synthesizedAt": "2027-01-01T11:16:52.526Z",
   "modelUsed": "qwen2.5:7b",
   "primaryArticle": {
-    "id": "latent-space-urn:latent-space:post:post_c9eb8267-8b16-4049-873c-5ec71bede16f",
-    "title": "Grok 5 Surpasses Neon in FrontierRSI Rankings, Dominates Knowledge Work and AI Research",
-    "link": "https://latent.space/p/ainews-grok-5/",
-    "sourceName": "Latent Space (Swyx & Alessio)",
-    "sourceId": "latent-space",
-    "pubDate": "2027-01-01T02:03:22.000Z",
-    "badgeColor": "pink",
-    "angle": "Industry Analysis"
+    "id": "the-decoder-https://the-decoder.com/?p=45084",
+    "title": "OpenAI Desktop App Continues to Transmit Local Code Despite Privacy Settings",
+    "link": "https://the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs/",
+    "sourceName": "The Decoder",
+    "sourceId": "the-decoder",
+    "pubDate": "2027-01-01T09:01:47.000Z",
+    "badgeColor": "slate",
+    "angle": "Privacy Breach"
   },
   "supportingStories": [
     {
@@ -26,14 +26,24 @@
       "angle": "Data Leak"
     },
     {
-      "id": "simon-willison-https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
-      "title": "SpaceX Super Intelligence Renames and Releases Grok 5, River-1-Base Models",
-      "link": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
-      "sourceName": "Simon Willison",
-      "sourceId": "simon-willison",
-      "pubDate": "2026-12-31T23:33:36.000Z",
-      "badgeColor": "green",
-      "angle": "Official Release"
+      "id": "the-zvi-https://thezvi.substack.com/p/ai-201-deepmind-hacked",
+      "title": "AI #201: DeepMind Hacked - A Quiet Week Ends with a Security Concern",
+      "link": "https://thezvi.substack.com/p/ai-201-deepmind-hacked",
+      "sourceName": "Don't Worry About the Vase (Zvi)",
+      "sourceId": "the-zvi",
+      "pubDate": "2026-12-31T15:46:06.000Z",
+      "badgeColor": "emerald",
+      "angle": "Security Incident"
+    },
+    {
+      "id": "the-decoder-https://the-decoder.com/?p=45055",
+      "title": "Anthropic Reinforces Security Posture Amid Hacker Attempts, Pledges Top Priority",
+      "link": "https://the-decoder.com/anthropic-fends-off-hackers-as-ceo-dario-amodei-pledges-to-make-security-its-top-priority/",
+      "sourceName": "The Decoder",
+      "sourceId": "the-decoder",
+      "pubDate": "2026-12-31T11:07:55.000Z",
+      "badgeColor": "slate",
+      "angle": "Security Response"
     }
   ]
 }
