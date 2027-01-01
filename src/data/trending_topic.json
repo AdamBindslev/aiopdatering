@@ -1,8 +1,8 @@
 {
-  "headline": "AI-Driven Mathematical Proofs and Hypotheses Challenge Traditional Boundaries",
-  "summary": "Mathematicians and AI are collaborating to prove long-standing conjectures and generate novel hypotheses, pushing the boundaries of traditional mathematical research. This trend is gaining significant attention as it demonstrates the potential of AI in advancing mathematical knowledge.",
-  "whyItMatters": "It highlights the growing importance of AI in scientific research and could lead to new methodologies and tools for mathematicians and researchers.",
-  "synthesizedAt": "2026-12-31T22:49:40.086Z",
+  "headline": "AI-Generated Mathematical Proofs Challenge Traditional Boundaries",
+  "summary": "Mathematician Levent Alpöge from Anthropic used AI to prove the Riemann hypothesis, while critics question an AI-generated hypothesis in biological research. These developments highlight AI's potential and limitations in mathematical and scientific research.",
+  "whyItMatters": "These advancements underscore the growing capabilities of AI in complex problem-solving, potentially transforming how mathematicians and scientists approach research and discovery.",
+  "synthesizedAt": "2027-01-01T01:57:30.023Z",
   "modelUsed": "qwen2.5:7b",
   "primaryArticle": {
     "id": "the-decoder-https://the-decoder.com/?p=44781",
@@ -12,18 +12,9 @@
     "sourceId": "the-decoder",
     "pubDate": "2026-12-31T13:59:56.000Z",
     "badgeColor": "slate",
-    "angle": "Proof Breakthrough"
+    "angle": "Mathematical Proof"
   },
   "supportingStories": [
-    {
-      "id": "latent-space-urn:latent-space:post:pod_ep_01a2ce05-ad66-75b9-b1f7-30f7b7935193",
-      "title": "JavaScript Expert Reflects on Year in Review, Shares Insights on Luck and Viral Success",
-      "link": "https://latent.space/p/2026-recap/",
-      "sourceName": "Latent Space (Swyx & Alessio)",
-      "sourceId": "latent-space",
-      "pubDate": "2026-12-31T21:37:40.000Z",
-      "badgeColor": "pink"
-    },
     {
       "id": "the-decoder-https://the-decoder.com/?p=44690",
       "title": "Critics Question AI-Generated Hypothesis in Biological Research",
@@ -35,14 +26,23 @@
       "angle": "Critical Debate"
     },
     {
-      "id": "ml-street-talk-yt:video:o7fdin8w5jw",
-      "title": "Subbarao Kambhampati Explores Deliberately Wrong Reasoning in AI Models",
-      "link": "https://www.youtube.com/shorts/o7fdin8w5jw",
+      "id": "the-decoder-https://the-decoder.com/?p=45060",
+      "title": "Single Word Change Reveals AI Detection Vulnerabilities in Pangram",
+      "link": "https://the-decoder.com/changing-one-word-flips-ai-detector-pangrams-verdict-from-100-percent-ai-to-fully-human/",
+      "sourceName": "The Decoder",
+      "sourceId": "the-decoder",
+      "pubDate": "2026-12-31T12:33:29.000Z",
+      "badgeColor": "slate",
+      "angle": "Detection Vulnerabilities"
+    },
+    {
+      "id": "ml-street-talk-yt:video:9J_u7Z03zeo",
+      "title": "MIT Professor Demonstrates Vision-Word Matching Without Prior Pairs",
+      "link": "https://www.youtube.com/shorts/9J_u7Z03zeo",
       "sourceName": "Machine Learning Street Talk",
       "sourceId": "ml-street-talk",
-      "pubDate": "2026-12-31T07:31:49.000Z",
-      "badgeColor": "violet",
-      "angle": "Methodological Experimentation"
+      "pubDate": "2026-12-31T07:28:13.000Z",
+      "badgeColor": "violet"
     }
   ]
 }
