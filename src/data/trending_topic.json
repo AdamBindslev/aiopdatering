@@ -1,8 +1,8 @@
 {
-  "headline": "Grok 5 Surpasses Neon in AI Research and Knowledge Work",
-  "summary": "Grok 5 has outperformed Neon in the FrontierRSI rankings, leading in knowledge work and AI research. This marks a significant shift in the AI landscape, with open-weight models gaining ground on proprietary systems.",
-  "whyItMatters": "It highlights the growing competitiveness of open-source AI models and could accelerate the adoption of more accessible and cost-effective AI solutions.",
-  "synthesizedAt": "2027-01-01T05:03:31.472Z",
+  "headline": "Grok 5 Dominates AI Rankings, Reshaping Industry Landscape",
+  "summary": "Grok 5 has surpassed Neon in the FrontierRSI rankings, securing the top spot overall and leading in knowledge work and AI research. This performance highlights the growing competitiveness of open-source models and their potential to disrupt the AI market.",
+  "whyItMatters": "It underscores the increasing importance of open-source AI models and their impact on industry standards and developer choices.",
+  "synthesizedAt": "2027-01-01T08:10:01.220Z",
   "modelUsed": "qwen2.5:7b",
   "primaryArticle": {
     "id": "latent-space-urn:latent-space:post:post_c9eb8267-8b16-4049-873c-5ec71bede16f",
@@ -12,9 +12,19 @@
     "sourceId": "latent-space",
     "pubDate": "2027-01-01T02:03:22.000Z",
     "badgeColor": "pink",
-    "angle": "Official Release"
+    "angle": "Industry Analysis"
   },
   "supportingStories": [
+    {
+      "id": "the-decoder-https://the-decoder.com/?p=45078",
+      "title": "Anthropic Discloses Second Claude Data Leak Involving Fraud Detection Vendor Sift",
+      "link": "https://the-decoder.com/anthropic-discloses-a-second-claude-data-leak-involving-fraud-detection-vendor-sift/",
+      "sourceName": "The Decoder",
+      "sourceId": "the-decoder",
+      "pubDate": "2027-01-01T08:01:11.000Z",
+      "badgeColor": "slate",
+      "angle": "Data Leak"
+    },
     {
       "id": "simon-willison-https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
       "title": "SpaceX Super Intelligence Renames and Releases Grok 5, River-1-Base Models",
@@ -23,17 +33,7 @@
       "sourceId": "simon-willison",
       "pubDate": "2026-12-31T23:33:36.000Z",
       "badgeColor": "green",
-      "angle": "Technical Deep Dive"
-    },
-    {
-      "id": "latent-space-urn:latent-space:post:post_1e406239-0572-45de-b54d-de140114b2f0",
-      "title": "Alibaba Releases Advanced Qwen Image 3.5 and Qwen Audio 4 TTS Models, Closing Open Access",
-      "link": "https://latent.space/p/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-5-and-qwen-audio-4-but-no-lo/",
-      "sourceName": "Latent Space (Swyx & Alessio)",
-      "sourceId": "latent-space",
-      "pubDate": "2026-12-31T06:33:49.000Z",
-      "badgeColor": "pink",
-      "angle": "Industry Analysis"
+      "angle": "Official Release"
     }
   ]
 }
