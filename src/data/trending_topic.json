@@ -1,20 +1,30 @@
 {
-  "headline": "Grok 5 Surpasses Neon in FrontierRSI Rankings, Dominates Knowledge Work and AI Research",
-  "summary": "Grok 5, an advanced AI model from SpaceXSI, has surpassed Neon in the FrontierRSI rankings, leading in knowledge work and AI research. This milestone highlights the growing competition among AI models and the increasing importance of efficiency and performance in the industry.",
-  "whyItMatters": "It underscores the rapid advancement in AI model capabilities and the competitive landscape, influencing developer and enterprise choices.",
-  "synthesizedAt": "2027-01-02T06:00:54.015Z",
+  "headline": "LLMs and AI Agents Transform 2026 Tech Landscape",
+  "summary": "2026 saw a transformative year for large language models (LLMs) and AI agents, with key developments including Anthropic's trillion-dollar IPO and the rise of AI-driven tools across various industries. This trend is commanding attention as it reshapes business models and technological capabilities.",
+  "whyItMatters": "This shift underscores the growing importance of LLMs and AI agents in driving innovation and economic value, influencing strategic decisions across sectors.",
+  "synthesizedAt": "2027-01-02T09:03:53.388Z",
   "modelUsed": "qwen2.5:7b",
   "primaryArticle": {
-    "id": "latent-space-urn:latent-space:post:post_c9eb8267-8b16-4049-873c-5ec71bede16f",
-    "title": "Grok 5 Surpasses Neon in FrontierRSI Rankings, Dominates Knowledge Work and AI Research",
-    "link": "https://latent.space/p/ainews-grok-5/",
-    "sourceName": "Latent Space (Swyx & Alessio)",
-    "sourceId": "latent-space",
-    "pubDate": "2027-01-01T02:03:22.000Z",
-    "badgeColor": "pink",
-    "angle": "Industry Analysis"
+    "id": "simon-willison-https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+    "title": "2026: The Year of LLMs and the Rise of AI Agents",
+    "link": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+    "sourceName": "Simon Willison",
+    "sourceId": "simon-willison",
+    "pubDate": "2027-01-01T23:58:18.000Z",
+    "badgeColor": "green",
+    "angle": "Official Release"
   },
   "supportingStories": [
+    {
+      "id": "simon-willison-https://simonwillison.net/2027/Jan/2/trivial/",
+      "title": "AI Models Shift Focus from Trivial to Imagination-Class Problems",
+      "link": "https://simonwillison.net/2027/Jan/2/trivial/",
+      "sourceName": "Simon Willison",
+      "sourceId": "simon-willison",
+      "pubDate": "2027-01-02T09:01:52.000Z",
+      "badgeColor": "green",
+      "angle": "Industry Analysis"
+    },
     {
       "id": "the-decoder-https://the-decoder.com/?p=45087",
       "title": "SpaceXSI Unveils Grok 5 Beta, Closing Gaps with Industry Leaders OpenAI and Anthropic",
@@ -23,26 +33,7 @@
       "sourceId": "the-decoder",
       "pubDate": "2027-01-01T16:01:51.000Z",
       "badgeColor": "slate",
-      "angle": "Official Launch"
-    },
-    {
-      "id": "the-decoder-https://the-decoder.com/?p=45097",
-      "title": "River AI Unveils River-1: A Cost-Effective, Efficient AI Model",
-      "link": "https://the-decoder.com/four-people-a-few-weeks-and-under-8-million-in-hardware-river-1-marks-river-ais-first-push-for-more-efficient-ai-training/",
-      "sourceName": "The Decoder",
-      "sourceId": "the-decoder",
-      "pubDate": "2027-01-01T14:58:32.000Z",
-      "badgeColor": "slate",
-      "angle": "Hands-on Benchmark"
-    },
-    {
-      "id": "simon-willison-https://simonwillison.net/2027/Jan/1/ben-collins/",
-      "title": "Ben Collins Encourages Personal Engagement with Creators",
-      "link": "https://simonwillison.net/2027/Jan/1/ben-collins/",
-      "sourceName": "Simon Willison",
-      "sourceId": "simon-willison",
-      "pubDate": "2027-01-01T01:39:12.000Z",
-      "badgeColor": "green"
+      "angle": "Product Launch"
     }
   ]
 }
