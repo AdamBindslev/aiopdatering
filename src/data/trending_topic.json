@@ -1,29 +1,29 @@
 {
-  "headline": "China Proposes AI Legislation to Shield Open-Source Developers and Enhance Regulatory Power",
-  "summary": "China is drafting an AI law that aims to protect open-source developers from liability while granting authorities the ability to regulate AI systems more effectively. This move is gaining significant attention as it could reshape the global AI landscape, particularly in terms of open-source development and regulatory compliance.",
-  "whyItMatters": "It underscores the growing importance of AI legislation and the potential for China to set new standards for open-source development and AI governance.",
-  "synthesizedAt": "2027-01-02T12:10:55.660Z",
+  "headline": "OpenAI's Autonomous Research Agents Spark AI Industry Shift",
+  "summary": "OpenAI has enabled its AI agents to independently research complex mathematical problems, signaling a significant shift towards autonomous AI capabilities. This development is driving industry debate on the future of AI research and development.",
+  "whyItMatters": "It underscores the growing autonomy of AI systems and could redefine how research is conducted, potentially democratizing access to advanced research capabilities.",
+  "synthesizedAt": "2027-01-02T15:18:45.659Z",
   "modelUsed": "qwen2.5:7b",
   "primaryArticle": {
-    "id": "the-decoder-https://the-decoder.com/?p=45119",
-    "title": "China Proposes AI Legislation to Shield Open-Source Developers and Enhance Regulatory Power",
-    "link": "https://the-decoder.com/chinas-proposed-ai-law-would-protect-open-source-developers-from-liability/",
+    "id": "the-decoder-https://the-decoder.com/?p=45137",
+    "title": "OpenAI Empowers AI Agents to Independently Research Complex Mathematical Problems",
+    "link": "https://the-decoder.com/openai-reportedly-lets-ai-agents-research-math-and-computer-science-without-fixed-goals/",
     "sourceName": "The Decoder",
     "sourceId": "the-decoder",
-    "pubDate": "2027-01-02T11:21:22.000Z",
+    "pubDate": "2027-01-02T14:12:20.000Z",
     "badgeColor": "slate",
     "angle": "Official Release"
   },
   "supportingStories": [
     {
-      "id": "arxiv-ai-oai:arXiv.org:2612.49247v1",
-      "title": "New Compliance Database for AI Agents Ensures Verifiable Records and Erasure Under EU Regulations",
-      "link": "https://arxiv.org/abs/2612.49247",
-      "sourceName": "arXiv cs.AI (Kunstig Intelligens)",
-      "sourceId": "arxiv-ai",
-      "pubDate": "2027-01-02T05:00:00.000Z",
-      "badgeColor": "zinc",
-      "angle": "Policy Impact"
+      "id": "the-decoder-https://the-decoder.com/?p=45143",
+      "title": "Vanderbilt Researchers Warn AI-Generated Research Ideas May Contribute to Epistemic Collapse",
+      "link": "https://the-decoder.com/letting-ai-suggest-research-topics-could-narrow-the-scope-of-science/",
+      "sourceName": "The Decoder",
+      "sourceId": "the-decoder",
+      "pubDate": "2027-01-02T15:11:00.000Z",
+      "badgeColor": "slate",
+      "angle": "Industry Analysis"
     },
     {
       "id": "arxiv-ai-oai:arXiv.org:2612.49412v1",
@@ -33,7 +33,7 @@
       "sourceId": "arxiv-ai",
       "pubDate": "2027-01-02T05:00:00.000Z",
       "badgeColor": "zinc",
-      "angle": "Industry Analysis"
+      "angle": "Technical Deep Dive"
     }
   ]
 }
