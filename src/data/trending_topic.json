@@ -1,39 +1,39 @@
 {
-  "headline": "LLMs and AI Agents Transform 2026 Tech Landscape",
-  "summary": "2026 saw a transformative year for large language models (LLMs) and AI agents, with key developments including Anthropic's trillion-dollar IPO and the rise of AI-driven tools across various industries. This trend is commanding attention as it reshapes business models and technological capabilities.",
-  "whyItMatters": "This shift underscores the growing importance of LLMs and AI agents in driving innovation and economic value, influencing strategic decisions across sectors.",
-  "synthesizedAt": "2027-01-02T09:03:53.388Z",
+  "headline": "China Proposes AI Legislation to Shield Open-Source Developers and Enhance Regulatory Power",
+  "summary": "China is drafting an AI law that aims to protect open-source developers from liability while granting authorities the ability to regulate AI systems more effectively. This move is gaining significant attention as it could reshape the global AI landscape, particularly in terms of open-source development and regulatory compliance.",
+  "whyItMatters": "It underscores the growing importance of AI legislation and the potential for China to set new standards for open-source development and AI governance.",
+  "synthesizedAt": "2027-01-02T12:10:55.660Z",
   "modelUsed": "qwen2.5:7b",
   "primaryArticle": {
-    "id": "simon-willison-https://simonwillison.net/2027/Jan/1/2026-in-llms/",
-    "title": "2026: The Year of LLMs and the Rise of AI Agents",
-    "link": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
-    "sourceName": "Simon Willison",
-    "sourceId": "simon-willison",
-    "pubDate": "2027-01-01T23:58:18.000Z",
-    "badgeColor": "green",
+    "id": "the-decoder-https://the-decoder.com/?p=45119",
+    "title": "China Proposes AI Legislation to Shield Open-Source Developers and Enhance Regulatory Power",
+    "link": "https://the-decoder.com/chinas-proposed-ai-law-would-protect-open-source-developers-from-liability/",
+    "sourceName": "The Decoder",
+    "sourceId": "the-decoder",
+    "pubDate": "2027-01-02T11:21:22.000Z",
+    "badgeColor": "slate",
     "angle": "Official Release"
   },
   "supportingStories": [
     {
-      "id": "simon-willison-https://simonwillison.net/2027/Jan/2/trivial/",
-      "title": "AI Models Shift Focus from Trivial to Imagination-Class Problems",
-      "link": "https://simonwillison.net/2027/Jan/2/trivial/",
-      "sourceName": "Simon Willison",
-      "sourceId": "simon-willison",
-      "pubDate": "2027-01-02T09:01:52.000Z",
-      "badgeColor": "green",
-      "angle": "Industry Analysis"
+      "id": "arxiv-ai-oai:arXiv.org:2612.49247v1",
+      "title": "New Compliance Database for AI Agents Ensures Verifiable Records and Erasure Under EU Regulations",
+      "link": "https://arxiv.org/abs/2612.49247",
+      "sourceName": "arXiv cs.AI (Kunstig Intelligens)",
+      "sourceId": "arxiv-ai",
+      "pubDate": "2027-01-02T05:00:00.000Z",
+      "badgeColor": "zinc",
+      "angle": "Policy Impact"
     },
     {
-      "id": "the-decoder-https://the-decoder.com/?p=45087",
-      "title": "SpaceXSI Unveils Grok 5 Beta, Closing Gaps with Industry Leaders OpenAI and Anthropic",
-      "link": "https://the-decoder.com/spacexsi-launches-grok-5-in-beta-narrowing-the-gap-with-openai-and-anthropic/",
-      "sourceName": "The Decoder",
-      "sourceId": "the-decoder",
-      "pubDate": "2027-01-01T16:01:51.000Z",
-      "badgeColor": "slate",
-      "angle": "Product Launch"
+      "id": "arxiv-ai-oai:arXiv.org:2612.49412v1",
+      "title": "New Framework Enables Reliable Auditing of AI Systems in Engineering",
+      "link": "https://arxiv.org/abs/2612.49412",
+      "sourceName": "arXiv cs.AI (Kunstig Intelligens)",
+      "sourceId": "arxiv-ai",
+      "pubDate": "2027-01-02T05:00:00.000Z",
+      "badgeColor": "zinc",
+      "angle": "Industry Analysis"
     }
   ]
 }
